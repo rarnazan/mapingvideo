@@ -1,0 +1,166 @@
+{
+ "country": "Turkey",
+ "title": "Dünyanın bütün suyu",
+ "hook": "TEK KÜREDE?",
+ "center": [
+  35.4,
+  39.0
+ ],
+ "sources": [
+  "https://www.usgs.gov/media/images/all-earths-water-a-single-sphere",
+  "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth",
+  "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+  "https://oceanservice.noaa.gov/facts/oceandepth.html",
+  "https://naturalearth.s3.amazonaws.com/50m_cultural/ne_50m_admin_0_countries.zip"
+ ],
+ "calculation": {
+  "all_water_km3": 1386000000,
+  "all_water_sphere_km": "d = 2*(3V/4π)^(1/3) = 1383.3 km; USGS rounds to about 860 mi = 1,385 km",
+  "fresh_liquid_water_km3": "10,633,450 (groundwater, lakes, swamps, rivers) -> 272.8 km",
+  "lakes_rivers_km3": "93,113 -> 56.2 km",
+  "great_circle_km": "Edirne (26.56,41.68) - Kars (43.10,40.60) 1388; Eskisehir (30.52,39.78) - Konya (32.49,37.87) 272; Kocaeli/Izmit (29.92,40.77) - Yalova (29.27,40.65) 56; R = 6371 km",
+  "turkey_span": "Natural Earth largest ring spans 26.10E-44.82E, about 1,600-1,690 km east-west depending on parallel; longer than 1,385 km",
+  "volume_share": "1.386e9 / 1.08321e12 km3 (NASA Earth volume) = 0.128 % ≈ binde 1,3",
+  "ocean_depth": "NOAA: average ocean depth about 3,682 m",
+  "moon": "Moon diameter 3,474 km (NASA)",
+  "reference_date": "2026-12-17"
+ },
+ "scenes": [
+  {
+   "mode": "target",
+   "label": "Bütün su, tek küre",
+   "line": "Dünyadaki bütün suyu, okyanuslar, buzullar ve yer altı suları dahil, tek bir kürede toplasak ne kadar büyük olurdu?",
+   "source": [
+    0,
+    1
+   ],
+   "camera": {
+    "move": "orbit",
+    "zoom": 1.6
+   }
+  },
+  {
+   "mode": "target",
+   "label": "Tahmin et",
+   "line": "Dünya'nın yarısı kadar mı? Ay kadar mı?",
+   "source": [
+    2
+   ],
+   "camera": {
+    "move": "top",
+    "zoom": 1.1
+   }
+  },
+  {
+   "mode": "route",
+   "label": "≈ 1385 km",
+   "points": [
+    [
+     26.56,
+     41.68
+    ],
+    [
+     43.1,
+     40.6
+    ]
+   ],
+   "line": "Cevap: yaklaşık bin üç yüz seksen beş kilometre çapında. Edirne ile Kars arası kadar.",
+   "source": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "mode": "width",
+   "label": "Türkiye'den kısa",
+   "line": "Yani bütün su, Türkiye'nin doğu batı uzunluğuna sığar.",
+   "source": [
+    0,
+    4
+   ]
+  },
+  {
+   "mode": "route",
+   "label": "≈ 273 km",
+   "points": [
+    [
+     30.52,
+     39.78
+    ],
+    [
+     32.49,
+     37.87
+    ]
+   ],
+   "line": "Sıvı tatlı su? Yer altı suları, göller ve nehirler birlikte iki yüz yetmiş üç kilometre. Eskişehir'den Konya'ya.",
+   "source": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "mode": "route",
+   "label": "≈ 56 km",
+   "points": [
+    [
+     29.92,
+     40.77
+    ],
+    [
+     29.27,
+     40.65
+    ]
+   ],
+   "line": "Sadece göller ve nehirler? Elli altı kilometre. İzmit'ten Yalova'ya.",
+   "source": [
+    0,
+    1,
+    4
+   ],
+   "camera": {
+    "move": "follow",
+    "zoom": 0.7
+   }
+  },
+  {
+   "mode": "target",
+   "label": "≈ 3,7 km derinlik",
+   "line": "Peki Dünya neden bu kadar mavi? Çünkü su ince bir tabaka: okyanuslar ortalama dört kilometre bile derin değil.",
+   "source": [
+    3,
+    2
+   ],
+   "camera": {
+    "move": "orbit",
+    "zoom": 1.2
+   }
+  },
+  {
+   "mode": "target",
+   "label": "Hacmin binde 1,3'ü",
+   "line": "Hacim olarak, Dünya'nın binde birinden biraz fazlası.",
+   "source": [
+    1,
+    2
+   ],
+   "camera": {
+    "move": "top",
+    "zoom": 1.4
+   }
+  },
+  {
+   "mode": "target",
+   "label": "Edirne'den Kars'a tek damla",
+   "line": "Mavi gezegenin bütün suyu, Edirne'den Kars'a tek bir damla.",
+   "source": [
+    0,
+    1
+   ],
+   "camera": {
+    "move": "pullback"
+   }
+  }
+ ]
+}
