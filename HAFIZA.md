@@ -17,15 +17,17 @@ Bu belge, bu depoda yapılan işin ve alınan kararların özetidir. Yeni bir ot
 | Türkiye ile Japonya yer değiştirse (v1, v3, v4) | `episodes/turkiye-japonya/` | v4 son: sadece konuyla ilgili ülke adları |
 | Ürdün'ün denize kapısı | `episodes/urdun-kiyisi/` | 91 sn, kullanıcının metni değiştirilmeden |
 | Ürdün, akış modu + ses efektleri | `episodes/urdun-kiyisi/akis/` | Son sürüm; ses kontrol raporları `ses/` ve `ses-oto/` |
+| Ürdün, iskele şablonuyla | `episodes/urdun-kiyisi/iskele/` | 87,7 sn, 168 kelime; efektler `sfx_gain` 0,6 |
+| Girit neden Yunanistan'ın? | `episodes/girit/` | 63,3 sn, 113 kelime, iskele şablonu (ARAÇ = özerk yönetim); `sfx_gain` 0,6 |
 
 MP4 dosyaları `videolar/` klasöründe (yalnızca mapingvideo deposunda).
 
 ## Şablona eklenenler (map-facts)
 
 1. **Türkçe:** `lang: "tr"`, `assets/names_tr.json` (241 ülke adı), sahne başına `labels` (yalnız önemli ülkeler adlandırılır), `labels_at`.
-2. **Referans videodan uyarlananlar:** `fills` (ülke boyama), `flags` (tr, jp, jo rozetleri), `card` (bilgi kartı, `hide` ile kaybolur), `buttons` (EVET/HAYIR), `count: false`.
+2. **Referans videodan uyarlananlar:** `fills` (ülke boyama), `flags` (tr, jp, jo, gr rozetleri), `card` (bilgi kartı, `hide` ile kaybolur), `buttons` (EVET/HAYIR), `count: false`.
 3. **Akış modu (`flow.py`):** `"flow": true`. Kamera tepeden sabit durur, harita kelimeyle değişir. Sahnelere `beats` (kelimeye bağlı olaylar): `fill`, `line`, `arrow`, `stamp`, `ring`, `cross`, `year`, `remove`. Durum kalıcıdır. `timeline`, `note`, `base: false`. 5 sn'den uzun boşluk uyarısı (`Story.gaps()`).
-4. **Ses efektleri (`sound.py` → `flow_sfx`):** her vuruşa kodla üretilmiş ses. Kalem sesi 4,5–11 kHz (konuşmanın üstünde), ok ve boya konuşma bandının altında. `"sfx": false` kapatır.
+4. **Ses efektleri (`sound.py` → `flow_sfx`):** her vuruşa kodla üretilmiş ses. Kalem sesi 4,5–11 kHz (konuşmanın üstünde), ok ve boya konuşma bandının altında. `"sfx": false` kapatır; `"sfx_gain"` (varsayılan 1,0) efekt seviyesini ayarlar. Kullanıcı "biraz kıs" dedi → 0,6 artık varsayılan tercih.
 5. **Ses kontrolü (`audio_check.py`):** her render'dan sonra otomatik. Spektrogramlar, efekt başına duyulabilirlik, konuşma bandı örtme uyarısı, konuşma testi (faster_whisper small ile yazıya çevirip metinle karşılaştırma). `--no-asr`, `--no-audio-check`. Rapor engellemez.
 6. **Doğrulama:** sahne `camera` içinde `center` ve `fit` artık geçerli.
 

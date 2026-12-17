@@ -99,7 +99,7 @@ class Story(Paint, Flow):
                 self.c.drawPath(path, pen(W, 0.9 * a, 2.2))
 
     def badge(self, code, x, y, r, a=1.0):
-        """A round flag on a white rim, drawn from geometry (tr, jp)."""
+        """A round flag on a white rim, drawn from geometry (tr, jp, jo, gr)."""
         if a <= 0:
             return
         self.layer(x, y, r / 60)
@@ -124,6 +124,12 @@ class Story(Paint, Flow):
             star = sk.Path()
             star.addPoly([(-30 + (10 if k % 2 == 0 else 4.2) * cos(-pi / 2 + k * pi / 7), (10 if k % 2 == 0 else 4.2) * sin(-pi / 2 + k * pi / 7)) for k in range(14)], True)
             self.c.drawPath(star, pen(W, a))
+        elif code == "gr":
+            for k in range(9):
+                self.rect(-57, -57 + k * 114 / 9, 114, 114 / 9 + 0.5, 0x0D5EAF if k % 2 == 0 else W, a)
+            self.rect(-57, -57, 114 * 5 / 9, 114 * 5 / 9, 0x0D5EAF, a)
+            self.rect(-57 + 114 * 2 / 9, -57, 114 / 9, 114 * 5 / 9, W, a)
+            self.rect(-57, -57 + 114 * 2 / 9, 114 * 5 / 9, 114 / 9, W, a)
         elif code == "jp":
             self.rect(-57, -57, 114, 114, W, a)
             self.dot(0, 0, 34, 0xBC002D, a)

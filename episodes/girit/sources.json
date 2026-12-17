@@ -1,0 +1,943 @@
+{
+  "country": "Greece",
+  "lang": "tr",
+  "center": [
+    24.9,
+    35.25
+  ],
+  "title": "Girit",
+  "hook": "NEDEN YUNANİSTAN'IN?",
+  "flow": true,
+  "base": false,
+  "fills": {},
+  "flags": {
+    "Greece": "gr"
+  },
+  "timeline": {
+    "years": [
+      1898,
+      1905,
+      1908,
+      1912,
+      1913
+    ],
+    "y": 452
+  },
+  "note": "Haritada bugünkü sınırlar",
+  "sfx_gain": 0.6,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cretan_State",
+    "https://en.wikipedia.org/wiki/Theriso_revolt",
+    "https://en.wikipedia.org/wiki/Union_of_Crete_with_Greece",
+    "https://en.wikipedia.org/wiki/Treaty_of_London_(1913)",
+    "https://en.wikipedia.org/wiki/Prince_George_of_Greece_and_Denmark",
+    "https://www.naturalearthdata.com/"
+  ],
+  "calculation": {
+    "script": "İskele destekli süreç şablonu (mekanizmalar/iskele-destekli-surec.json), 60 sn, 113 kelime",
+    "1898": "Great Powers (UK, France, Russia, Italy) force Ottoman troops out of Crete (Nov 1898); Cretan State under Ottoman suzerainty, Prince George High Commissioner (Dec 1898)",
+    "1905": "Theriso revolt led by Eleftherios Venizelos against Prince George's administration",
+    "1908": "Cretan assembly declares union with Greece (Oct 1908)",
+    "1912": "Cretan deputies admitted to the Greek parliament (Oct 1912)",
+    "1913": "Treaty of London (30 May 1913): Ottoman Empire renounces Crete; union formalised 1 Dec 1913 (Greek flag at Firkas, Chania)",
+    "verified": "General knowledge; primary sources not reachable from this environment"
+  },
+  "scenes": [
+    {
+      "mode": "target",
+      "label": "Girit neden Yunan?",
+      "line": "Girit'in özerk yönetimini haritada ilk gördüğünde,",
+      "source": [
+        0
+      ],
+      "camera": {
+        "center": [
+          24.4,
+          37.4
+        ],
+        "fit": [
+          [
+            20.6,
+            34.6
+          ],
+          [
+            28.4,
+            34.6
+          ],
+          [
+            28.4,
+            40.2
+          ],
+          [
+            20.6,
+            40.2
+          ]
+        ]
+      },
+      "labels": [
+        "Greece"
+      ],
+      "beats": [
+        {
+          "at": 0,
+          "do": "fill",
+          "id": "gm",
+          "region": {
+            "country": "Greece",
+            "clip": [
+              [
+                "lat",
+                ">",
+                35.8
+              ]
+            ]
+          },
+          "color": "#2f7df6",
+          "alpha": 0.8
+        },
+        {
+          "at": 0,
+          "do": "fill",
+          "id": "cr",
+          "region": {
+            "country": "Greece",
+            "clip": [
+              [
+                "lat",
+                "<",
+                35.75
+              ],
+              [
+                "lon",
+                ">",
+                23.4
+              ],
+              [
+                "lon",
+                "<",
+                26.4
+              ]
+            ]
+          },
+          "color": "#ffdc38",
+          "alpha": 0.85,
+          "note": 1
+        },
+        {
+          "at": "özerk",
+          "do": "stamp",
+          "id": "oz0",
+          "text": "ÖZERK",
+          "pt": [
+            24.9,
+            35.25
+          ],
+          "dy": -95,
+          "rot": -7,
+          "size": 52,
+          "color": 1780548
+        }
+      ],
+      "count": false
+    },
+    {
+      "mode": "target",
+      "label": "1898 · Büyük Güçler",
+      "line": "1898'de Büyük Güçler, senin baktığın adaya donanma gönderir ve Osmanlı askerini adadan çıkarır.",
+      "source": [
+        1,
+        2
+      ],
+      "camera": {
+        "center": [
+          23.2,
+          37.1
+        ],
+        "fit": [
+          [
+            17.5,
+            34.4
+          ],
+          [
+            28.5,
+            34.4
+          ],
+          [
+            28.5,
+            39.0
+          ],
+          [
+            17.5,
+            39.0
+          ]
+        ]
+      },
+      "labels": [
+        "Greece"
+      ],
+      "beats": [
+        {
+          "at": "1898",
+          "do": "remove",
+          "ids": [
+            "oz0"
+          ]
+        },
+        {
+          "at": "1898",
+          "do": "year",
+          "value": 1898
+        },
+        {
+          "at": "1898",
+          "do": "fill",
+          "id": "tr",
+          "region": {
+            "country": "Turkey"
+          },
+          "color": "#b22234",
+          "alpha": 0.45,
+          "z": -1
+        },
+        {
+          "at": "Güçler",
+          "do": "stamp",
+          "id": "bg",
+          "text": "İNGİLTERE · FRANSA · RUSYA · İTALYA",
+          "xy": [
+            540,
+            1150
+          ],
+          "rot": -4,
+          "size": 34,
+          "color": 1780548
+        },
+        {
+          "at": "donanma",
+          "do": "arrow",
+          "id": "fl",
+          "points": [
+            [
+              18.5,
+              35.0
+            ],
+            [
+              21.0,
+              35.2
+            ],
+            [
+              23.3,
+              35.5
+            ]
+          ],
+          "color": "#ffffff",
+          "dur": 1.2
+        },
+        {
+          "at": "Osmanlı",
+          "do": "stamp",
+          "id": "os",
+          "text": "OSMANLI",
+          "pt": [
+            28.0,
+            38.2
+          ],
+          "rot": -6,
+          "size": 46,
+          "color": 9116186
+        },
+        {
+          "at": "çıkarır",
+          "do": "arrow",
+          "id": "ex",
+          "points": [
+            [
+              25.2,
+              35.45
+            ],
+            [
+              26.6,
+              36.3
+            ],
+            [
+              27.6,
+              37.2
+            ]
+          ],
+          "color": "#b22234",
+          "dur": 1.0
+        }
+      ],
+      "count": false
+    },
+    {
+      "mode": "target",
+      "label": "Özerk Girit",
+      "line": "Ardından adanın Yunanistan'la bağını kapatmak için Prens Yorgi'yle özerk yönetimi sabitler.",
+      "source": [
+        1,
+        2
+      ],
+      "camera": {
+        "center": [
+          24.4,
+          37.4
+        ],
+        "fit": [
+          [
+            20.6,
+            34.6
+          ],
+          [
+            28.4,
+            34.6
+          ],
+          [
+            28.4,
+            40.2
+          ],
+          [
+            20.6,
+            40.2
+          ]
+        ]
+      },
+      "labels": [
+        "Greece"
+      ],
+      "beats": [
+        {
+          "at": "Ardından",
+          "do": "remove",
+          "ids": [
+            "bg",
+            "fl",
+            "ex"
+          ]
+        },
+        {
+          "at": "bağını",
+          "do": "line",
+          "id": "lk",
+          "points": [
+            [
+              24.02,
+              35.51
+            ],
+            [
+              23.9,
+              36.8
+            ],
+            [
+              23.73,
+              37.98
+            ]
+          ],
+          "color": "#ffffff",
+          "dash": true,
+          "dur": 1.0
+        },
+        {
+          "at": "kapatmak",
+          "do": "cross",
+          "id": "x1",
+          "pt": [
+            23.9,
+            36.8
+          ],
+          "size": 40
+        },
+        {
+          "at": "Yorgi'yle",
+          "do": "stamp",
+          "id": "py",
+          "text": "PRENS YORGİ",
+          "pt": [
+            24.02,
+            35.51
+          ],
+          "dy": 70,
+          "dx": -40,
+          "rot": -5,
+          "size": 40,
+          "color": 876207
+        },
+        {
+          "at": "sabitler",
+          "do": "stamp",
+          "id": "oz",
+          "text": "ÖZERK",
+          "pt": [
+            24.9,
+            35.25
+          ],
+          "dy": -95,
+          "rot": -7,
+          "size": 52,
+          "color": 1780548
+        }
+      ],
+      "count": false
+    },
+    {
+      "mode": "target",
+      "label": "Bir arada",
+      "line": "Özerk yönetim, Müslüman ve Hristiyan halkı adada bir arada tutarken,",
+      "source": [
+        1
+      ],
+      "camera": {
+        "center": [
+          24.9,
+          35.25
+        ],
+        "fit": [
+          [
+            23.4,
+            34.8
+          ],
+          [
+            26.4,
+            34.8
+          ],
+          [
+            26.4,
+            35.75
+          ],
+          [
+            23.4,
+            35.75
+          ]
+        ]
+      },
+      "labels": [
+        "Greece"
+      ],
+      "beats": [
+        {
+          "at": "Özerk",
+          "do": "remove",
+          "ids": [
+            "py",
+            "os"
+          ]
+        },
+        {
+          "at": "Müslüman",
+          "do": "ring",
+          "id": "r1",
+          "pt": [
+            24.9,
+            35.25
+          ],
+          "rx": 330,
+          "ry": 110,
+          "color": "#ffffff"
+        },
+        {
+          "at": "bir",
+          "do": "stamp",
+          "id": "ba1",
+          "text": "BİR ARADA",
+          "pt": [
+            24.9,
+            35.25
+          ],
+          "dy": 95,
+          "rot": -5,
+          "size": 50,
+          "color": 1997383
+        }
+      ],
+      "count": false
+    },
+    {
+      "mode": "target",
+      "label": "1905 · Theriso",
+      "line": "Girit kısa sürede yeni bir gerilime girer; bu sırada genç Venizelos 1905'te Theriso'da yönetimi düzeltmek için harekete geçer.",
+      "source": [
+        1,
+        3
+      ],
+      "camera": {
+        "center": [
+          24.9,
+          35.25
+        ],
+        "fit": [
+          [
+            23.4,
+            34.8
+          ],
+          [
+            26.4,
+            34.8
+          ],
+          [
+            26.4,
+            35.75
+          ],
+          [
+            23.4,
+            35.75
+          ]
+        ]
+      },
+      "labels": [
+        "Greece"
+      ],
+      "beats": [
+        {
+          "at": "Girit",
+          "do": "remove",
+          "ids": [
+            "r1",
+            "ba1"
+          ]
+        },
+        {
+          "at": "gerilime",
+          "do": "stamp",
+          "id": "gr1",
+          "text": "GERİLİM",
+          "pt": [
+            25.6,
+            35.25
+          ],
+          "dy": 90,
+          "rot": 6,
+          "size": 46,
+          "color": 9116186
+        },
+        {
+          "at": "1905",
+          "do": "year",
+          "value": 1905
+        },
+        {
+          "at": "Theriso'da",
+          "do": "ring",
+          "id": "r2",
+          "pt": [
+            23.98,
+            35.4
+          ],
+          "rx": 70,
+          "ry": 60,
+          "color": "#ffffff"
+        },
+        {
+          "at": "harekete",
+          "do": "stamp",
+          "id": "vz",
+          "text": "VENİZELOS",
+          "pt": [
+            23.98,
+            35.4
+          ],
+          "dy": 95,
+          "dx": 40,
+          "rot": -6,
+          "size": 42,
+          "color": 876207
+        }
+      ],
+      "count": false
+    },
+    {
+      "mode": "target",
+      "label": "1908 · Birlik ilanı",
+      "line": "Ardından 1908'de Girit meclisi devreye girer, Yunanistan'la bağı yeniden kurmak için birliği ilan eder.",
+      "source": [
+        2,
+        3
+      ],
+      "camera": {
+        "center": [
+          24.4,
+          37.4
+        ],
+        "fit": [
+          [
+            20.6,
+            34.6
+          ],
+          [
+            28.4,
+            34.6
+          ],
+          [
+            28.4,
+            40.2
+          ],
+          [
+            20.6,
+            40.2
+          ]
+        ]
+      },
+      "labels": [
+        "Greece"
+      ],
+      "beats": [
+        {
+          "at": "Ardından",
+          "do": "remove",
+          "ids": [
+            "gr1",
+            "r2",
+            "vz"
+          ]
+        },
+        {
+          "at": "1908",
+          "do": "year",
+          "value": 1908
+        },
+        {
+          "at": "bağı",
+          "do": "remove",
+          "ids": [
+            "x1",
+            "lk"
+          ]
+        },
+        {
+          "at": "1908",
+          "do": "stamp",
+          "id": "os2",
+          "text": "OSMANLI",
+          "pt": [
+            28.0,
+            38.2
+          ],
+          "rot": -6,
+          "size": 46,
+          "color": 9116186
+        },
+        {
+          "at": "bağı",
+          "do": "line",
+          "id": "lk2",
+          "points": [
+            [
+              24.02,
+              35.51
+            ],
+            [
+              23.9,
+              36.8
+            ],
+            [
+              23.73,
+              37.98
+            ]
+          ],
+          "color": "#0d5eaf",
+          "w": 10,
+          "dur": 1.0
+        },
+        {
+          "at": "ilan",
+          "do": "stamp",
+          "id": "bl",
+          "text": "BİRLİK!",
+          "pt": [
+            23.9,
+            36.8
+          ],
+          "dx": 150,
+          "rot": -6,
+          "size": 50,
+          "color": 876207
+        }
+      ],
+      "count": false
+    },
+    {
+      "mode": "target",
+      "label": "1912 · Atina",
+      "line": "Sonra 1912'de Giritli milletvekilleri, bu gelişmekte olan birliği beslemek için Atina'ya yola çıkar ve Yunan meclisindeki yerlerini doldurur.",
+      "source": [
+        3
+      ],
+      "camera": {
+        "center": [
+          24.4,
+          37.4
+        ],
+        "fit": [
+          [
+            20.6,
+            34.6
+          ],
+          [
+            28.4,
+            34.6
+          ],
+          [
+            28.4,
+            40.2
+          ],
+          [
+            20.6,
+            40.2
+          ]
+        ]
+      },
+      "labels": [
+        "Greece"
+      ],
+      "beats": [
+        {
+          "at": "Sonra",
+          "do": "remove",
+          "ids": [
+            "bl"
+          ]
+        },
+        {
+          "at": "1912",
+          "do": "year",
+          "value": 1912
+        },
+        {
+          "at": "Atina'ya",
+          "do": "arrow",
+          "id": "ar",
+          "points": [
+            [
+              24.2,
+              35.7
+            ],
+            [
+              24.6,
+              36.9
+            ],
+            [
+              23.9,
+              37.85
+            ]
+          ],
+          "color": "#ffdc38",
+          "dur": 1.2
+        },
+        {
+          "at": "meclisindeki",
+          "do": "ring",
+          "id": "r3",
+          "pt": [
+            23.73,
+            37.98
+          ],
+          "rx": 80,
+          "ry": 70,
+          "color": "#ffffff"
+        },
+        {
+          "at": "doldurur",
+          "do": "stamp",
+          "id": "at",
+          "text": "ATİNA MECLİSİ",
+          "pt": [
+            23.73,
+            37.98
+          ],
+          "dy": -95,
+          "rot": -5,
+          "size": 40,
+          "color": 1780548
+        }
+      ],
+      "count": false
+    },
+    {
+      "mode": "target",
+      "label": "1913 · Londra",
+      "line": "Ve birkaç ay içinde, 1913 Londra Antlaşması'yla Osmanlı'nın vazgeçtiği Girit, Yunanistan'la kalıcı olarak bir arada olmuştur.",
+      "source": [
+        4
+      ],
+      "camera": {
+        "center": [
+          23.2,
+          37.1
+        ],
+        "fit": [
+          [
+            17.5,
+            34.4
+          ],
+          [
+            28.5,
+            34.4
+          ],
+          [
+            28.5,
+            39.0
+          ],
+          [
+            17.5,
+            39.0
+          ]
+        ]
+      },
+      "labels": [
+        "Greece"
+      ],
+      "beats": [
+        {
+          "at": "Ve",
+          "do": "remove",
+          "ids": [
+            "ar",
+            "r3",
+            "at"
+          ]
+        },
+        {
+          "at": "1913",
+          "do": "year",
+          "value": 1913
+        },
+        {
+          "at": "Londra",
+          "do": "stamp",
+          "id": "ld",
+          "text": "LONDRA ANTLAŞMASI",
+          "xy": [
+            760,
+            760
+          ],
+          "rot": -4,
+          "size": 40,
+          "color": 1780548
+        },
+        {
+          "at": "Londra",
+          "do": "remove",
+          "ids": [
+            "os2"
+          ]
+        },
+        {
+          "at": "vazgeçtiği",
+          "do": "remove",
+          "ids": [
+            "tr"
+          ]
+        },
+        {
+          "at": "Girit",
+          "do": "fill",
+          "id": "cr2",
+          "region": {
+            "country": "Greece",
+            "clip": [
+              [
+                "lat",
+                "<",
+                35.75
+              ],
+              [
+                "lon",
+                ">",
+                23.4
+              ],
+              [
+                "lon",
+                "<",
+                26.4
+              ]
+            ]
+          },
+          "color": "#2f7df6",
+          "alpha": 0.95
+        },
+        {
+          "at": "bir",
+          "do": "stamp",
+          "id": "ba2",
+          "text": "BİR ARADA",
+          "pt": [
+            24.9,
+            35.25
+          ],
+          "dy": 95,
+          "rot": -5,
+          "size": 50,
+          "color": 1997383
+        }
+      ],
+      "count": false
+    },
+    {
+      "mode": "target",
+      "label": "Özerklik kaldırıldı",
+      "line": "Ve 1913'ün sonunda özerk yönetim tamamen kaldırılır.",
+      "source": [
+        4
+      ],
+      "camera": {
+        "center": [
+          24.9,
+          35.25
+        ],
+        "fit": [
+          [
+            23.4,
+            34.8
+          ],
+          [
+            26.4,
+            34.8
+          ],
+          [
+            26.4,
+            35.75
+          ],
+          [
+            23.4,
+            35.75
+          ]
+        ]
+      },
+      "labels": [
+        "Greece"
+      ],
+      "beats": [
+        {
+          "at": "Ve",
+          "do": "remove",
+          "ids": [
+            "ld",
+            "ba2"
+          ]
+        },
+        {
+          "at": "özerk",
+          "do": "ring",
+          "id": "r4",
+          "pt": [
+            24.9,
+            35.25
+          ],
+          "dy": -95,
+          "rx": 150,
+          "ry": 60,
+          "color": "#ffffff"
+        },
+        {
+          "at": "kaldırılır",
+          "do": "remove",
+          "ids": [
+            "oz",
+            "r4",
+            "cr"
+          ]
+        }
+      ],
+      "count": false
+    }
+  ]
+}

@@ -1,0 +1,752 @@
+{
+ "events": 43,
+ "flagged": [
+  {
+   "t": 0.71,
+   "do": "stamp",
+   "text": "ÖZERK",
+   "snr": -10.8,
+   "fx": -31.3,
+   "voice": -16.2,
+   "mask": -44.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 3.34,
+   "do": "fill",
+   "text": "",
+   "snr": -13.4,
+   "fx": -31.8,
+   "voice": -17.9,
+   "mask": -18.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 3.34,
+   "do": "year",
+   "text": "1898",
+   "snr": -13.4,
+   "fx": -31.8,
+   "voice": -17.9,
+   "mask": -18.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 5.14,
+   "do": "stamp",
+   "text": "İNGİLTERE · FRANSA · RUSYA · İTALYA",
+   "snr": -7.2,
+   "fx": -31.4,
+   "voice": -21.2,
+   "mask": -45.4,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 6.86,
+   "do": "arrow",
+   "text": "",
+   "snr": -13.6,
+   "fx": -29.3,
+   "voice": -15.1,
+   "mask": -38.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 7.84,
+   "do": "stamp",
+   "text": "OSMANLI",
+   "snr": -8.5,
+   "fx": -29.6,
+   "voice": -18.2,
+   "mask": -33.0,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 12.89,
+   "do": "line",
+   "text": "",
+   "snr": -13.0,
+   "fx": -34.4,
+   "voice": -17.4,
+   "mask": -28.6,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 14.53,
+   "do": "stamp",
+   "text": "PRENS YORGİ",
+   "snr": -8.4,
+   "fx": -31.3,
+   "voice": -17.8,
+   "mask": -47.5,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 15.79,
+   "do": "stamp",
+   "text": "ÖZERK",
+   "snr": -7.5,
+   "fx": -31.2,
+   "voice": -19.4,
+   "mask": -49.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 18.94,
+   "do": "ring",
+   "text": "",
+   "snr": -24.5,
+   "fx": -43.7,
+   "voice": -18.4,
+   "mask": -83.8,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 26.99,
+   "do": "ring",
+   "text": "",
+   "snr": -12.9,
+   "fx": -43.7,
+   "voice": -18.2,
+   "mask": -97.9,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 31.74,
+   "do": "stamp",
+   "text": "OSMANLI",
+   "snr": -14.2,
+   "fx": -29.5,
+   "voice": -17.1,
+   "mask": -40.9,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 31.74,
+   "do": "year",
+   "text": "1908",
+   "snr": -14.2,
+   "fx": -29.5,
+   "voice": -17.1,
+   "mask": -40.9,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 36.88,
+   "do": "stamp",
+   "text": "BİRLİK!",
+   "snr": -11.0,
+   "fx": -31.3,
+   "voice": -18.7,
+   "mask": -48.9,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 44.09,
+   "do": "arrow",
+   "text": "",
+   "snr": -12.5,
+   "fx": -30.2,
+   "voice": -17.2,
+   "mask": -29.8,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 45.67,
+   "do": "ring",
+   "text": "",
+   "snr": -9.7,
+   "fx": -42.5,
+   "voice": -16.5,
+   "mask": -84.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 46.84,
+   "do": "stamp",
+   "text": "ATİNA MECLİSİ",
+   "snr": -11.0,
+   "fx": -31.3,
+   "voice": -19.3,
+   "mask": -44.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 48.95,
+   "do": "stamp",
+   "text": "BİR ARADA",
+   "snr": -13.1,
+   "fx": -31.5,
+   "voice": -17.0,
+   "mask": -46.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 53.73,
+   "do": "fill",
+   "text": "",
+   "snr": -6.5,
+   "fx": -35.9,
+   "voice": -22.5,
+   "mask": -19.9,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 59.69,
+   "do": "ring",
+   "text": "",
+   "snr": -25.4,
+   "fx": -44.0,
+   "voice": -17.4,
+   "mask": -85.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "t": 0,
+   "do": "fill",
+   "text": "",
+   "snr": 5.6,
+   "fx": -32.7,
+   "voice": -39.2,
+   "mask": 39.9,
+   "flags": []
+  },
+  {
+   "t": 0.71,
+   "do": "stamp",
+   "text": "ÖZERK",
+   "snr": -10.8,
+   "fx": -31.3,
+   "voice": -16.2,
+   "mask": -44.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 3.34,
+   "do": "remove",
+   "text": "",
+   "snr": -13.4,
+   "fx": -31.8,
+   "voice": -17.9,
+   "mask": -18.1,
+   "flags": []
+  },
+  {
+   "t": 3.34,
+   "do": "fill",
+   "text": "",
+   "snr": -13.4,
+   "fx": -31.8,
+   "voice": -17.9,
+   "mask": -18.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 3.34,
+   "do": "year",
+   "text": "1898",
+   "snr": -13.4,
+   "fx": -31.8,
+   "voice": -17.9,
+   "mask": -18.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 5.14,
+   "do": "stamp",
+   "text": "İNGİLTERE · FRANSA · RUSYA · İTALYA",
+   "snr": -7.2,
+   "fx": -31.4,
+   "voice": -21.2,
+   "mask": -45.4,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 6.86,
+   "do": "arrow",
+   "text": "",
+   "snr": -13.6,
+   "fx": -29.3,
+   "voice": -15.1,
+   "mask": -38.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 7.84,
+   "do": "stamp",
+   "text": "OSMANLI",
+   "snr": -8.5,
+   "fx": -29.6,
+   "voice": -18.2,
+   "mask": -33.0,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 9.31,
+   "do": "arrow",
+   "text": "",
+   "snr": 0.9,
+   "fx": -29.8,
+   "voice": -25.0,
+   "mask": -37.1,
+   "flags": []
+  },
+  {
+   "t": 10.95,
+   "do": "remove",
+   "text": "",
+   "snr": -4.7,
+   "fx": -39.7,
+   "voice": -24.6,
+   "mask": -19.6,
+   "flags": []
+  },
+  {
+   "t": 12.89,
+   "do": "line",
+   "text": "",
+   "snr": -13.0,
+   "fx": -34.4,
+   "voice": -17.4,
+   "mask": -28.6,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 13.2,
+   "do": "cross",
+   "text": "",
+   "snr": -4.3,
+   "fx": -32.4,
+   "voice": -18.1,
+   "mask": -27.6,
+   "flags": []
+  },
+  {
+   "t": 14.53,
+   "do": "stamp",
+   "text": "PRENS YORGİ",
+   "snr": -8.4,
+   "fx": -31.3,
+   "voice": -17.8,
+   "mask": -47.5,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 15.79,
+   "do": "stamp",
+   "text": "ÖZERK",
+   "snr": -7.5,
+   "fx": -31.2,
+   "voice": -19.4,
+   "mask": -49.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 17.6,
+   "do": "remove",
+   "text": "",
+   "snr": -6.0,
+   "fx": -40.1,
+   "voice": -24.2,
+   "mask": -12.1,
+   "flags": []
+  },
+  {
+   "t": 18.94,
+   "do": "ring",
+   "text": "",
+   "snr": -24.5,
+   "fx": -43.7,
+   "voice": -18.4,
+   "mask": -83.8,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 20.84,
+   "do": "stamp",
+   "text": "BİR ARADA",
+   "snr": -5.4,
+   "fx": -31.2,
+   "voice": -15.8,
+   "mask": -44.2,
+   "flags": []
+  },
+  {
+   "t": 22.15,
+   "do": "remove",
+   "text": "",
+   "snr": -26.4,
+   "fx": -40.8,
+   "voice": -19.7,
+   "mask": -32.6,
+   "flags": []
+  },
+  {
+   "t": 23.57,
+   "do": "stamp",
+   "text": "GERİLİM",
+   "snr": 0.2,
+   "fx": -31.4,
+   "voice": -15.6,
+   "mask": -46.2,
+   "flags": []
+  },
+  {
+   "t": 26.05,
+   "do": "year",
+   "text": "1905",
+   "snr": 6.0,
+   "fx": -34.3,
+   "voice": -18.2,
+   "mask": -48.7,
+   "flags": []
+  },
+  {
+   "t": 26.99,
+   "do": "ring",
+   "text": "",
+   "snr": -12.9,
+   "fx": -43.7,
+   "voice": -18.2,
+   "mask": -97.9,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 28.71,
+   "do": "stamp",
+   "text": "VENİZELOS",
+   "snr": -1.3,
+   "fx": -31.3,
+   "voice": -16.4,
+   "mask": -48.1,
+   "flags": []
+  },
+  {
+   "t": 30.8,
+   "do": "remove",
+   "text": "",
+   "snr": -6.4,
+   "fx": -39.2,
+   "voice": -25.7,
+   "mask": -13.2,
+   "flags": []
+  },
+  {
+   "t": 31.74,
+   "do": "stamp",
+   "text": "OSMANLI",
+   "snr": -14.2,
+   "fx": -29.5,
+   "voice": -17.1,
+   "mask": -40.9,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 31.74,
+   "do": "year",
+   "text": "1908",
+   "snr": -14.2,
+   "fx": -29.5,
+   "voice": -17.1,
+   "mask": -40.9,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 35.23,
+   "do": "remove",
+   "text": "",
+   "snr": 12.4,
+   "fx": -38.9,
+   "voice": -15.9,
+   "mask": -38.7,
+   "flags": []
+  },
+  {
+   "t": 35.23,
+   "do": "line",
+   "text": "",
+   "snr": 8.9,
+   "fx": -38.7,
+   "voice": -16.3,
+   "mask": -34.6,
+   "flags": []
+  },
+  {
+   "t": 36.88,
+   "do": "stamp",
+   "text": "BİRLİK!",
+   "snr": -11.0,
+   "fx": -31.3,
+   "voice": -18.7,
+   "mask": -48.9,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 38.65,
+   "do": "remove",
+   "text": "",
+   "snr": -9.6,
+   "fx": -40.3,
+   "voice": -22.4,
+   "mask": -16.4,
+   "flags": []
+  },
+  {
+   "t": 39.26,
+   "do": "year",
+   "text": "1912",
+   "snr": 16.7,
+   "fx": -34.4,
+   "voice": -16.3,
+   "mask": -26.1,
+   "flags": []
+  },
+  {
+   "t": 44.09,
+   "do": "arrow",
+   "text": "",
+   "snr": -12.5,
+   "fx": -30.2,
+   "voice": -17.2,
+   "mask": -29.8,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 45.67,
+   "do": "ring",
+   "text": "",
+   "snr": -9.7,
+   "fx": -42.5,
+   "voice": -16.5,
+   "mask": -84.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 46.84,
+   "do": "stamp",
+   "text": "ATİNA MECLİSİ",
+   "snr": -11.0,
+   "fx": -31.3,
+   "voice": -19.3,
+   "mask": -44.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 48.52,
+   "do": "remove",
+   "text": "",
+   "snr": -4.7,
+   "fx": -40.3,
+   "voice": -26.6,
+   "mask": 8.7,
+   "flags": []
+  },
+  {
+   "t": 48.95,
+   "do": "stamp",
+   "text": "BİR ARADA",
+   "snr": -13.1,
+   "fx": -31.5,
+   "voice": -17.0,
+   "mask": -46.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 50.14,
+   "do": "year",
+   "text": "1913",
+   "snr": 18.4,
+   "fx": -34.5,
+   "voice": -18.1,
+   "mask": -46.2,
+   "flags": []
+  },
+  {
+   "t": 51.11,
+   "do": "remove",
+   "text": "",
+   "snr": 0.6,
+   "fx": -31.3,
+   "voice": -16.3,
+   "mask": -43.2,
+   "flags": []
+  },
+  {
+   "t": 51.11,
+   "do": "stamp",
+   "text": "LONDRA ANTLAŞMASI",
+   "snr": 0.6,
+   "fx": -31.3,
+   "voice": -16.3,
+   "mask": -43.2,
+   "flags": []
+  },
+  {
+   "t": 53.14,
+   "do": "remove",
+   "text": "",
+   "snr": -32.6,
+   "fx": -49.7,
+   "voice": -15.9,
+   "mask": -52.0,
+   "flags": []
+  },
+  {
+   "t": 53.73,
+   "do": "fill",
+   "text": "",
+   "snr": -6.5,
+   "fx": -35.9,
+   "voice": -22.5,
+   "mask": -19.9,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 57.84,
+   "do": "remove",
+   "text": "",
+   "snr": -7.0,
+   "fx": -39.6,
+   "voice": -22.7,
+   "mask": -14.7,
+   "flags": []
+  },
+  {
+   "t": 59.69,
+   "do": "ring",
+   "text": "",
+   "snr": -25.4,
+   "fx": -44.0,
+   "voice": -17.4,
+   "mask": -85.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 61.0,
+   "do": "remove",
+   "text": "",
+   "snr": -23.6,
+   "fx": -44.5,
+   "voice": -20.3,
+   "mask": -112.5,
+   "flags": []
+  }
+ ],
+ "speech": {
+  "anlatım": {
+   "oran": 90.6,
+   "farklar": [
+    "özerk → özel",
+    "askerini → askerine",
+    "yorgi → yorgü",
+    "özerk → özel",
+    "özerk → özel",
+    "halkı → halka",
+    "theriso da → teresoda",
+    "atina ya → atineye",
+    "yla → ile",
+    "özerk → özel"
+   ]
+  },
+  "karışım": {
+   "oran": 89.8,
+   "farklar": [
+    "özerk → özel",
+    "askerini → askerine",
+    "yorgi yle özerk → yorg ile özel",
+    "özerk → özel",
+    "halkı → halka",
+    "theriso da → terisoda",
+    "atina ya → atineye",
+    "yla → ile",
+    "özerk → özel"
+   ]
+  },
+  "kayıp": 0.8
+ },
+ "warnings": [
+  "20 olay işaretli (ayrıntı: film-audio.json)"
+ ]
+}
