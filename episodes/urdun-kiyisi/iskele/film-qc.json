@@ -1,0 +1,30 @@
+{
+  "programs": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "30/1",
+      "duration": "87.700000",
+      "nb_frames": "2631"
+    },
+    {
+      "codec_name": "aac",
+      "r_frame_rate": "0/0",
+      "duration": "87.692000",
+      "nb_frames": "4112"
+    }
+  ],
+  "render_and_check_seconds": 290.0,
+  "decoded": true,
+  "pages": 63,
+  "bytes": 20906018,
+  "audio_events": 48,
+  "audio_flagged": 9,
+  "audio_warnings": [
+    "9 olay işaretli (ayrıntı: film-audio.json)"
+  ],
+  "speech_voice": 81.3,
+  "speech_mix": 81.9
+}

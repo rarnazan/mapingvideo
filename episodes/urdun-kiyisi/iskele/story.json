@@ -1,0 +1,1222 @@
+{
+ "country": "Jordan",
+ "lang": "tr",
+ "center": [
+  36.4,
+  30.9
+ ],
+ "sources": [
+  "https://www.cia.gov/the-world-factbook/countries/jordan/",
+  "https://en.wikipedia.org/wiki/Aqaba",
+  "https://en.wikipedia.org/wiki/Hadda_Agreement",
+  "https://en.wikipedia.org/wiki/Jordan%E2%80%93Saudi_Arabia_border",
+  "https://en.wikipedia.org/wiki/Eilat",
+  "https://naturalearth.s3.amazonaws.com/50m_cultural/ne_50m_admin_0_countries.zip"
+ ],
+ "flags": {
+  "Jordan": "jo"
+ },
+ "title": "Ürdün'ün kıyısı",
+ "hook": "NEDEN BU KADAR KÜÇÜK?",
+ "flow": true,
+ "base": false,
+ "fills": {},
+ "timeline": {
+  "years": [
+   1925,
+   1927,
+   1946,
+   1949,
+   1965
+  ],
+  "y": 452
+ },
+ "note": "1925 ve 1965 sınırları temsilidir",
+ "calculation": {
+  "script": "İskele destekli süreç şablonu (mekanizmalar/iskele-destekli-surec.json), 90 sn, 168 kelime",
+  "1925": "Aqaba and Ma'an attached to the Emirate of Transjordan under British mandate (June 1925)",
+  "1927": "Treaty of Jeddah: Ibn Saud accepts the status quo on Aqaba–Ma'an without recognising it",
+  "1946": "Transjordan independent, 25 May 1946",
+  "1949": "Israeli forces reach Umm Rashrash / Eilat, March 1949",
+  "1965": "Jordan–Saudi agreement: Jordan cedes interior desert, gains about 18 km of Red Sea coast south of Aqaba",
+  "coast_today": "CIA Factbook: Jordan coastline 26 km",
+  "map_coast": "Natural Earth 1:50m coast points (34.973,29.555) to (34.951,29.354); generalised, drawn line is schematic",
+  "reference_date": "2026-12-17",
+  "map_borders": "1925 and 1965 border pieces are schematic (clipped Natural Earth Jordan polygon and a drawn interior-desert polygon); not surveyed lines",
+  "port": "Aqaba port facilities extended southwards along the gained coast after 1965 (general knowledge, not verified here)"
+ },
+ "scenes": [
+  {
+   "mode": "target",
+   "label": "Denize kapısı neden küçük?",
+   "line": "Ürdün haritasında denize inen o geçici çizgiyi gördüğünde,",
+   "source": [
+    0
+   ],
+   "camera": {
+    "zoom": 1.2,
+    "center": [
+     36.5,
+     30.7
+    ],
+    "fit": [
+     [
+      34.6,
+      29.0
+     ],
+     [
+      39.3,
+      29.0
+     ],
+     [
+      39.3,
+      33.4
+     ],
+     [
+      34.6,
+      33.4
+     ]
+    ]
+   },
+   "labels": [
+    "Jordan"
+   ],
+   "beats": [
+    {
+     "at": 0,
+     "do": "fill",
+     "id": "n",
+     "region": {
+      "country": "Jordan",
+      "clip": [
+       [
+        "lat",
+        ">",
+        30.45
+       ]
+      ]
+     },
+     "color": "#ce1126",
+     "note": 1
+    },
+    {
+     "at": 0,
+     "do": "fill",
+     "id": "s",
+     "region": {
+      "country": "Jordan",
+      "clip": [
+       [
+        "lat",
+        "<",
+        30.45
+       ],
+       [
+        "lat",
+        ">",
+        29.47
+       ]
+      ]
+     },
+     "color": "#ce1126"
+    },
+    {
+     "at": 0,
+     "do": "fill",
+     "id": "g",
+     "region": {
+      "country": "Jordan",
+      "clip": [
+       [
+        "lat",
+        "<",
+        29.47
+       ]
+      ]
+     },
+     "color": "#ce1126"
+    },
+    {
+     "at": "denize",
+     "do": "ring",
+     "id": "r1",
+     "pt": [
+      35.0,
+      29.53
+     ],
+     "rx": 100,
+     "ry": 80,
+     "color": "#ffffff"
+    },
+    {
+     "at": "geçici",
+     "do": "line",
+     "id": "l0",
+     "points": [
+      [
+       34.982,
+       29.47
+      ],
+      [
+       35.6,
+       29.47
+      ],
+      [
+       36.45,
+       29.47
+      ],
+      [
+       36.8,
+       29.6
+      ],
+      [
+       37.2,
+       29.55
+      ],
+      [
+       37.75,
+       29.75
+      ],
+      [
+       37.95,
+       30.1
+      ]
+     ],
+     "color": "#ffdc38",
+     "dash": true,
+     "dur": 1.2
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "1925 · İngiltere",
+   "line": "1925'te İngiltere, senin baktığın haritayı yeniden hazırlar ve Akabe ile Maan bölgesini kendi mandası altındaki Ürdün'e katar.",
+   "source": [
+    1,
+    2
+   ],
+   "camera": {
+    "zoom": 1.2,
+    "center": [
+     36.5,
+     30.7
+    ],
+    "fit": [
+     [
+      34.6,
+      29.0
+     ],
+     [
+      39.3,
+      29.0
+     ],
+     [
+      39.3,
+      33.4
+     ],
+     [
+      34.6,
+      33.4
+     ]
+    ]
+   },
+   "labels": [
+    "Jordan"
+   ],
+   "beats": [
+    {
+     "at": "1925",
+     "do": "remove",
+     "ids": [
+      "r1",
+      "l0",
+      "s",
+      "g"
+     ]
+    },
+    {
+     "at": "1925",
+     "do": "year",
+     "value": 1925
+    },
+    {
+     "at": "İngiltere",
+     "do": "stamp",
+     "id": "uk",
+     "text": "İNGİLİZ MANDASI",
+     "pt": [
+      36.7,
+      32.3
+     ],
+     "rot": -5,
+     "size": 48,
+     "color": 1780548
+    },
+    {
+     "at": "Akabe",
+     "do": "fill",
+     "id": "s2",
+     "region": {
+      "country": "Jordan",
+      "clip": [
+       [
+        "lat",
+        "<",
+        30.45
+       ],
+       [
+        "lat",
+        ">",
+        29.47
+       ]
+      ]
+     },
+     "color": "#ce1126"
+    },
+    {
+     "at": "Akabe",
+     "do": "fill",
+     "id": "c",
+     "region": {
+      "poly": [
+       [
+        36.7,
+        29.83
+       ],
+       [
+        36.93,
+        29.9
+       ],
+       [
+        37.2,
+        29.95
+       ],
+       [
+        37.47,
+        30.0
+       ],
+       [
+        37.55,
+        30.14
+       ],
+       [
+        37.63,
+        30.31
+       ],
+       [
+        37.67,
+        30.35
+       ],
+       [
+        37.95,
+        30.1
+       ],
+       [
+        37.75,
+        29.75
+       ],
+       [
+        37.2,
+        29.55
+       ],
+       [
+        36.8,
+        29.6
+       ]
+      ]
+     },
+     "color": "#ce1126"
+    },
+    {
+     "at": "Maan",
+     "do": "ring",
+     "id": "r2",
+     "pt": [
+      35.73,
+      30.2
+     ],
+     "rx": 90,
+     "ry": 70,
+     "color": "#ffffff"
+    },
+    {
+     "at": "katar",
+     "do": "remove",
+     "ids": [
+      "r2",
+      "uk"
+     ]
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "Geçici çizgi",
+   "line": "Haritaya yeni bir sınır çizer ve Akabe'deki o dar kıyıyı Ürdün'de tutmak için bu geçici çizgiyi sıkıca sabitler.",
+   "source": [
+    1,
+    2
+   ],
+   "camera": {
+    "center": [
+     36.4,
+     29.85
+    ],
+    "fit": [
+     [
+      34.5,
+      28.9
+     ],
+     [
+      38.3,
+      28.9
+     ],
+     [
+      38.3,
+      30.9
+     ],
+     [
+      34.5,
+      30.9
+     ]
+    ]
+   },
+   "labels": [
+    "Jordan"
+   ],
+   "beats": [
+    {
+     "at": "sınır",
+     "do": "line",
+     "id": "l25",
+     "points": [
+      [
+       34.982,
+       29.47
+      ],
+      [
+       35.6,
+       29.47
+      ],
+      [
+       36.45,
+       29.47
+      ],
+      [
+       36.8,
+       29.6
+      ],
+      [
+       37.2,
+       29.55
+      ],
+      [
+       37.75,
+       29.75
+      ],
+      [
+       37.95,
+       30.1
+      ]
+     ],
+     "color": "#ffdc38",
+     "dash": true,
+     "dur": 1.6
+    },
+    {
+     "at": "kıyıyı",
+     "do": "ring",
+     "id": "r3",
+     "pt": [
+      35.0,
+      29.53
+     ],
+     "rx": 80,
+     "ry": 64,
+     "color": "#ffffff"
+    },
+    {
+     "at": "tutmak",
+     "do": "remove",
+     "ids": [
+      "r3"
+     ]
+    },
+    {
+     "at": "sabitler",
+     "do": "stamp",
+     "id": "gec",
+     "text": "GEÇİCİ",
+     "rot": -8,
+     "pt": [
+      37.0,
+      29.5
+     ],
+     "dy": 75
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "1927 · İbni Suud",
+   "line": "İbni Suud bu çizgiyi hiçbir zaman tanımaz; ama 1927'den sonra geçici çizgi o dar kıyıyı yerinde tutarken,",
+   "source": [
+    2,
+    3
+   ],
+   "camera": {
+    "center": [
+     36.4,
+     29.85
+    ],
+    "fit": [
+     [
+      34.5,
+      28.9
+     ],
+     [
+      38.3,
+      28.9
+     ],
+     [
+      38.3,
+      30.9
+     ],
+     [
+      34.5,
+      30.9
+     ]
+    ]
+   },
+   "labels": [
+    "Jordan",
+    "Saudi Arabia"
+   ],
+   "beats": [
+    {
+     "at": "İbni",
+     "do": "fill",
+     "id": "sa",
+     "region": {
+      "country": "Saudi Arabia"
+     },
+     "color": "#2e9e5b",
+     "alpha": 0.42,
+     "z": -1
+    },
+    {
+     "at": "tanımaz",
+     "do": "cross",
+     "id": "x1",
+     "pt": [
+      36.9,
+      29.62
+     ]
+    },
+    {
+     "at": "1927",
+     "do": "year",
+     "value": 1927
+    },
+    {
+     "at": "1927",
+     "do": "remove",
+     "ids": [
+      "x1"
+     ]
+    },
+    {
+     "at": "yerinde",
+     "do": "stamp",
+     "id": "ye1",
+     "text": "YERİNDE",
+     "pt": [
+      35.0,
+      29.53
+     ],
+     "dx": -150,
+     "dy": 40,
+     "rot": -6,
+     "size": 46,
+     "color": 1997383
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "1946 · Bağımsızlık",
+   "line": "Ürdün 1946'da bağımsızlığa geçer; bu sırada Akabe, ülkenin denize açılan tek limanı olarak çalışmaya başlar.",
+   "source": [
+    0,
+    1
+   ],
+   "camera": {
+    "zoom": 1.2,
+    "center": [
+     36.5,
+     30.7
+    ],
+    "fit": [
+     [
+      34.6,
+      29.0
+     ],
+     [
+      39.3,
+      29.0
+     ],
+     [
+      39.3,
+      33.4
+     ],
+     [
+      34.6,
+      33.4
+     ]
+    ]
+   },
+   "labels": [
+    "Jordan"
+   ],
+   "beats": [
+    {
+     "at": "1946",
+     "do": "year",
+     "value": 1946
+    },
+    {
+     "at": "1946",
+     "do": "remove",
+     "ids": [
+      "ye1"
+     ]
+    },
+    {
+     "at": "bağımsızlığa",
+     "do": "stamp",
+     "id": "bg",
+     "text": "BAĞIMSIZ",
+     "pt": [
+      36.7,
+      32.2
+     ],
+     "rot": -7,
+     "color": 1997383
+    },
+    {
+     "at": "Akabe",
+     "do": "ring",
+     "id": "r4",
+     "pt": [
+      35.0,
+      29.53
+     ],
+     "rx": 80,
+     "ry": 64,
+     "color": "#ffffff"
+    },
+    {
+     "at": "tek",
+     "do": "stamp",
+     "id": "tl",
+     "text": "TEK LİMAN",
+     "pt": [
+      35.0,
+      29.53
+     ],
+     "dx": -150,
+     "dy": 40,
+     "rot": -6,
+     "size": 46,
+     "color": 1780548
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "1949 · Eilat",
+   "line": "1949'da İsrail batıdaki Eilat'a ulaşır ve kıyının batı ucu kapanır.",
+   "source": [
+    4
+   ],
+   "camera": {
+    "center": [
+     35.05,
+     29.55
+    ],
+    "fit": [
+     [
+      34.55,
+      29.05
+     ],
+     [
+      35.55,
+      29.05
+     ],
+     [
+      35.55,
+      30.05
+     ],
+     [
+      34.55,
+      30.05
+     ]
+    ]
+   },
+   "labels": [
+    "Jordan",
+    "Israel"
+   ],
+   "beats": [
+    {
+     "at": "1949",
+     "do": "year",
+     "value": 1949
+    },
+    {
+     "at": "1949",
+     "do": "remove",
+     "ids": [
+      "bg",
+      "r4",
+      "tl"
+     ]
+    },
+    {
+     "at": "İsrail",
+     "do": "fill",
+     "id": "il",
+     "region": {
+      "country": "Israel"
+     },
+     "color": "#3a7bd5",
+     "alpha": 0.5
+    },
+    {
+     "at": "Eilat",
+     "do": "arrow",
+     "id": "ar",
+     "points": [
+      [
+       34.8,
+       30.35
+      ],
+      [
+       34.92,
+       29.95
+      ],
+      [
+       34.95,
+       29.6
+      ]
+     ],
+     "color": "#3a7bd5",
+     "dur": 1.0
+    },
+    {
+     "at": "kapanır",
+     "do": "cross",
+     "id": "x2",
+     "pt": [
+      34.93,
+      29.56
+     ],
+     "size": 34
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "1965 · Sınır takası",
+   "line": "Ardından 1965'te Ürdün ve Suudi Arabistan, kıyıyı yeniden oluşturmak için masaya oturur; Ürdün karşılığında iç çölden geniş bir toprak verir.",
+   "source": [
+    3
+   ],
+   "camera": {
+    "center": [
+     36.4,
+     29.85
+    ],
+    "fit": [
+     [
+      34.5,
+      28.9
+     ],
+     [
+      38.3,
+      28.9
+     ],
+     [
+      38.3,
+      30.9
+     ],
+     [
+      34.5,
+      30.9
+     ]
+    ]
+   },
+   "labels": [
+    "Jordan",
+    "Saudi Arabia"
+   ],
+   "beats": [
+    {
+     "at": "1965",
+     "do": "year",
+     "value": 1965
+    },
+    {
+     "at": "1965",
+     "do": "remove",
+     "ids": [
+      "ar",
+      "x2"
+     ]
+    },
+    {
+     "at": "masaya",
+     "do": "stamp",
+     "id": "t65",
+     "text": "1965 TAKASI",
+     "xy": [
+      790,
+      610
+     ],
+     "rot": -5,
+     "size": 50,
+     "color": 1780548
+    },
+    {
+     "at": "çölden",
+     "do": "remove",
+     "ids": [
+      "c"
+     ]
+    },
+    {
+     "at": "toprak",
+     "do": "stamp",
+     "id": "vr",
+     "text": "VERİR",
+     "pt": [
+      37.35,
+      29.8
+     ],
+     "rot": -8,
+     "size": 44,
+     "color": 1997383
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "≈ 18 km yeni kıyı",
+   "line": "Sonra güneyde yaklaşık 18 kilometrelik yeni bir sahil, bu gelişmekte olan limanı beslemek için Ürdün'e katılır ve dar kıyıyı genişletir.",
+   "source": [
+    3
+   ],
+   "camera": {
+    "center": [
+     36.4,
+     29.85
+    ],
+    "fit": [
+     [
+      34.5,
+      28.9
+     ],
+     [
+      38.3,
+      28.9
+     ],
+     [
+      38.3,
+      30.9
+     ],
+     [
+      34.5,
+      30.9
+     ]
+    ]
+   },
+   "labels": [
+    "Jordan",
+    "Saudi Arabia"
+   ],
+   "beats": [
+    {
+     "at": "güneyde",
+     "do": "fill",
+     "id": "g2",
+     "region": {
+      "country": "Jordan",
+      "clip": [
+       [
+        "lat",
+        "<",
+        29.47
+       ]
+      ]
+     },
+     "color": "#ce1126"
+    },
+    {
+     "at": "18",
+     "do": "stamp",
+     "id": "al",
+     "text": "+ ≈18 km KIYI",
+     "pt": [
+      35.3,
+      29.2
+     ],
+     "dy": 115,
+     "rot": -6,
+     "size": 44
+    },
+    {
+     "at": "limanı",
+     "do": "ring",
+     "id": "r7",
+     "pt": [
+      35.0,
+      29.53
+     ],
+     "rx": 70,
+     "ry": 60,
+     "color": "#ffffff"
+    },
+    {
+     "at": "genişletir",
+     "do": "remove",
+     "ids": [
+      "t65",
+      "vr"
+     ]
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "Liman güneye büyür",
+   "line": "Liman da bu yeni sahil boyunca güneye doğru büyümeye başlar.",
+   "source": [
+    0,
+    3
+   ],
+   "camera": {
+    "center": [
+     35.05,
+     29.55
+    ],
+    "fit": [
+     [
+      34.55,
+      29.05
+     ],
+     [
+      35.55,
+      29.05
+     ],
+     [
+      35.55,
+      30.05
+     ],
+     [
+      34.55,
+      30.05
+     ]
+    ]
+   },
+   "labels": [
+    "Jordan",
+    "Israel",
+    "Saudi Arabia"
+   ],
+   "beats": [
+    {
+     "at": "Liman",
+     "do": "remove",
+     "ids": [
+      "r7"
+     ]
+    },
+    {
+     "at": "güneye",
+     "do": "arrow",
+     "id": "pg",
+     "points": [
+      [
+       35.02,
+       29.53
+      ],
+      [
+       35.0,
+       29.45
+      ],
+      [
+       34.975,
+       29.38
+      ]
+     ],
+     "color": "#ffdc38",
+     "dur": 1.2
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "Kesinleşti",
+   "line": "Ve kırk yıl içinde Ürdün'ün kıyısı tamamen kesinleşmiş, kalıcı olarak yerinde olacaktır.",
+   "source": [
+    0,
+    3
+   ],
+   "camera": {
+    "center": [
+     36.4,
+     29.85
+    ],
+    "fit": [
+     [
+      34.5,
+      28.9
+     ],
+     [
+      38.3,
+      28.9
+     ],
+     [
+      38.3,
+      30.9
+     ],
+     [
+      34.5,
+      30.9
+     ]
+    ]
+   },
+   "labels": [
+    "Jordan",
+    "Saudi Arabia"
+   ],
+   "beats": [
+    {
+     "at": "kırk",
+     "do": "remove",
+     "ids": [
+      "al",
+      "pg"
+     ]
+    },
+    {
+     "at": "kesinleşmiş",
+     "do": "stamp",
+     "id": "kes",
+     "text": "KESİN",
+     "pt": [
+      36.4,
+      29.45
+     ],
+     "dy": -70,
+     "rot": -6,
+     "size": 50,
+     "color": 1997383
+    },
+    {
+     "at": "yerinde",
+     "do": "stamp",
+     "id": "ye2",
+     "text": "YERİNDE",
+     "pt": [
+      35.0,
+      29.53
+     ],
+     "dx": -150,
+     "dy": 40,
+     "rot": -6,
+     "size": 46,
+     "color": 1997383
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "≈ 26 km",
+   "line": "Bugün Akabe Körfezi'ndeki yaklaşık 26 kilometrelik bu kıyı, tartışmasız biçimde Ürdün'ündür.",
+   "source": [
+    0,
+    3
+   ],
+   "camera": {
+    "center": [
+     35.05,
+     29.55
+    ],
+    "fit": [
+     [
+      34.55,
+      29.05
+     ],
+     [
+      35.55,
+      29.05
+     ],
+     [
+      35.55,
+      30.05
+     ],
+     [
+      34.55,
+      30.05
+     ]
+    ]
+   },
+   "labels": [
+    "Jordan",
+    "Israel",
+    "Saudi Arabia"
+   ],
+   "beats": [
+    {
+     "at": "Bugün",
+     "do": "remove",
+     "ids": [
+      "kes",
+      "ye2"
+     ]
+    },
+    {
+     "at": "26",
+     "do": "line",
+     "id": "cst",
+     "points": [
+      [
+       34.973,
+       29.555
+      ],
+      [
+       34.982,
+       29.484
+      ],
+      [
+       34.951,
+       29.354
+      ]
+     ],
+     "color": "#ffdc38",
+     "w": 12,
+     "dur": 0.9
+    },
+    {
+     "at": "26",
+     "do": "ring",
+     "id": "r5",
+     "pt": [
+      34.97,
+      29.46
+     ],
+     "rx": 70,
+     "ry": 120,
+     "color": "#ffffff"
+    },
+    {
+     "at": "tartışmasız",
+     "do": "stamp",
+     "id": "ts",
+     "text": "≈ 26 km",
+     "pt": [
+      34.97,
+      29.46
+     ],
+     "dx": -200,
+     "rot": -6,
+     "size": 56,
+     "color": 1780548
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "Geçici çizgi silindi",
+   "line": "Ve 1925'ten kalan o geçici çizgi haritadan sonsuza dek silinir.",
+   "source": [
+    1,
+    3
+   ],
+   "camera": {
+    "zoom": 1.2,
+    "center": [
+     36.5,
+     30.7
+    ],
+    "fit": [
+     [
+      34.6,
+      29.0
+     ],
+     [
+      39.3,
+      29.0
+     ],
+     [
+      39.3,
+      33.4
+     ],
+     [
+      34.6,
+      33.4
+     ]
+    ]
+   },
+   "labels": [
+    "Jordan"
+   ],
+   "beats": [
+    {
+     "at": "1925",
+     "do": "remove",
+     "ids": [
+      "ts",
+      "r5"
+     ]
+    },
+    {
+     "at": "geçici",
+     "do": "ring",
+     "id": "r6",
+     "rx": 150,
+     "ry": 60,
+     "color": "#ffffff",
+     "pt": [
+      37.0,
+      29.5
+     ],
+     "dy": 75
+    },
+    {
+     "at": "silinir",
+     "do": "remove",
+     "ids": [
+      "l25",
+      "gec",
+      "r6"
+     ]
+    }
+   ],
+   "count": false
+  }
+ ]
+}

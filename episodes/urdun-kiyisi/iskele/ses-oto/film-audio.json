@@ -1,0 +1,664 @@
+{
+ "events": 48,
+ "flagged": [
+  {
+   "t": 3.98,
+   "do": "year",
+   "text": "1925",
+   "snr": -12.5,
+   "fx": -28.8,
+   "voice": -17.9,
+   "mask": -28.6,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 5.22,
+   "do": "stamp",
+   "text": "İNGİLİZ MANDASI",
+   "snr": -6.6,
+   "fx": -26.9,
+   "voice": -17.7,
+   "mask": -21.8,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 23.38,
+   "do": "cross",
+   "text": "",
+   "snr": -10.8,
+   "fx": -28.9,
+   "voice": -19.5,
+   "mask": -19.7,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 39.69,
+   "do": "arrow",
+   "text": "",
+   "snr": -6.8,
+   "fx": -26.0,
+   "voice": -17.0,
+   "mask": -58.8,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 48.64,
+   "do": "stamp",
+   "text": "1965 TAKASI",
+   "snr": -9.8,
+   "fx": -26.8,
+   "voice": -16.8,
+   "mask": -42.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 54.36,
+   "do": "fill",
+   "text": "",
+   "snr": -10.7,
+   "fx": -32.0,
+   "voice": -15.5,
+   "mask": -13.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 65.11,
+   "do": "arrow",
+   "text": "",
+   "snr": -9.3,
+   "fx": -25.8,
+   "voice": -16.1,
+   "mask": -26.0,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 78.33,
+   "do": "stamp",
+   "text": "≈ 26 km",
+   "snr": -8.9,
+   "fx": -26.9,
+   "voice": -18.9,
+   "mask": -30.8,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 83.47,
+   "do": "ring",
+   "text": "",
+   "snr": -6.8,
+   "fx": -40.5,
+   "voice": -18.3,
+   "mask": -40.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "t": 0,
+   "do": "fill",
+   "text": "",
+   "snr": 10.5,
+   "fx": -28.3,
+   "voice": -64.5,
+   "mask": 51.9,
+   "flags": []
+  },
+  {
+   "t": 1.45,
+   "do": "ring",
+   "text": "",
+   "snr": 3.0,
+   "fx": -38.0,
+   "voice": -15.9,
+   "mask": -32.2,
+   "flags": []
+  },
+  {
+   "t": 2.26,
+   "do": "line",
+   "text": "",
+   "snr": -4.3,
+   "fx": -33.0,
+   "voice": -18.5,
+   "mask": -32.5,
+   "flags": []
+  },
+  {
+   "t": 3.98,
+   "do": "remove",
+   "text": "",
+   "snr": -12.5,
+   "fx": -28.8,
+   "voice": -17.9,
+   "mask": -28.6,
+   "flags": []
+  },
+  {
+   "t": 3.98,
+   "do": "year",
+   "text": "1925",
+   "snr": -12.5,
+   "fx": -28.8,
+   "voice": -17.9,
+   "mask": -28.6,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 5.22,
+   "do": "stamp",
+   "text": "İNGİLİZ MANDASI",
+   "snr": -6.6,
+   "fx": -26.9,
+   "voice": -17.7,
+   "mask": -21.8,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 8.51,
+   "do": "fill",
+   "text": "",
+   "snr": -5.4,
+   "fx": -32.1,
+   "voice": -20.0,
+   "mask": -19.9,
+   "flags": []
+  },
+  {
+   "t": 9.16,
+   "do": "ring",
+   "text": "",
+   "snr": 14.4,
+   "fx": -39.6,
+   "voice": -15.3,
+   "mask": -43.4,
+   "flags": []
+  },
+  {
+   "t": 11.68,
+   "do": "remove",
+   "text": "",
+   "snr": -16.1,
+   "fx": -39.4,
+   "voice": -20.1,
+   "mask": -84.9,
+   "flags": []
+  },
+  {
+   "t": 14.44,
+   "do": "line",
+   "text": "",
+   "snr": -4.1,
+   "fx": -32.5,
+   "voice": -17.6,
+   "mask": -44.7,
+   "flags": []
+  },
+  {
+   "t": 16.39,
+   "do": "ring",
+   "text": "",
+   "snr": 11.3,
+   "fx": -40.1,
+   "voice": -16.7,
+   "mask": -23.1,
+   "flags": []
+  },
+  {
+   "t": 17.18,
+   "do": "remove",
+   "text": "",
+   "snr": -17.5,
+   "fx": -44.3,
+   "voice": -19.2,
+   "mask": -28.0,
+   "flags": []
+  },
+  {
+   "t": 19.31,
+   "do": "stamp",
+   "text": "GEÇİCİ",
+   "snr": -4.3,
+   "fx": -26.9,
+   "voice": -19.6,
+   "mask": -27.6,
+   "flags": []
+  },
+  {
+   "t": 21.16,
+   "do": "fill",
+   "text": "",
+   "snr": 4.3,
+   "fx": -30.5,
+   "voice": -22.7,
+   "mask": 0.2,
+   "flags": []
+  },
+  {
+   "t": 23.38,
+   "do": "cross",
+   "text": "",
+   "snr": -10.8,
+   "fx": -28.9,
+   "voice": -19.5,
+   "mask": -19.7,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 24.35,
+   "do": "remove",
+   "text": "",
+   "snr": 22.0,
+   "fx": -29.9,
+   "voice": -15.8,
+   "mask": -21.5,
+   "flags": []
+  },
+  {
+   "t": 24.35,
+   "do": "year",
+   "text": "1927",
+   "snr": 22.0,
+   "fx": -29.9,
+   "voice": -15.8,
+   "mask": -21.5,
+   "flags": []
+  },
+  {
+   "t": 27.48,
+   "do": "stamp",
+   "text": "YERİNDE",
+   "snr": 0.8,
+   "fx": -26.9,
+   "voice": -15.8,
+   "mask": -34.5,
+   "flags": []
+  },
+  {
+   "t": 29.05,
+   "do": "remove",
+   "text": "",
+   "snr": 21.5,
+   "fx": -29.9,
+   "voice": -15.9,
+   "mask": -42.5,
+   "flags": []
+  },
+  {
+   "t": 29.05,
+   "do": "year",
+   "text": "1946",
+   "snr": 21.5,
+   "fx": -29.9,
+   "voice": -15.9,
+   "mask": -42.5,
+   "flags": []
+  },
+  {
+   "t": 30.26,
+   "do": "stamp",
+   "text": "BAĞIMSIZ",
+   "snr": -1.8,
+   "fx": -26.9,
+   "voice": -16.5,
+   "mask": -32.4,
+   "flags": []
+  },
+  {
+   "t": 32.15,
+   "do": "ring",
+   "text": "",
+   "snr": 10.1,
+   "fx": -41.6,
+   "voice": -19.9,
+   "mask": -41.1,
+   "flags": []
+  },
+  {
+   "t": 34.05,
+   "do": "stamp",
+   "text": "TEK LİMAN",
+   "snr": 7.9,
+   "fx": -26.8,
+   "voice": -17.4,
+   "mask": -37.3,
+   "flags": []
+  },
+  {
+   "t": 37.1,
+   "do": "remove",
+   "text": "",
+   "snr": 7.5,
+   "fx": -29.1,
+   "voice": -26.5,
+   "mask": 3.3,
+   "flags": []
+  },
+  {
+   "t": 37.1,
+   "do": "year",
+   "text": "1949",
+   "snr": 7.5,
+   "fx": -29.1,
+   "voice": -26.5,
+   "mask": 3.3,
+   "flags": []
+  },
+  {
+   "t": 38.65,
+   "do": "fill",
+   "text": "",
+   "snr": -2.5,
+   "fx": -33.1,
+   "voice": -18.6,
+   "mask": -13.2,
+   "flags": []
+  },
+  {
+   "t": 39.69,
+   "do": "arrow",
+   "text": "",
+   "snr": -6.8,
+   "fx": -26.0,
+   "voice": -17.0,
+   "mask": -58.8,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 41.49,
+   "do": "cross",
+   "text": "",
+   "snr": -5.7,
+   "fx": -28.9,
+   "voice": -20.8,
+   "mask": -24.4,
+   "flags": []
+  },
+  {
+   "t": 44.08,
+   "do": "remove",
+   "text": "",
+   "snr": 21.3,
+   "fx": -29.9,
+   "voice": -16.2,
+   "mask": -42.8,
+   "flags": []
+  },
+  {
+   "t": 44.08,
+   "do": "year",
+   "text": "1965",
+   "snr": 21.3,
+   "fx": -29.9,
+   "voice": -16.2,
+   "mask": -42.8,
+   "flags": []
+  },
+  {
+   "t": 48.64,
+   "do": "stamp",
+   "text": "1965 TAKASI",
+   "snr": -9.8,
+   "fx": -26.8,
+   "voice": -16.8,
+   "mask": -42.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 51.77,
+   "do": "stamp",
+   "text": "VERİR",
+   "snr": -0.6,
+   "fx": -26.8,
+   "voice": -18.8,
+   "mask": -35.2,
+   "flags": []
+  },
+  {
+   "t": 54.36,
+   "do": "fill",
+   "text": "",
+   "snr": -10.7,
+   "fx": -32.0,
+   "voice": -15.5,
+   "mask": -13.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 55.3,
+   "do": "stamp",
+   "text": "+ ≈18 km KIYI",
+   "snr": 7.7,
+   "fx": -26.9,
+   "voice": -17.8,
+   "mask": -17.1,
+   "flags": []
+  },
+  {
+   "t": 58.6,
+   "do": "ring",
+   "text": "",
+   "snr": 19.8,
+   "fx": -37.9,
+   "voice": -14.4,
+   "mask": -91.1,
+   "flags": []
+  },
+  {
+   "t": 61.27,
+   "do": "remove",
+   "text": "",
+   "snr": -20.3,
+   "fx": -43.1,
+   "voice": -19.0,
+   "mask": -27.7,
+   "flags": []
+  },
+  {
+   "t": 63.08,
+   "do": "remove",
+   "text": "",
+   "snr": -3.6,
+   "fx": -36.6,
+   "voice": -29.4,
+   "mask": 11.4,
+   "flags": []
+  },
+  {
+   "t": 65.11,
+   "do": "arrow",
+   "text": "",
+   "snr": -9.3,
+   "fx": -25.8,
+   "voice": -16.1,
+   "mask": -26.0,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 68.14,
+   "do": "remove",
+   "text": "",
+   "snr": -22.9,
+   "fx": -42.8,
+   "voice": -18.3,
+   "mask": -43.5,
+   "flags": []
+  },
+  {
+   "t": 70.28,
+   "do": "stamp",
+   "text": "KESİN",
+   "snr": 2.6,
+   "fx": -26.9,
+   "voice": -17.7,
+   "mask": -18.7,
+   "flags": []
+  },
+  {
+   "t": 72.0,
+   "do": "stamp",
+   "text": "YERİNDE",
+   "snr": 13.3,
+   "fx": -27.3,
+   "voice": -16.1,
+   "mask": -39.9,
+   "flags": []
+  },
+  {
+   "t": 74.17,
+   "do": "remove",
+   "text": "",
+   "snr": 2.1,
+   "fx": -36.1,
+   "voice": -30.5,
+   "mask": 29.7,
+   "flags": []
+  },
+  {
+   "t": 76.44,
+   "do": "line",
+   "text": "",
+   "snr": 11.0,
+   "fx": -33.0,
+   "voice": -17.7,
+   "mask": -50.4,
+   "flags": []
+  },
+  {
+   "t": 76.44,
+   "do": "ring",
+   "text": "",
+   "snr": 16.1,
+   "fx": -33.6,
+   "voice": -17.9,
+   "mask": -30.4,
+   "flags": []
+  },
+  {
+   "t": 78.33,
+   "do": "stamp",
+   "text": "≈ 26 km",
+   "snr": -8.9,
+   "fx": -26.9,
+   "voice": -18.9,
+   "mask": -30.8,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 81.62,
+   "do": "remove",
+   "text": "",
+   "snr": -25.5,
+   "fx": -40.3,
+   "voice": -16.1,
+   "mask": -96.6,
+   "flags": []
+  },
+  {
+   "t": 83.47,
+   "do": "ring",
+   "text": "",
+   "snr": -6.8,
+   "fx": -40.5,
+   "voice": -18.3,
+   "mask": -40.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 85.54,
+   "do": "remove",
+   "text": "",
+   "snr": -12.3,
+   "fx": -40.8,
+   "voice": -21.5,
+   "mask": -66.0,
+   "flags": []
+  }
+ ],
+ "speech": {
+  "anlatım": {
+   "oran": 81.3,
+   "farklar": [
+    "maan → mağam",
+    "mandası → manlası",
+    "ürdün e → ürdüne",
+    "akabe deki o dar kıyıyı ürdün de → akabedeki odarkıyı ürdünde",
+    "ibni suud → ibn i sûd",
+    "o dar kıyıyı → odarkıyı",
+    "eilat a → eylata",
+    "suudi → sûd i",
+    "kıyıyı → kıyı",
+    "ürdün e → ürdüne",
+    "kıyıyı → kıyı",
+    "liman da → limanda",
+    "kırk → 40",
+    "ürdün ün → ürdünün",
+    "körfezi ndeki → körfezindeki",
+    "ürdün ündür → ürdünündür",
+    "dek silinir → deksilinir"
+   ]
+  },
+  "karışım": {
+   "oran": 81.9,
+   "farklar": [
+    "akabe → akb",
+    "maan bölgesini → mahmögyesini",
+    "mandası → manlası",
+    "ürdün e katar → ürdüne kadar",
+    "akabe → akb",
+    "o dar kıyıyı ürdün de → odarkıyı ürünle",
+    "suud → sûd",
+    "o dar kıyıyı → odarkıyı",
+    "akabe → akb",
+    "eilat a → eylata",
+    "suudi → sûd",
+    "kıyıyı → kıyı",
+    "ürdün e → ürdüne",
+    "kıyıyı → kıyı",
+    "liman da → limanda",
+    "kırk → 40",
+    "akabe körfezi ndeki → akb körfezindeki",
+    "dek silinir → deksilinir"
+   ]
+  },
+  "kayıp": -0.6
+ },
+ "warnings": [
+  "9 olay işaretli (ayrıntı: film-audio.json)"
+ ]
+}
