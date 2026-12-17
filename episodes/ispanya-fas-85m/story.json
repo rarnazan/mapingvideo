@@ -1,0 +1,1155 @@
+{
+ "country": "Morocco",
+ "lang": "tr",
+ "center": [
+  -4.3,
+  35.205
+ ],
+ "title": "85 metrelik sınır",
+ "hook": "NASIL OLUŞTU?",
+ "flow": true,
+ "base": false,
+ "fills": {},
+ "rate": "-5%",
+ "flags": {
+  "Spain": "es",
+  "Morocco": "ma"
+ },
+ "timeline": {
+  "years": [
+   1564,
+   1934,
+   1956
+  ],
+  "y": 452
+ },
+ "note": "Kayalık ve kıstak ölçeksiz çizildi",
+ "sfx_gain": 0.6,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pe%C3%B1%C3%B3n_de_V%C3%A9lez_de_la_Gomera",
+  "https://es.wikipedia.org/wiki/Pe%C3%B1%C3%B3n_de_V%C3%A9lez_de_la_Gomera",
+  "https://en.wikipedia.org/wiki/Morocco%E2%80%93Spain_border",
+  "https://en.wikipedia.org/wiki/Tombolo",
+  "https://www.naturalearthdata.com/"
+ ],
+ "calculation": {
+  "script": "İskele destekli süreç şablonu (mekanizmalar/iskele-destekli-surec.json), 80 sn, 147 kelime",
+  "1564": "Spain takes (retakes) Peñón de Vélez de la Gomera; first taken 1508, lost 1522",
+  "1934": "A storm deposits sand that joins the island to the Moroccan shore (tombolo)",
+  "1956": "Moroccan independence; the Peñón stays Spanish",
+  "85 m": "Land border about 85 m long, often cited as one of the world's shortest",
+  "mechanism": "Wave shadow and sand build-up are the general tombolo mechanism, not documented step by step for this site",
+  "verified": "General knowledge; primary sources not reachable from this environment"
+ },
+ "scenes": [
+  {
+   "mode": "target",
+   "label": "85 metrelik sınır?",
+   "line": "Fas kıyısındaki o dar kanalı haritada ilk gördüğünde,",
+   "source": [
+    0
+   ],
+   "camera": {
+    "center": [
+     -4.3,
+     37.2
+    ],
+    "fit": [
+     [
+      -9.6,
+      34.0
+     ],
+     [
+      1.0,
+      34.0
+     ],
+     [
+      1.0,
+      41.0
+     ],
+     [
+      -9.6,
+      41.0
+     ]
+    ]
+   },
+   "labels": [
+    "Spain",
+    "Morocco"
+   ],
+   "beats": [
+    {
+     "at": 0,
+     "do": "fill",
+     "id": "es",
+     "region": {
+      "country": "Spain"
+     },
+     "color": "#f1bf00",
+     "alpha": 0.7,
+     "note": 1
+    },
+    {
+     "at": 0,
+     "do": "fill",
+     "id": "ma",
+     "region": {
+      "country": "Morocco"
+     },
+     "color": "#c1272d",
+     "alpha": 0.45
+    },
+    {
+     "at": "kanalı",
+     "do": "ring",
+     "id": "r0",
+     "pt": [
+      -4.3,
+      35.2316
+     ],
+     "rx": 70,
+     "ry": 60,
+     "color": "#ffffff"
+    },
+    {
+     "at": "kanalı",
+     "do": "stamp",
+     "id": "k0",
+     "text": "KANAL",
+     "pt": [
+      -4.3,
+      35.2316
+     ],
+     "dy": -90,
+     "rot": -6,
+     "size": 44,
+     "color": 1793676
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "1564 · İspanya",
+   "line": "1564'te İspanya, senin baktığın kayalığa güçlü bir donanma gönderir ve Vélez de la Gomera adacığını yeniden ele geçirir.",
+   "source": [
+    0,
+    1
+   ],
+   "camera": {
+    "center": [
+     -4.3,
+     35.8
+    ],
+    "fit": [
+     [
+      -5.6,
+      34.8
+     ],
+     [
+      -3.0,
+      34.8
+     ],
+     [
+      -3.0,
+      36.9
+     ],
+     [
+      -5.6,
+      36.9
+     ]
+    ]
+   },
+   "labels": [
+    "Spain",
+    "Morocco"
+   ],
+   "beats": [
+    {
+     "at": "1564'te",
+     "do": "remove",
+     "ids": [
+      "r0",
+      "k0"
+     ]
+    },
+    {
+     "at": "1564'te",
+     "do": "year",
+     "value": 1564
+    },
+    {
+     "at": "donanma",
+     "do": "arrow",
+     "id": "fl",
+     "points": [
+      [
+       -4.504,
+       37.8071
+      ],
+      [
+       -4.555,
+       36.5831
+      ],
+      [
+       -4.334,
+       35.3931
+      ]
+     ],
+     "color": "#ffffff",
+     "dur": 1.2
+    },
+    {
+     "at": "geçirir",
+     "do": "fill",
+     "id": "rk",
+     "region": {
+      "poly": [
+       [
+        -4.266,
+        35.2316
+       ],
+       [
+        -4.26716,
+        35.23468
+       ],
+       [
+        -4.27056,
+        35.23755
+       ],
+       [
+        -4.27596,
+        35.24001
+       ],
+       [
+        -4.283,
+        35.24191
+       ],
+       [
+        -4.2912,
+        35.24309
+       ],
+       [
+        -4.3,
+        35.2435
+       ],
+       [
+        -4.3088,
+        35.24309
+       ],
+       [
+        -4.317,
+        35.24191
+       ],
+       [
+        -4.32404,
+        35.24001
+       ],
+       [
+        -4.32944,
+        35.23755
+       ],
+       [
+        -4.33284,
+        35.23468
+       ],
+       [
+        -4.334,
+        35.2316
+       ],
+       [
+        -4.33284,
+        35.22852
+       ],
+       [
+        -4.32944,
+        35.22565
+       ],
+       [
+        -4.32404,
+        35.22319
+       ],
+       [
+        -4.317,
+        35.22129
+       ],
+       [
+        -4.3088,
+        35.22011
+       ],
+       [
+        -4.3,
+        35.2197
+       ],
+       [
+        -4.2912,
+        35.22011
+       ],
+       [
+        -4.283,
+        35.22129
+       ],
+       [
+        -4.27596,
+        35.22319
+       ],
+       [
+        -4.27056,
+        35.22565
+       ],
+       [
+        -4.26716,
+        35.22852
+       ]
+      ]
+     },
+     "color": "#f1bf00",
+     "alpha": 1
+    },
+    {
+     "at": "geçirir",
+     "do": "ring",
+     "id": "r1",
+     "pt": [
+      -4.3,
+      35.2316
+     ],
+     "rx": 60,
+     "ry": 50,
+     "color": "#ffffff"
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "Kale ve sınır",
+   "line": "Adacığa bir kale kurar ve kayalığın kıyıyla bağını kapatmak için dar kanalı sınır olarak sabitler.",
+   "source": [
+    0,
+    1
+   ],
+   "camera": {
+    "max_r": 170000,
+    "center": [
+     -4.3,
+     35.19
+    ],
+    "fit": [
+     [
+      -4.37,
+      35.13
+     ],
+     [
+      -4.23,
+      35.13
+     ],
+     [
+      -4.23,
+      35.25
+     ],
+     [
+      -4.37,
+      35.25
+     ]
+    ]
+   },
+   "labels": [
+    "Morocco"
+   ],
+   "beats": [
+    {
+     "at": "Adacığa",
+     "do": "remove",
+     "ids": [
+      "fl",
+      "r1"
+     ]
+    },
+    {
+     "at": "kale",
+     "do": "stamp",
+     "id": "kl",
+     "text": "KALE",
+     "pt": [
+      -4.3,
+      35.2316
+     ],
+     "dy": -95,
+     "rot": -5,
+     "size": 46,
+     "color": 11146523
+    },
+    {
+     "at": "kanalı",
+     "do": "fill",
+     "id": "ch",
+     "region": {
+      "poly": [
+       [
+        -4.3204,
+        35.1653
+       ],
+       [
+        -4.2796,
+        35.1653
+       ],
+       [
+        -4.2796,
+        35.2214
+       ],
+       [
+        -4.3204,
+        35.2214
+       ]
+      ]
+     },
+     "color": "#7fd3ff",
+     "alpha": 0.9
+    },
+    {
+     "at": "kapatmak",
+     "do": "cross",
+     "id": "x1",
+     "pt": [
+      -4.3,
+      35.1942
+     ],
+     "size": 34
+    },
+    {
+     "at": "sınır",
+     "do": "stamp",
+     "id": "kn",
+     "text": "KANAL = SINIR",
+     "pt": [
+      -4.3,
+      35.2316
+     ],
+     "dx": 210,
+     "dy": 230,
+     "rot": -6,
+     "size": 44,
+     "color": 1793676
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "≈ 370 yıl",
+   "line": "Kanal, bu sınırı yaklaşık üç yüz yetmiş yıl boyunca denizin tam ortasında yerinde tutarken,",
+   "source": [
+    1
+   ],
+   "camera": {
+    "max_r": 170000,
+    "center": [
+     -4.3,
+     35.19
+    ],
+    "fit": [
+     [
+      -4.37,
+      35.13
+     ],
+     [
+      -4.23,
+      35.13
+     ],
+     [
+      -4.23,
+      35.25
+     ],
+     [
+      -4.37,
+      35.25
+     ]
+    ]
+   },
+   "labels": [
+    "Morocco"
+   ],
+   "beats": [
+    {
+     "at": "Kanal",
+     "do": "remove",
+     "ids": [
+      "kl"
+     ]
+    },
+    {
+     "at": "yetmiş",
+     "do": "ring",
+     "id": "r2",
+     "pt": [
+      -4.3,
+      35.1942
+     ],
+     "rx": 60,
+     "ry": 80,
+     "color": "#ffffff"
+    },
+    {
+     "at": "yerinde",
+     "do": "stamp",
+     "id": "ye1",
+     "text": "YERİNDE",
+     "pt": [
+      -4.3,
+      35.2316
+     ],
+     "dx": -170,
+     "dy": 60,
+     "rot": -6,
+     "size": 44,
+     "color": 1997383
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "Dalga gölgesi",
+   "line": "Kayalık, açık denizden gelen sert dalgaları kırar ve kanalın suları onun gölgesinde yavaşlar.",
+   "source": [
+    2
+   ],
+   "camera": {
+    "max_r": 170000,
+    "center": [
+     -4.3,
+     35.19
+    ],
+    "fit": [
+     [
+      -4.37,
+      35.13
+     ],
+     [
+      -4.23,
+      35.13
+     ],
+     [
+      -4.23,
+      35.25
+     ],
+     [
+      -4.37,
+      35.25
+     ]
+    ]
+   },
+   "labels": [
+    "Morocco"
+   ],
+   "beats": [
+    {
+     "at": "Kayalık",
+     "do": "remove",
+     "ids": [
+      "r2",
+      "ye1"
+     ]
+    },
+    {
+     "at": "dalgaları",
+     "do": "arrow",
+     "id": "w1",
+     "points": [
+      [
+       -4.3765,
+       35.3081
+      ],
+      [
+       -4.351,
+       35.2741
+      ],
+      [
+       -4.3306,
+       35.2469
+      ]
+     ],
+     "color": "#ffffff",
+     "dur": 0.9
+    },
+    {
+     "at": "dalgaları",
+     "do": "arrow",
+     "id": "w2",
+     "points": [
+      [
+       -4.3,
+       35.3166
+      ],
+      [
+       -4.3,
+       35.2826
+      ],
+      [
+       -4.3,
+       35.2503
+      ]
+     ],
+     "color": "#ffffff",
+     "dur": 0.9
+    },
+    {
+     "at": "dalgaları",
+     "do": "arrow",
+     "id": "w3",
+     "points": [
+      [
+       -4.2235,
+       35.3081
+      ],
+      [
+       -4.249,
+       35.2741
+      ],
+      [
+       -4.2694,
+       35.2469
+      ]
+     ],
+     "color": "#ffffff",
+     "dur": 0.9
+    },
+    {
+     "at": "gölgesinde",
+     "do": "stamp",
+     "id": "dg",
+     "text": "DALGA GÖLGESİ",
+     "pt": [
+      -4.3,
+      35.2316
+     ],
+     "dx": -150,
+     "dy": 95,
+     "rot": -5,
+     "size": 40,
+     "color": 1780548
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "Kum birikir",
+   "line": "Bu sırada akıntılar, kıyıdan koparılan ince kumu kanalın dibine yığmaya başlar.",
+   "source": [
+    2
+   ],
+   "camera": {
+    "max_r": 170000,
+    "center": [
+     -4.3,
+     35.19
+    ],
+    "fit": [
+     [
+      -4.37,
+      35.13
+     ],
+     [
+      -4.23,
+      35.13
+     ],
+     [
+      -4.23,
+      35.25
+     ],
+     [
+      -4.37,
+      35.25
+     ]
+    ]
+   },
+   "labels": [
+    "Morocco"
+   ],
+   "beats": [
+    {
+     "at": "Bu",
+     "do": "remove",
+     "ids": [
+      "w1",
+      "w2",
+      "w3",
+      "dg"
+     ]
+    },
+    {
+     "at": "kumu",
+     "do": "arrow",
+     "id": "s1",
+     "points": [
+      [
+       -4.402,
+       35.1517
+      ],
+      [
+       -4.368,
+       35.1602
+      ],
+      [
+       -4.3306,
+       35.1687
+      ]
+     ],
+     "color": "#e9c46a",
+     "dur": 1.0
+    },
+    {
+     "at": "kumu",
+     "do": "arrow",
+     "id": "s2",
+     "points": [
+      [
+       -4.198,
+       35.1976
+      ],
+      [
+       -4.232,
+       35.184
+      ],
+      [
+       -4.2711,
+       35.1721
+      ]
+     ],
+     "color": "#e9c46a",
+     "dur": 1.0
+    },
+    {
+     "at": "yığmaya",
+     "do": "fill",
+     "id": "sd1",
+     "region": {
+      "poly": [
+       [
+        -4.3272,
+        35.1653
+       ],
+       [
+        -4.2728,
+        35.167
+       ],
+       [
+        -4.2932,
+        35.1908
+       ],
+       [
+        -4.3068,
+        35.1908
+       ]
+      ]
+     },
+     "color": "#e9c46a",
+     "alpha": 1,
+     "z": 2
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "1934 · Fırtına",
+   "line": "Ardından 1934'te büyük bir fırtına devreye girer ve kayalıkla kıyı arasındaki bağı yeniden oluşturmak için kanala kum doldurur.",
+   "source": [
+    2,
+    3
+   ],
+   "camera": {
+    "max_r": 170000,
+    "center": [
+     -4.3,
+     35.19
+    ],
+    "fit": [
+     [
+      -4.37,
+      35.13
+     ],
+     [
+      -4.23,
+      35.13
+     ],
+     [
+      -4.23,
+      35.25
+     ],
+     [
+      -4.37,
+      35.25
+     ]
+    ]
+   },
+   "labels": [
+    "Morocco"
+   ],
+   "beats": [
+    {
+     "at": "Ardından",
+     "do": "remove",
+     "ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "at": "1934'te",
+     "do": "year",
+     "value": 1934
+    },
+    {
+     "at": "fırtına",
+     "do": "stamp",
+     "id": "ft",
+     "text": "FIRTINA",
+     "pt": [
+      -4.3,
+      35.2316
+     ],
+     "dy": -95,
+     "rot": -6,
+     "size": 50,
+     "color": 1780548
+    },
+    {
+     "at": "bağı",
+     "do": "remove",
+     "ids": [
+      "x1"
+     ]
+    },
+    {
+     "at": "doldurur",
+     "do": "fill",
+     "id": "sd2",
+     "region": {
+      "poly": [
+       [
+        -4.3153,
+        35.1653
+       ],
+       [
+        -4.2847,
+        35.1653
+       ],
+       [
+        -4.2847,
+        35.2231
+       ],
+       [
+        -4.3153,
+        35.2231
+       ]
+      ]
+     },
+     "color": "#e9c46a",
+     "alpha": 1,
+     "z": 2
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "Kıstak",
+   "line": "Sonra yeni kum dili, bu gelişmekte olan bağı beslemek için dalgalarla yavaş yavaş kalınlaşmaya başlar ve kayalığı Fas kıyısına bağlayan dar ama sağlam bir kıstak oluşturur.",
+   "source": [
+    3
+   ],
+   "camera": {
+    "max_r": 170000,
+    "center": [
+     -4.3,
+     35.19
+    ],
+    "fit": [
+     [
+      -4.37,
+      35.13
+     ],
+     [
+      -4.23,
+      35.13
+     ],
+     [
+      -4.23,
+      35.25
+     ],
+     [
+      -4.37,
+      35.25
+     ]
+    ]
+   },
+   "labels": [
+    "Morocco"
+   ],
+   "beats": [
+    {
+     "at": "Sonra",
+     "do": "remove",
+     "ids": [
+      "ft"
+     ]
+    },
+    {
+     "at": "kalınlaşmaya",
+     "do": "fill",
+     "id": "is",
+     "region": {
+      "poly": [
+       [
+        -4.3306,
+        35.1653
+       ],
+       [
+        -4.2694,
+        35.167
+       ],
+       [
+        -4.2779,
+        35.2231
+       ],
+       [
+        -4.3221,
+        35.2231
+       ]
+      ]
+     },
+     "color": "#e9c46a",
+     "alpha": 1,
+     "z": 2
+    },
+    {
+     "at": "kum",
+     "do": "ring",
+     "id": "r3",
+     "pt": [
+      -4.3,
+      35.1942
+     ],
+     "rx": 70,
+     "ry": 90,
+     "color": "#ffffff"
+    },
+    {
+     "at": "kıstak",
+     "do": "stamp",
+     "id": "ks",
+     "text": "KISTAK",
+     "pt": [
+      -4.3,
+      35.1942
+     ],
+     "dx": -170,
+     "dy": 40,
+     "rot": -6,
+     "size": 44,
+     "color": 9067008
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "1956 · 85 metre",
+   "line": "Ve 1956'da Fas bağımsızlığını kazandığında, kayalık karaya bağlı bir yarımadaya dönüşmüş; İspanya ile Fas arasındaki 85 metrelik kara sınırı artık yerinde olmuştur.",
+   "source": [
+    1,
+    3
+   ],
+   "camera": {
+    "max_r": 170000,
+    "center": [
+     -4.3,
+     35.19
+    ],
+    "fit": [
+     [
+      -4.37,
+      35.13
+     ],
+     [
+      -4.23,
+      35.13
+     ],
+     [
+      -4.23,
+      35.25
+     ],
+     [
+      -4.37,
+      35.25
+     ]
+    ]
+   },
+   "labels": [
+    "Morocco"
+   ],
+   "beats": [
+    {
+     "at": "Ve",
+     "do": "remove",
+     "ids": [
+      "r3",
+      "ks"
+     ]
+    },
+    {
+     "at": "1956'da",
+     "do": "year",
+     "value": 1956
+    },
+    {
+     "at": "yarımadaya",
+     "do": "stamp",
+     "id": "ym",
+     "text": "YARIMADA",
+     "pt": [
+      -4.3,
+      35.2316
+     ],
+     "dy": -90,
+     "rot": -5,
+     "size": 44,
+     "color": 1780548
+    },
+    {
+     "at": "bağımsızlığını",
+     "do": "fill",
+     "id": "ma2",
+     "region": {
+      "country": "Morocco"
+     },
+     "color": "#c1272d",
+     "alpha": 0.55,
+     "z": -1
+    },
+    {
+     "at": "85",
+     "do": "line",
+     "id": "bd",
+     "points": [
+      [
+       -4.3374,
+       35.1976
+      ],
+      [
+       -4.2626,
+       35.1976
+      ]
+     ],
+     "color": "#ff2d2d",
+     "w": 9,
+     "dur": 0.8
+    },
+    {
+     "at": "85",
+     "do": "stamp",
+     "id": "m85",
+     "text": "85 m",
+     "pt": [
+      -4.3,
+      35.1976
+     ],
+     "dx": -160,
+     "dy": 30,
+     "rot": -6,
+     "size": 60,
+     "color": 11146523
+    },
+    {
+     "at": "yerinde",
+     "do": "stamp",
+     "id": "ye2",
+     "text": "YERİNDE",
+     "pt": [
+      -4.3,
+      35.1976
+     ],
+     "dx": -160,
+     "dy": 120,
+     "rot": -6,
+     "size": 42,
+     "color": 1997383
+    }
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "Kanal silindi",
+   "line": "Ve kayalığı yüzyıllarca kıyıdan ayıran o kanal, haritadan sonsuza dek silinir.",
+   "source": [
+    3
+   ],
+   "camera": {
+    "max_r": 170000,
+    "center": [
+     -4.3,
+     35.19
+    ],
+    "fit": [
+     [
+      -4.37,
+      35.13
+     ],
+     [
+      -4.23,
+      35.13
+     ],
+     [
+      -4.23,
+      35.25
+     ],
+     [
+      -4.37,
+      35.25
+     ]
+    ]
+   },
+   "labels": [
+    "Morocco"
+   ],
+   "beats": [
+    {
+     "at": "Ve",
+     "do": "remove",
+     "ids": [
+      "ye2",
+      "ym"
+     ]
+    },
+    {
+     "at": "kanal",
+     "do": "ring",
+     "id": "r4",
+     "pt": [
+      -4.3,
+      35.2316
+     ],
+     "dx": 210,
+     "dy": 230,
+     "rx": 170,
+     "ry": 55,
+     "color": "#ffffff"
+    },
+    {
+     "at": "silinir",
+     "do": "remove",
+     "ids": [
+      "kn",
+      "r4",
+      "ch"
+     ]
+    }
+   ],
+   "count": false
+  }
+ ]
+}

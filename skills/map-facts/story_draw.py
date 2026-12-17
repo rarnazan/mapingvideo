@@ -57,7 +57,7 @@ class Story(Paint, Flow):
             self.voice, self.caps, self.hits = read_take(take, [s["line"] for s in j["scenes"]], self.zh)
         else:
             self.voice, self.caps, self.hits = asyncio.run(
-                narrate(j["scenes"], "zh-CN-YunxiNeural" if self.zh else voice, Path.home() / ".cache/map-facts"))
+                narrate(j["scenes"], "zh-CN-YunxiNeural" if self.zh else voice, Path.home() / ".cache/map-facts", j.get("rate", "+0%")))
         self.duration = float(sp.check_output(
             ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(self.voice)])) + 0.5
         self.whoosh = [max(0.02, h - 0.12) for h in self.hits]
@@ -99,7 +99,7 @@ class Story(Paint, Flow):
                 self.c.drawPath(path, pen(W, 0.9 * a, 2.2))
 
     def badge(self, code, x, y, r, a=1.0):
-        """A round flag on a white rim, drawn from geometry (tr, jp, jo, gr)."""
+        """A round flag on a white rim, drawn from geometry (tr, jp, jo, gr, es, ma)."""
         if a <= 0:
             return
         self.layer(x, y, r / 60)
@@ -130,6 +130,14 @@ class Story(Paint, Flow):
             self.rect(-57, -57, 114 * 5 / 9, 114 * 5 / 9, 0x0D5EAF, a)
             self.rect(-57 + 114 * 2 / 9, -57, 114 / 9, 114 * 5 / 9, W, a)
             self.rect(-57, -57 + 114 * 2 / 9, 114 * 5 / 9, 114 / 9, W, a)
+        elif code == "es":
+            self.rect(-57, -57, 114, 114, 0xAA151B, a)
+            self.rect(-57, -28.5, 114, 57, 0xF1BF00, a)
+        elif code == "ma":
+            self.rect(-57, -57, 114, 114, 0xC1272D, a)
+            star = sk.Path()
+            star.addPoly([(27 * cos(-pi / 2 + k * 4 * pi / 5), 27 * sin(-pi / 2 + k * 4 * pi / 5)) for k in range(5)], True)
+            self.c.drawPath(star, pen(0x006233, a, 6))
         elif code == "jp":
             self.rect(-57, -57, 114, 114, W, a)
             self.dot(0, 0, 34, 0xBC002D, a)
@@ -234,7 +242,8 @@ class Story(Paint, Flow):
             ce = c.get("center", self.center)
             cam = dict(lon=ce[0], lat=ce[1], r=1, pitch=c.get("pitch", 0), heading=c.get("heading", 0))
             pts = np.array(c.get("fit") or self.hull, "f8")
-            r = min(9000, max(430, fit(pts, cam) * float(c.get("zoom", 1))))
+            top = float(c.get("max_r", 9000))           # max_r: allow closer shots (r grows as the camera nears)
+            r = min(top, max(430, fit(pts, cam, hi=top) * float(c.get("zoom", 1))))
             return lambda q: dict(cam, r=r * (1 + 0.035 * q))
         zoom = float(c.get("zoom", 1))
         pts = np.array(s.get("points") or self.hull, "f8")

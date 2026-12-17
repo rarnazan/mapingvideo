@@ -1,3 +1,4 @@
+import math
 """Flow mode: a still map that changes on the spoken word.
 
 The camera holds; the map carries the motion. Each scene may list beats:
@@ -123,6 +124,14 @@ class Flow:
         flash = exp(-d * 3.5)
         for p in e["parts"]:
             xy, ok = self.screen(p, 1.5 / self.r)
+            if ok.mean() < 0.5 and getattr(self.v, "lon", None) is not None:   # close-ups: cut the shape to the view first
+                w = math.degrees(1.5 * 1920 / self.v.r)
+                for ax, c in ((0, self.v.lon), (1, self.v.lat)):
+                    if len(p) >= 3:
+                        p = clip(clip(p, ax, c - w, False), ax, c + w, True)
+                if len(p) < 3:
+                    continue
+                xy, ok = self.screen(p, 1.5 / self.r)
             if ok.mean() < 0.5:
                 continue
             path = sk.Path()

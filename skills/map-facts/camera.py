@@ -35,6 +35,7 @@ class View:
 
     def __init__(self, lon, lat, r, pitch=0, heading=0):
         self.r, h = r, F / r
+        self.lon, self.lat = lon, lat
         p, q = math.radians(pitch), math.radians(heading)
         up = unit(lon, lat)
         l, b = math.radians(lon), math.radians(lat)
@@ -182,10 +183,10 @@ def ground(v, w, lines=0.42):
     return m
 
 
-def fit(points, cam, box=(120, 960, 430, 1260), alt=0.0):
+def fit(points, cam, box=(120, 960, 430, 1260), alt=0.0, hi=9000.0):
     """Closest zoom at which every point sits inside the safe box for this tilt and heading."""
     pts = np.asarray(points, "f8")
-    lo, hi = 420.0, 9000.0
+    lo = 420.0
     for _ in range(26):
         r = math.sqrt(lo * hi)
         xy, ok = View(cam["lon"], cam["lat"], r, cam["pitch"], cam["heading"]).put(pts[:, 0], pts[:, 1], np.full(len(pts), alt))

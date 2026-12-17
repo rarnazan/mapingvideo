@@ -66,7 +66,9 @@ Set `"flow": true` and the camera holds a top-down view; motion comes from the m
 
 `do` is one of `fill` (country, clipped country or `poly`), `line`, `arrow`, `stamp`, `ring`, `cross`, `year` (moves the bar from story-level `"timeline": {"years": [...]}`), `remove`. Elements stay until removed. `"base": false` leaves the focus country unpainted so beats can build it. A missing word stops the build; gaps over 5 s without a new event are reported (`Story.gaps()`). Every beat gets its own generated sound effect (`"sfx": false` turns them off). `"note"` prints a small caveat line, for example when borders are schematic.
 
-`"sfx_gain"` (story key, default 1.0) scales every sound effect; 0.6 is about 4 dB quieter.
+Scene `camera` may set `"max_r"` (default 9000) to zoom closer than about 1°; the satellite texture softens past ~20000.
+
+`"rate"` (story key, e.g. "-5%") sets the Edge TTS speaking rate, to land a target length without padding the script. `"sfx_gain"` (story key, default 1.0) scales every sound effect; 0.6 is about 4 dB quieter.
 
 ## Audio check
 
