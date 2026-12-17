@@ -53,6 +53,23 @@ The film is shot with a real camera over the globe. It opens in space, dives to 
 
 `zoom` 0.4–3 (1 fits the subject), `pitch` 0–62 degrees of tilt, `heading` degrees of turn. Change the move from scene to scene, keep at most two `top` scenes, and end on `pullback`. A country in focus rises out of the map by itself. Numbers in `height`, `width` and `route` labels count up.
 
+## Flow mode: a still map that changes on the word
+
+Set `"flow": true` and the camera holds a top-down view; motion comes from the map instead. Each scene's `camera` may give `center` and `fit` (points to frame). Give scenes `beats`, each tied to a word of that scene's line (prefix, case and suffix ignored) or to seconds from the scene start:
+
+```json
+{"at": "Maan", "do": "fill", "id": "south", "region": {"country": "Jordan", "clip": [["lat", "<", 30.45]]}, "color": "#ce1126"}
+{"at": "sınır", "do": "line", "id": "l25", "points": [[34.98, 29.47], [36.45, 29.47]], "dash": true, "dur": 1.6}
+{"at": "sabitler", "do": "stamp", "id": "gec", "text": "GEÇİCİ", "pt": [37.0, 29.5], "dy": 75, "rot": -8}
+{"at": "silinir", "do": "remove", "ids": ["l25", "gec"]}
+```
+
+`do` is one of `fill` (country, clipped country or `poly`), `line`, `arrow`, `stamp`, `ring`, `cross`, `year` (moves the bar from story-level `"timeline": {"years": [...]}`), `remove`. Elements stay until removed. `"base": false` leaves the focus country unpainted so beats can build it. A missing word stops the build; gaps over 5 s without a new event are reported (`Story.gaps()`). Every beat gets its own generated sound effect (`"sfx": false` turns them off). `"note"` prints a small caveat line, for example when borders are schematic.
+
+## Audio check
+
+After encoding, `render` checks the mix without ears (`audio_check.py`) and writes `film-audio.json`, `film-spec-1..3.png` and `film-closeups.png`: spectrograms of voice, effects and mix with every event marked, per-event audibility in the effect's own bands, a warning when an effect covers the 1–4 kHz speech band under loud voice, and a speech test that transcribes the voice alone and the mix and compares both with the script. The summary lands in `film-qc.json`. It reports and never blocks. `--no-asr` skips the speech test (about a minute); `--no-audio-check` or `"audio_check": false` skips it all.
+
 ## Voice
 
 `--plan` writes `out/voice.txt`, the exact prompt for a Flowith voice-over (`generate_audio`, voiceover, Seed Audio 1.5). Save the result and pass it with `--take voice.mp3`. Captions keep your spelling; only the timing comes from the recording. Without `--take` the film uses the online Edge voice.

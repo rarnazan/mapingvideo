@@ -10,7 +10,7 @@ def stamp(t):
     )
 
 
-def render(m, out, name="film", fps=30):
+def render(m, out, name="film", fps=30, audio_check=True, asr=True):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     t0 = time.monotonic()
@@ -31,7 +31,8 @@ def render(m, out, name="film", fps=30):
     (out / (name + ".srt")).write_text("\n".join(srt))
     with tempfile.TemporaryDirectory() as d:
         audio = Path(d) / "mix.wav"
-        mix(m, audio)
+        stems = {}
+        mix(m, audio, stems)
         with sp.Popen(
             [
                 "ffmpeg",
@@ -116,5 +117,13 @@ def render(m, out, name="film", fps=30):
         pages=len(m.caps),
         bytes=mp.stat().st_size,
     )
+    j = getattr(m, "j", {})
+    if audio_check and j.get("audio_check", True):
+        from audio_check import run as check_audio
+        try:
+            probe.update(check_audio(m, stems, out, name, asr and j.get("asr", True)))
+        except Exception as e:                      # the check reports; it never blocks a finished film
+            probe.update(audio_check_error=repr(e))
+        probe["render_and_check_seconds"] = round(time.monotonic() - t0, 2)
     print(probe, flush=True)
-    (out / (name + "-qc.json")).write_text(json.dumps(probe, indent=2))
+    (out / (name + "-qc.json")).write_text(json.dumps(probe, indent=2, ensure_ascii=False))

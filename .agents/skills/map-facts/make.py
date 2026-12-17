@@ -18,6 +18,8 @@ p.add_argument(
 )
 p.add_argument("--width", type=int, choices=[360, 720, 1080])
 p.add_argument("--voice", default="en-US-AndrewNeural", help="online fallback voice")
+p.add_argument("--no-audio-check", action="store_true", help="skip the spectrogram and level check after rendering")
+p.add_argument("--no-asr", action="store_true", help="run the audio check without the speech-to-text test")
 p.add_argument("--take", type=Path, help="Flowith voice-over of out/voice.txt; the film is timed to it")
 p.add_argument("--plan", action="store_true")
 a = p.parse_args()
@@ -79,4 +81,4 @@ else:
     (a.out / "sources.json").write_text(json.dumps(j, indent=2, ensure_ascii=False))
     if not a.plan:
         film = Story(j, a.width or 720, a.voice, a.take)
-        render(film, a.out, "film")
+        render(film, a.out, "film", audio_check=not a.no_audio_check, asr=not a.no_asr)

@@ -1,0 +1,698 @@
+{
+ "events": 49,
+ "flagged": [
+  {
+   "t": 0,
+   "do": "fill",
+   "text": "",
+   "snr": -1.3,
+   "fx": -28.1,
+   "voice": -19.0,
+   "mask": 10.7,
+   "flags": [
+    "konuşma bandını örtüyor"
+   ]
+  },
+  {
+   "t": 11.32,
+   "do": "stamp",
+   "text": "İNGİLİZ MANDASI",
+   "snr": -7.8,
+   "fx": -26.9,
+   "voice": -17.3,
+   "mask": -21.5,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 13.8,
+   "do": "fill",
+   "text": "",
+   "snr": -6.5,
+   "fx": -32.1,
+   "voice": -18.0,
+   "mask": -21.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 25.96,
+   "do": "cross",
+   "text": "",
+   "snr": -10.9,
+   "fx": -29.1,
+   "voice": -17.9,
+   "mask": -22.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 26.82,
+   "do": "year",
+   "text": "1927",
+   "snr": -18.0,
+   "fx": -29.8,
+   "voice": -15.9,
+   "mask": -47.8,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 37.75,
+   "do": "ring",
+   "text": "",
+   "snr": -14.6,
+   "fx": -38.6,
+   "voice": -18.3,
+   "mask": -81.9,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 47.88,
+   "do": "year",
+   "text": "1949",
+   "snr": -6.8,
+   "fx": -29.8,
+   "voice": -15.8,
+   "mask": -44.4,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 50.41,
+   "do": "arrow",
+   "text": "",
+   "snr": -6.3,
+   "fx": -25.8,
+   "voice": -16.8,
+   "mask": -42.0,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 55.66,
+   "do": "cross",
+   "text": "",
+   "snr": -7.4,
+   "fx": -28.7,
+   "voice": -17.8,
+   "mask": -21.5,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 81.14,
+   "do": "stamp",
+   "text": "≈ 26 km",
+   "snr": -11.3,
+   "fx": -26.9,
+   "voice": -18.5,
+   "mask": -46.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 86.56,
+   "do": "ring",
+   "text": "",
+   "snr": -9.5,
+   "fx": -41.0,
+   "voice": -18.0,
+   "mask": -92.0,
+   "flags": [
+    "zor duyulur"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "t": 0,
+   "do": "fill",
+   "text": "",
+   "snr": -1.3,
+   "fx": -28.1,
+   "voice": -19.0,
+   "mask": 10.7,
+   "flags": [
+    "konuşma bandını örtüyor"
+   ]
+  },
+  {
+   "t": 1.51,
+   "do": "ring",
+   "text": "",
+   "snr": 1.3,
+   "fx": -42.6,
+   "voice": -18.2,
+   "mask": -48.5,
+   "flags": []
+  },
+  {
+   "t": 2.76,
+   "do": "stamp",
+   "text": "NEDEN?",
+   "snr": -1.7,
+   "fx": -26.8,
+   "voice": -21.4,
+   "mask": -40.7,
+   "flags": []
+  },
+  {
+   "t": 4.89,
+   "do": "remove",
+   "text": "",
+   "snr": -23.0,
+   "fx": -40.4,
+   "voice": -15.3,
+   "mask": -84.2,
+   "flags": []
+  },
+  {
+   "t": 6.76,
+   "do": "stamp",
+   "text": "1925 ÖNCESİ",
+   "snr": 1.7,
+   "fx": -26.8,
+   "voice": -16.8,
+   "mask": -43.1,
+   "flags": []
+  },
+  {
+   "t": 9.82,
+   "do": "remove",
+   "text": "",
+   "snr": 3.0,
+   "fx": -28.9,
+   "voice": -26.3,
+   "mask": 6.2,
+   "flags": []
+  },
+  {
+   "t": 9.82,
+   "do": "year",
+   "text": "1925",
+   "snr": 3.0,
+   "fx": -28.9,
+   "voice": -26.3,
+   "mask": 6.2,
+   "flags": []
+  },
+  {
+   "t": 11.32,
+   "do": "stamp",
+   "text": "İNGİLİZ MANDASI",
+   "snr": -7.8,
+   "fx": -26.9,
+   "voice": -17.3,
+   "mask": -21.5,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 13.8,
+   "do": "fill",
+   "text": "",
+   "snr": -6.5,
+   "fx": -32.1,
+   "voice": -18.0,
+   "mask": -21.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 14.35,
+   "do": "ring",
+   "text": "",
+   "snr": 6.0,
+   "fx": -41.4,
+   "voice": -14.8,
+   "mask": -32.2,
+   "flags": []
+  },
+  {
+   "t": 15.14,
+   "do": "remove",
+   "text": "",
+   "snr": -16.5,
+   "fx": -43.7,
+   "voice": -20.3,
+   "mask": -44.2,
+   "flags": []
+  },
+  {
+   "t": 17.89,
+   "do": "line",
+   "text": "",
+   "snr": -4.3,
+   "fx": -33.6,
+   "voice": -17.5,
+   "mask": -31.4,
+   "flags": []
+  },
+  {
+   "t": 20.39,
+   "do": "ring",
+   "text": "",
+   "snr": 11.5,
+   "fx": -39.6,
+   "voice": -16.2,
+   "mask": -23.3,
+   "flags": []
+  },
+  {
+   "t": 21.12,
+   "do": "remove",
+   "text": "",
+   "snr": -30.0,
+   "fx": -45.6,
+   "voice": -15.0,
+   "mask": -56.6,
+   "flags": []
+  },
+  {
+   "t": 22.89,
+   "do": "stamp",
+   "text": "GEÇİCİ",
+   "snr": -4.8,
+   "fx": -26.9,
+   "voice": -19.2,
+   "mask": -44.7,
+   "flags": []
+  },
+  {
+   "t": 24.74,
+   "do": "fill",
+   "text": "",
+   "snr": 2.7,
+   "fx": -30.7,
+   "voice": -23.5,
+   "mask": -0.2,
+   "flags": []
+  },
+  {
+   "t": 25.96,
+   "do": "cross",
+   "text": "",
+   "snr": -10.9,
+   "fx": -29.1,
+   "voice": -17.9,
+   "mask": -22.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 26.82,
+   "do": "year",
+   "text": "1927",
+   "snr": -18.0,
+   "fx": -29.8,
+   "voice": -15.9,
+   "mask": -47.8,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 28.75,
+   "do": "remove",
+   "text": "",
+   "snr": -5.3,
+   "fx": -26.7,
+   "voice": -18.6,
+   "mask": -41.5,
+   "flags": []
+  },
+  {
+   "t": 28.75,
+   "do": "stamp",
+   "text": "DURUMA UYAR",
+   "snr": -5.3,
+   "fx": -26.7,
+   "voice": -18.6,
+   "mask": -41.5,
+   "flags": []
+  },
+  {
+   "t": 30.79,
+   "do": "remove",
+   "text": "",
+   "snr": -23.3,
+   "fx": -41.2,
+   "voice": -16.5,
+   "mask": -74.9,
+   "flags": []
+  },
+  {
+   "t": 33.3,
+   "do": "year",
+   "text": "1946",
+   "snr": 21.0,
+   "fx": -30.0,
+   "voice": -15.3,
+   "mask": -20.5,
+   "flags": []
+  },
+  {
+   "t": 34.56,
+   "do": "stamp",
+   "text": "BAĞIMSIZ",
+   "snr": 7.4,
+   "fx": -26.9,
+   "voice": -15.8,
+   "mask": -46.9,
+   "flags": []
+  },
+  {
+   "t": 37.75,
+   "do": "ring",
+   "text": "",
+   "snr": -14.6,
+   "fx": -38.6,
+   "voice": -18.3,
+   "mask": -81.9,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 39.71,
+   "do": "stamp",
+   "text": "TEK LİMAN",
+   "snr": 9.7,
+   "fx": -26.8,
+   "voice": -17.1,
+   "mask": -39.8,
+   "flags": []
+  },
+  {
+   "t": 43.05,
+   "do": "remove",
+   "text": "",
+   "snr": -26.3,
+   "fx": -42.0,
+   "voice": -18.9,
+   "mask": -125.3,
+   "flags": []
+  },
+  {
+   "t": 45.05,
+   "do": "remove",
+   "text": "",
+   "snr": -25.1,
+   "fx": -41.3,
+   "voice": -17.9,
+   "mask": -122.5,
+   "flags": []
+  },
+  {
+   "t": 47.88,
+   "do": "year",
+   "text": "1949",
+   "snr": -6.8,
+   "fx": -29.8,
+   "voice": -15.8,
+   "mask": -44.4,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 49.14,
+   "do": "fill",
+   "text": "",
+   "snr": -1.3,
+   "fx": -31.5,
+   "voice": -19.7,
+   "mask": -14.4,
+   "flags": []
+  },
+  {
+   "t": 50.41,
+   "do": "arrow",
+   "text": "",
+   "snr": -6.3,
+   "fx": -25.8,
+   "voice": -16.8,
+   "mask": -42.0,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 52.8,
+   "do": "ring",
+   "text": "",
+   "snr": -3.5,
+   "fx": -38.6,
+   "voice": -21.8,
+   "mask": -57.2,
+   "flags": []
+  },
+  {
+   "t": 55.66,
+   "do": "cross",
+   "text": "",
+   "snr": -7.4,
+   "fx": -28.7,
+   "voice": -17.8,
+   "mask": -21.5,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 56.19,
+   "do": "stamp",
+   "text": "SIKIŞIR",
+   "snr": 7.1,
+   "fx": -26.9,
+   "voice": -18.7,
+   "mask": -28.4,
+   "flags": []
+  },
+  {
+   "t": 58.96,
+   "do": "remove",
+   "text": "",
+   "snr": -3.7,
+   "fx": -29.4,
+   "voice": -16.0,
+   "mask": -46.5,
+   "flags": []
+  },
+  {
+   "t": 58.96,
+   "do": "year",
+   "text": "1965",
+   "snr": -3.7,
+   "fx": -29.4,
+   "voice": -16.0,
+   "mask": -46.5,
+   "flags": []
+  },
+  {
+   "t": 61.96,
+   "do": "stamp",
+   "text": "1965 TAKASI",
+   "snr": 4.5,
+   "fx": -26.8,
+   "voice": -15.6,
+   "mask": -39.0,
+   "flags": []
+  },
+  {
+   "t": 65.61,
+   "do": "stamp",
+   "text": "VERİR",
+   "snr": -4.4,
+   "fx": -26.8,
+   "voice": -22.0,
+   "mask": -44.0,
+   "flags": []
+  },
+  {
+   "t": 68.65,
+   "do": "fill",
+   "text": "",
+   "snr": -2.9,
+   "fx": -31.6,
+   "voice": -16.0,
+   "mask": -15.5,
+   "flags": []
+  },
+  {
+   "t": 70.15,
+   "do": "stamp",
+   "text": "+ ≈18 km KIYI",
+   "snr": 10.4,
+   "fx": -26.9,
+   "voice": -16.3,
+   "mask": -36.1,
+   "flags": []
+  },
+  {
+   "t": 71.44,
+   "do": "remove",
+   "text": "",
+   "snr": -18.4,
+   "fx": -45.5,
+   "voice": -21.3,
+   "mask": -32.3,
+   "flags": []
+  },
+  {
+   "t": 75.04,
+   "do": "remove",
+   "text": "",
+   "snr": -4.2,
+   "fx": -27.1,
+   "voice": -16.6,
+   "mask": -21.4,
+   "flags": []
+  },
+  {
+   "t": 75.35,
+   "do": "stamp",
+   "text": "KESİN",
+   "snr": 7.4,
+   "fx": -26.9,
+   "voice": -17.0,
+   "mask": -20.9,
+   "flags": []
+  },
+  {
+   "t": 77.84,
+   "do": "remove",
+   "text": "",
+   "snr": 4.2,
+   "fx": -40.6,
+   "voice": -30.1,
+   "mask": -16.6,
+   "flags": []
+  },
+  {
+   "t": 79.03,
+   "do": "line",
+   "text": "",
+   "snr": 11.5,
+   "fx": -32.4,
+   "voice": -16.8,
+   "mask": -34.3,
+   "flags": []
+  },
+  {
+   "t": 79.03,
+   "do": "ring",
+   "text": "",
+   "snr": 15.5,
+   "fx": -32.4,
+   "voice": -16.6,
+   "mask": -81.7,
+   "flags": []
+  },
+  {
+   "t": 81.14,
+   "do": "stamp",
+   "text": "≈ 26 km",
+   "snr": -11.3,
+   "fx": -26.9,
+   "voice": -18.5,
+   "mask": -46.1,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 84.75,
+   "do": "remove",
+   "text": "",
+   "snr": -23.9,
+   "fx": -39.9,
+   "voice": -15.9,
+   "mask": -76.8,
+   "flags": []
+  },
+  {
+   "t": 86.56,
+   "do": "ring",
+   "text": "",
+   "snr": -9.5,
+   "fx": -41.0,
+   "voice": -18.0,
+   "mask": -92.0,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 88.89,
+   "do": "remove",
+   "text": "",
+   "snr": -13.8,
+   "fx": -39.4,
+   "voice": -20.6,
+   "mask": -75.2,
+   "flags": []
+  }
+ ],
+ "speech": {
+  "anlatım": {
+   "oran": 84.2,
+   "farklar": [
+    "ürdün ün → ürdünün",
+    "te → de",
+    "mandası → manadası",
+    "ürdün e → ürdüne",
+    "maan → man",
+    "akabe deki → akabedeki",
+    "dar kıyıyı ürdün e → darkıyı ürdüne",
+    "ibni suud → ibn i suğut",
+    "kıyıyı ürdün ün → kıyı ürdünün",
+    "eilat → eylat",
+    "te → de",
+    "suudi → suğdu",
+    "kırk → 40",
+    "ürdün ün → ürdünün",
+    "ten → den",
+    "dek silinir → deksilinir"
+   ]
+  },
+  "karışım": {
+   "oran": 85.4,
+   "farklar": [
+    "ürdün ün → ürdünün",
+    "te → de",
+    "ürdün e → ürdüne",
+    "maan → man",
+    "akabe deki → akabedeki",
+    "kıyıyı ürdün e → kıyı ürdüne",
+    "ibni suud → ibn i sur",
+    "kıyıyı ürdün ün → kıyı ürdünün",
+    "eilat → eylat",
+    "te → de",
+    "suudi → sur de",
+    "kırk → 40",
+    "ürdün ün → ürdünün",
+    "ten → den",
+    "dek silinir → deksilinir"
+   ]
+  },
+  "kayıp": -1.2
+ },
+ "warnings": [
+  "11 olay işaretli (ayrıntı: film-audio.json)"
+ ]
+}
