@@ -165,12 +165,23 @@ class Story(Paint):
         tip, ok2 = self.v.put(L["lon"], np.minimum(89.9, L["lat"] + L["deg"]), np.zeros(len(L["lon"])))
         span = np.hypot(*(tip - xy).T)
         taken = [(80, 250, 1000, 390), (60, 1310, 1020, 1430)]     # title tag and captions stay clear
+        scene = self.j["scenes"][self.idx] if getattr(self, "idx", None) is not None else {}
+        want = scene.get("labels", self.j.get("labels"))
+        if want is None:                                   # by default only the story's own countries
+            want = [self.j["country"], *self.fill, *self.flags]
+        pick = None if want == "all" else set(want)
         for i in np.flatnonzero(ok & ok2):
-            focus = L["key"][i] == self.j["country"]
-            raw = span[i] * (0.40 if focus else 0.32)
-            if raw < (6 if focus else 7):
+            if pick is not None and L["key"][i] not in pick:
                 continue
-            sz = max(30, min(60, raw)) if focus else max(21, min(44, raw))
+            focus = L["key"][i] == self.j["country"]
+            late = scene.get("labels_at", 0) if not focus else 0
+            if late and (self.t - self.hits[self.idx]) < late:
+                continue
+            raw = span[i] * (0.40 if focus else 0.32)
+            if raw < (6 if focus else 7) and pick is None:
+                continue
+            raw = max(raw, 12) if pick is not None else raw
+            sz = max(30, min(60, raw)) if focus else max(21 if pick is None else 26, min(44, raw))
             x, y = xy[i]
             if not (-40 < x < 1120 and 120 < y < 1920):
                 continue
@@ -433,9 +444,11 @@ class Story(Paint):
             cam = dict(lon=self.center[0], lat=self.center[1], r=1, pitch=36, heading=-16)
             cam["r"] = fit(self.hull, cam, (110, 970, 640, 1290)) if len(self.hull) > 1 else 2600
             idx, d = 0, 9
+            self.idx = 0
         else:
             idx = max(0, int(np.searchsorted(self.hits, t, side="right")) - 1)
             s, d = self.j["scenes"][idx], t - self.hits[idx]
+            self.idx = idx
             cam, im = self.ahead(t)
         if cover:
             im = ground(View(**cam), self.width)
@@ -483,7 +496,11 @@ class Story(Paint):
         self.shade()
         self.tag(d + 0.02 if idx else d - 0.25, self.count(s["label"], u if mode in ("height", "width", "route") and s.get("count", True) else 1), 540, 318, 104, Y if idx % 2 else W, 900)
         if not cover and s.get("card"):
-            self.card(s["card"], d - 0.3)
+            fade = 1 - cl((d - s["card"].get("hide", 1e9)) * 3)        # a card can leave the stage mid-scene
+            if fade > 0:
+                self.c.saveLayerAlpha(None, int(255 * fade))
+                self.card(s["card"], d - 0.3)
+                self.c.restore()
         if not cover and s.get("buttons"):
             self.buttons(s["buttons"], d)
         self.cap(self.caps)
