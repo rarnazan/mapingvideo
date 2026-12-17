@@ -1,0 +1,16 @@
+{
+  "question":"Why is the sky blue?",
+  "aliases":["Why is the daytime sky blue?","Why does the sky look blue?","为什么天空是蓝色的？","天空为什么是蓝色的？"],
+  "source_notes":[{"url":"https://spaceplace.nasa.gov/blue-sky/en/","publisher":"NASA Space Place","supports":"Sunlight contains many colors; its shorter visible wavelengths scatter more strongly in the atmosphere, and a longer path makes sunsets redder."}],
+  "beats":[
+    ["look","Pip booked a window seat for the view. Just one thing bothers him.","小橘子特意选了个靠窗的座位，就为了看风景。可他有个问题。"],
+    ["flight","Why is the sky blue? Did somebody tint the windows?","天为什么是蓝的？难道有人偷偷给舷窗染了个色？"],
+    ["spectrum","Start with sunlight. It looks white, but there's a whole rainbow hiding inside it.","咱们先来看阳光。它看着是白的，其实，里面藏着一整道彩虹。"],
+    ["particles","On the way to Earth, that light runs into tiny molecules in the air.","在奔向地球的路上，这些光会遇到空气里小得看不见的分子。"],
+    ["rays","Those molecules scatter the light. In other words, they send it off in different directions.","这些分子能让光散射，也就是让光朝着不同的方向跑。"],
+    ["waves","Blue light travels in shorter waves than red light. And those shorter waves scatter much more easily.","蓝光的波长比红光短。波长越短，就越容易被这些分子散射出去。"],
+    ["rays","So even when Pip looks away from the sun, blue light still reaches his eyes from all across the sky.","所以啊，就算小橘子没看太阳，蓝光也能从天空各个方向跑进他的眼睛里。"],
+    ["sunset","At sunset, sunlight takes a longer path through air. More blue scatters away, leaving a redder sun.","傍晚，阳光要穿过更厚的大气。更多蓝光在途中散开，太阳看上去就更红了。"],
+    ["sigh","So, no tinted window. The sky brought its own filter.","看来，舷窗没染色。原来，天空自带滤镜啊。"]
+  ]
+}

@@ -1,0 +1,4 @@
+# Local builds use Python 3.11–3.13, FFmpeg with libass + libx264, and Noto Sans CJK SC.
+Pillow>=10.2,<13
+numpy>=1.26,<3
+faster-whisper==1.2.1

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pip • Blender Stories"
+  short_description: "Turn a why question into a narrated 3D short"
+  default_prompt: "Use $pip-3d-story to make a short about why the sky is blue."

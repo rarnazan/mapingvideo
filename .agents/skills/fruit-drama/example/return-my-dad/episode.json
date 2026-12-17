@@ -1,0 +1,163 @@
+{
+  "title": "RETURN|MY DAD",
+  "story": "An apple tries to return her father at the counter where he works, but the receipt is for her birthday bicycle: it is missing the dad who holds the seat.",
+  "cast": "Pip: a little girl with a red apple head, one leaf, a powder blue bow at her stem, brown eyes, bright yellow raincoat, dark cuffed jeans, red shoes, blue backpack and red hands. Dad: broad golden pear with a stem, brown mustache, red bow tie, cream shirt and teal gold-trimmed sweater vest, brown trousers and pear hands.",
+  "voices": "Pip: natural clear young American girl voice, dry and earnest, not squeaky. Dad: warm middle-aged American male baritone, wry, understated, affectionate.",
+  "setting": "A grand mid-century toy store in the rain at blue hour. Old brass register, teal and walnut, soft amber globes and glowing blue arched windows.",
+  "acts": [
+    {
+      "frame": "A child asks to return her own father at the returns desk. Two shot; the girl left slides a receipt across to the clerk, her dad on the right, playing along. Cut to the listener as each turn ends.",
+      "action": "A child asks to return her own father at the returns desk. Two shot; the girl left slides a receipt across to the clerk, her dad on the right, playing along. Cut to the listener as each turn ends.",
+      "foley": "brass desk bell, paper rustle",
+      "lines": [
+        {
+          "speaker": "Pip",
+          "en": "I'd like to return my dad.",
+          "zh": "我想把爸爸退了。",
+          "t": 1.31
+        },
+        {
+          "speaker": "Dad",
+          "en": "Pip. I AM your dad.",
+          "zh": "皮普，|我就是你爸爸。",
+          "t": 4.08
+        },
+        {
+          "speaker": "Pip",
+          "en": "Good. Saves me a trip.",
+          "zh": "那正好。|省得我多跑一趟。",
+          "t": 6.98
+        },
+        {
+          "speaker": "Dad",
+          "en": "And what's wrong with him?",
+          "zh": "请问，|他有什么毛病？",
+          "t": 9.95
+        },
+        {
+          "speaker": "Pip",
+          "en": "He's always here.",
+          "zh": "他老待在店里。",
+          "t": 13.63
+        }
+      ]
+    },
+    {
+      "frame": "Reverse shot on Pip counting promises. Dad smiles, then loses his smile entirely when she shows three fingers. The bike stays off camera.",
+      "action": "Reverse shot on Pip counting promises. Dad smiles, then loses his smile entirely when she shows three fingers. The bike stays off camera.",
+      "foley": "fingertip tapping on wood",
+      "lines": [
+        {
+          "speaker": "Pip",
+          "en": "He promised to finish my bedtime story on Tuesday.",
+          "zh": "他说好周二|要把睡前故事讲完。",
+          "t": 0.29
+        },
+        {
+          "speaker": "Dad",
+          "en": "Sweetheart, it's only Wednesday.",
+          "zh": "宝贝，|今天才周三呀。",
+          "t": 4.77
+        },
+        {
+          "speaker": "Pip",
+          "en": "That was THREE Tuesdays ago.",
+          "zh": "那是三个星期前的周二！",
+          "t": 7.39
+        },
+        {
+          "speaker": "Dad",
+          "en": "Oh, Pip. Those extra shifts paid for your birthday bike.",
+          "zh": "唉，皮普。|爸爸加班是为了|给你买辆车过生日。",
+          "t": 10.88
+        }
+      ]
+    },
+    {
+      "frame": "At the end of the counter, kneeling Dad examines her blue birthday bike. Its bell, red bow, and brown saddle are prominent. Rack focus to the tiny hand on the seat after she looks up at him.",
+      "action": "At the end of the counter, kneeling Dad examines her blue birthday bike. Its bell, red bow, and brown saddle are prominent. Rack focus to the tiny hand on the seat after she looks up at him.",
+      "foley": "bicycle bell, cloth",
+      "lines": [
+        {
+          "speaker": "Pip",
+          "en": "I know. That's what I'm returning.",
+          "zh": "我知道。|我要退的就是它。",
+          "t": 0.64
+        },
+        {
+          "speaker": "Dad",
+          "en": "But you love that bike!",
+          "zh": "可你最喜欢这辆车了！",
+          "t": 4.18
+        },
+        {
+          "speaker": "Pip",
+          "en": "It's missing a part.",
+          "zh": "它少了个零件。",
+          "t": 6.19
+        },
+        {
+          "speaker": "Dad",
+          "en": "Which part?",
+          "zh": "哪个零件？",
+          "t": 7.96
+        },
+        {
+          "speaker": "Pip",
+          "en": "You.",
+          "zh": "你呀。",
+          "t": 9.41
+        },
+        {
+          "speaker": "Pip",
+          "en": "Holding the seat.",
+          "zh": "帮我扶车座的你。",
+          "t": 10.91
+        },
+        {
+          "speaker": "Dad",
+          "en": "How about an exchange?",
+          "zh": "那，换个货怎么样？",
+          "t": 13.46
+        }
+      ]
+    },
+    {
+      "frame": "Piggyback ride in the wet glowing street. Tight front tracking shot then alongside during the sprint. Laugh, cheek to cheek, both still moving at the end.",
+      "action": "Piggyback ride in the wet glowing street. Tight front tracking shot then alongside during the sprint. Laugh, cheek to cheek, both still moving at the end.",
+      "foley": "sneakers on wet paving, laughter",
+      "lines": [
+        {
+          "speaker": "Dad",
+          "en": "So, how's the new ride?",
+          "zh": "怎么样？|新座驾还满意吗？",
+          "t": 1.31
+        },
+        {
+          "speaker": "Pip",
+          "en": "Kinda slow. And there's no bell.",
+          "zh": "有点慢。|还没有车铃。",
+          "t": 3.97
+        },
+        {
+          "speaker": "Dad",
+          "en": "Ding ding!",
+          "zh": "叮铃铃！",
+          "t": 7.02
+        },
+        {
+          "speaker": "Dad",
+          "en": "Need a receipt?",
+          "zh": "要小票吗？",
+          "t": 10.43
+        },
+        {
+          "speaker": "Pip",
+          "en": "Nope. I'm keeping this one.",
+          "zh": "不要。|这个我可不退。",
+          "t": 12.74
+        }
+      ]
+    }
+  ]
+}

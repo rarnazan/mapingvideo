@@ -1,0 +1,36 @@
+{
+  "question": "Why is there a tiny hole in an airplane window?",
+  "aliases": [
+    "Why do airplane windows have a tiny hole?",
+    "Why is there a hole in plane windows?",
+    "Why do plane windows have holes?",
+    "Why is there a small hole in airplane windows?",
+    "Why do airplane windows have holes?",
+    "飞机舷窗上为什么有个小洞",
+    "飞机舷窗上为什么有一个小洞",
+    "飞机窗户为什么有个小孔",
+    "为什么飞机舷窗上有个小洞"
+  ],
+  "source_notes": [
+    {
+      "publisher": "Airbus Safety First, Under the Spotlights, Cabin windows, Fig. 6",
+      "url": "https://safetyfirst.airbus.com/under-the-spotlights/?airbus-iframe=true&airbus-post=2055",
+      "supports": "Separate protective lining; vented inner structural pane admits cabin pressure into the gap. The outer pane carries the normal differential; the inner structural pane can carry it if needed."
+    },
+    {
+      "publisher": "NTSB AAR-19/03, printed p. 41, footnote 69 and preceding discussion",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1903.pdf#page=57",
+      "supports": "Venting moisture and pressure relief. Examples of the middle pane carrying the load after an outer fracture."
+    },
+    {
+      "publisher": "Aircraft cabin window sealed enclosure, CA3043384A1, Background §§0002–0005",
+      "url": "https://patents.google.com/patent/CA3043384A1/en",
+      "supports": "Exchange is bidirectional; damp incoming cabin air can also condense or freeze. Moisture venting can help but does not guarantee clear glass."
+    },
+    {
+      "publisher": "UK AAIB Bulletin 6/2024, G-OATW, p. 5",
+      "url": "https://assets.publishing.service.gov.uk/media/661e3918d4a839725cbd3d78/Airbus_A321-253NX_G-OATW_06-24.pdf#page=5",
+      "supports": "The passenger-facing scratch shield is attached to the cabin trim and does not bear the differential load."
+    }
+  ]
+}

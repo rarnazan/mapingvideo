@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "ball-escape": {
+      "commit": "a26de76d12a4a30dfc9b53f55616dfd6dfa33640",
+      "computedHash": "602e4782aedd1caf48660d47f7b1dea9c59b86342cd4dc41886f284dd672e564",
+      "skillPath": "skills/ball-escape/SKILL.md",
+      "source": "flowith-ai/viral-shorts-kit",
+      "sourceType": "github"
+    },
+    "fruit-drama": {
+      "commit": "a26de76d12a4a30dfc9b53f55616dfd6dfa33640",
+      "computedHash": "7c99397baff2ab4b9ecb4c0eb483cf72339652d4e4093916b83b6a2ed5d68d40",
+      "skillPath": "skills/fruit-drama/SKILL.md",
+      "source": "flowith-ai/viral-shorts-kit",
+      "sourceType": "github"
+    },
+    "history-story": {
+      "commit": "a26de76d12a4a30dfc9b53f55616dfd6dfa33640",
+      "computedHash": "104c64411601f63d3c8820181222ded1b60354a2939623670534e3c1c126b6bc",
+      "skillPath": "skills/history-story/SKILL.md",
+      "source": "flowith-ai/viral-shorts-kit",
+      "sourceType": "github"
+    },
+    "map-facts": {
+      "commit": "a26de76d12a4a30dfc9b53f55616dfd6dfa33640",
+      "computedHash": "ec6af6c308348f147ff09b082618e5d5db208cae6828305c8d4925b96de71d35",
+      "skillPath": "skills/map-facts/SKILL.md",
+      "source": "flowith-ai/viral-shorts-kit",
+      "sourceType": "github"
+    },
+    "pip-3d-story": {
+      "commit": "a26de76d12a4a30dfc9b53f55616dfd6dfa33640",
+      "computedHash": "7d5d21c032873ddd73b0985fe35927427d71e3d3a4f828bef4abfdcf1d102fc4",
+      "skillPath": "skills/3d-story/SKILL.md",
+      "source": "flowith-ai/viral-shorts-kit",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

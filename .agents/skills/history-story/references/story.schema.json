@@ -1,0 +1,453 @@
+{
+ "type": "object",
+ "properties": {
+  "subject": {
+   "type": "string"
+  },
+  "verified": {
+   "type": "boolean"
+  },
+  "correction": {
+   "type": "string"
+  },
+  "staging": {
+   "type": "string"
+  },
+  "look": {
+   "type": "string"
+  },
+  "poster_en": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "poster_zh": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "sources": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "title": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string"
+     },
+     "pinpoint": {
+      "type": "string"
+     },
+     "support": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "title",
+     "url",
+     "pinpoint",
+     "support"
+    ]
+   }
+  },
+  "beats": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "en": {
+      "type": "string"
+     },
+     "zh": {
+      "type": "string"
+     },
+     "refs": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "sound": {
+      "type": "string",
+      "enum": [
+       "none",
+       "swoosh",
+       "clink",
+       "pop",
+       "paper",
+       "tick",
+       "twinkle",
+       "thump",
+       "slosh",
+       "bell",
+       "lock",
+       "cash",
+       "wave",
+       "hinge",
+       "boing",
+       "crack",
+       "drop",
+       "dust"
+      ]
+     },
+     "scenes": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "cue": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         },
+         "minItems": 2,
+         "maxItems": 2,
+         "description": "[English caption, Chinese caption], counted from 0 inside this beat; -1 = already so from the start"
+        },
+        "reuse": {
+         "type": "string",
+         "description": "id of an earlier drawn scene to show again, or empty"
+        },
+        "picture": {
+         "type": "string"
+        },
+        "plate": {
+         "type": "string",
+         "description": "anything else the background must lose, or empty"
+        },
+        "layers": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "name": {
+            "type": "string",
+            "description": "short lowercase word"
+           },
+           "what": {
+            "type": "string",
+            "description": "what to keep, in words that single it out"
+           },
+           "finish": {
+            "type": "string",
+            "description": "how to complete the part something else was hiding, or empty"
+           },
+           "small": {
+            "type": "boolean",
+            "description": "true when it covers less than a quarter of the frame"
+           },
+           "act": {
+            "type": "string",
+            "enum": [
+             "alive",
+             "laugh",
+             "tilt",
+             "swing",
+             "sail",
+             "float",
+             "swell",
+             "pull",
+             "melt",
+             "burst",
+             "still"
+            ]
+           },
+           "near": {
+            "type": "string",
+            "enum": [
+             "auto",
+             "front",
+             "set"
+            ]
+           },
+           "enter": {
+            "type": "string",
+            "enum": [
+             "none",
+             "drop",
+             "lower",
+             "rise",
+             "left",
+             "right",
+             "slam",
+             "pop",
+             "splash"
+            ]
+           },
+           "enter_cue": {
+            "type": "array",
+            "items": {
+             "type": "integer"
+            },
+            "minItems": 2,
+            "maxItems": 2,
+            "description": "[English caption, Chinese caption], counted from 0 inside this beat; -1 = already so from the start"
+           },
+           "blink": {
+            "type": "boolean"
+           },
+           "drift": {
+            "type": "array",
+            "items": {
+             "type": "number"
+            }
+           },
+           "poses": {
+            "type": "array",
+            "items": {
+             "type": "object",
+             "properties": {
+              "cue": {
+               "type": "array",
+               "items": {
+                "type": "integer"
+               },
+               "minItems": 2,
+               "maxItems": 2,
+               "description": "[English caption, Chinese caption], counted from 0 inside this beat; -1 = already so from the start"
+              },
+              "change": {
+               "type": "string"
+              }
+             },
+             "required": [
+              "cue",
+              "change"
+             ],
+             "additionalProperties": false
+            }
+           },
+           "with": {
+            "type": "string",
+            "description": "name of the layer that carries this one, or empty"
+           }
+          },
+          "required": [
+           "name",
+           "what",
+           "finish",
+           "small",
+           "act",
+           "near",
+           "enter",
+           "enter_cue",
+           "blink",
+           "drift",
+           "poses",
+           "with"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "show": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "name": {
+            "type": "string"
+           },
+           "pose": {
+            "type": "integer"
+           },
+           "cue": {
+            "type": "array",
+            "items": {
+             "type": "integer"
+            },
+            "minItems": 2,
+            "maxItems": 2,
+            "description": "[English caption, Chinese caption], counted from 0 inside this beat; -1 = already so from the start"
+           },
+           "enter": {
+            "type": "boolean"
+           }
+          },
+          "required": [
+           "name",
+           "pose",
+           "cue",
+           "enter"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "camera": {
+         "type": "string",
+         "enum": [
+          "push",
+          "pull",
+          "pan-left",
+          "pan-right",
+          "rise",
+          "sink",
+          "hold"
+         ]
+        },
+        "view": {
+         "type": "string",
+         "enum": [
+          "wide",
+          "mid",
+          "close"
+         ]
+        },
+        "hold": {
+         "type": "boolean",
+         "description": "true = one framing, no cut inside the scene"
+        },
+        "focus": {
+         "type": "array",
+         "items": {
+          "type": "number"
+         }
+        },
+        "air": {
+         "type": "string",
+         "enum": [
+          "none",
+          "snow",
+          "rain",
+          "dust",
+          "embers",
+          "coins"
+         ]
+        },
+        "light": {
+         "type": "array",
+         "items": {
+          "type": "number"
+         }
+        },
+        "water": {
+         "type": "array",
+         "items": {
+          "type": "number"
+         }
+        },
+        "pour": {
+         "type": "array",
+         "items": {
+          "type": "number"
+         }
+        },
+        "pour_from": {
+         "type": "string"
+        },
+        "tone": {
+         "type": "string",
+         "enum": [
+          "none",
+          "night",
+          "days"
+         ]
+        },
+        "slate": {
+         "type": "object",
+         "properties": {
+          "en": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "zh": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "en",
+          "zh"
+         ],
+         "additionalProperties": false
+        },
+        "transition": {
+         "type": "string",
+         "enum": [
+          "cut",
+          "wipe",
+          "iris"
+         ]
+        }
+       },
+       "required": [
+        "id",
+        "cue",
+        "reuse",
+        "picture",
+        "plate",
+        "layers",
+        "show",
+        "camera",
+        "view",
+        "hold",
+        "focus",
+        "air",
+        "light",
+        "water",
+        "pour",
+        "pour_from",
+        "tone",
+        "slate",
+        "transition"
+       ],
+       "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 4
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "en",
+     "zh",
+     "refs",
+     "sound",
+     "scenes"
+    ]
+   },
+   "minItems": 12,
+   "maxItems": 12
+  },
+  "matte": {
+   "type": "string",
+   "enum": [
+    "green",
+    "magenta"
+   ],
+   "description": "the flat colour behind cut-outs; magenta when something important is green"
+  }
+ },
+ "additionalProperties": false,
+ "required": [
+  "subject",
+  "verified",
+  "correction",
+  "staging",
+  "look",
+  "poster_en",
+  "poster_zh",
+  "sources",
+  "beats",
+  "matte"
+ ]
+}

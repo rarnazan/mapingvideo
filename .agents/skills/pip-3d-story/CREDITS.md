@@ -1,0 +1,8 @@
+# Pip 3D Story · toolkit 02
+
+The original scripts, writing, editable 3D geometry and animation, procedural music and effects, rendered clean plates and cover art are released under the MIT license here. For a community remix credit **Pip 3D Story • toolkit 02** in the description. No reference-film footage, designs, fonts ripped from samples, or borrowed soundtrack are included.
+
+- Montserrat, ExtraBold instance, and Noto Sans CJK SC Bold are SIL OFL 1.1. Their notices travel beside the fonts in `fonts/` under the code folder. OFL terms also cover packed font data. The font sources are [Montserrat](https://github.com/google/fonts/tree/main/ofl/montserrat) and [Noto CJK](https://github.com/notofonts/noto-cjk).
+- The two `voice/*.mp3` performances are synthetic studio takes generated for this project through Flowith Seed Audio 1.5. They and vocal mixes containing them are supplied as generated sample media subject to applicable provider terms, outside the source-code license. No voice was cloned. The alternate sky example uses a synthetic Edge voice. The package does not grant any voice model or service rights. Replace tracks for a wholly self-recorded edition.
+- Blender, FFmpeg, NumPy, edge-tts and the optional external writer are external dependencies; no executable or model weights are redistributed. Spoken text for non-window episodes is sent to the online speech service. No third-party footage is needed.
+- Source notes and links are in `episodes/*.json`. No scientific source art was used. Pressure and scattering illustrations are explanatory cartoons, not numerical simulations.

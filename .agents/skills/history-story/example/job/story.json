@@ -1,0 +1,926 @@
+{
+ "subject": "Frederic Tudor",
+ "verified": true,
+ "correction": "The first trip had ice to sell; it did not all melt en route. Insufficient storage, limited early sales and costs made the first trip a loss. Tudor’s imprisonment occurred several years later.",
+ "staging": "The moustached deckhand is fictional. The anthropomorphic ice, refusal gestures and bar scene are dramatizations. The public-domain baseline map shows a schematic route.",
+ "look": "Fictional barrel-chested deckhand, red wool cap, walrus moustache, navy stripes. One cyan block with a chipped top corner and ink bean eyes.",
+ "poster_en": [
+  "HE SOLD",
+  "WINTER"
+ ],
+ "poster_zh": [
+  "他把冬天",
+  "卖了出去"
+ ],
+ "sources": [
+  {
+   "id": "BOS",
+   "title": "How a Massachusetts man invented the global ice market",
+   "url": "https://www.bostonglobe.com/ideas/2014/12/19/how-massachusetts-man-invented-global-ice-market/aoJjlHGR4Kj53Z62ZQrhrJ/story.html",
+   "pinpoint": "1770–1806 setup and the barkeepers passage",
+   "support": "Boston Gazette wording and free ice offered to some bartenders"
+  },
+  {
+   "id": "KER",
+   "title": "How Pioneering Entrepreneurs Helped 19th-Century America Keep Cool",
+   "url": "https://historynet.com/how-pioneering-entrepreneurs-helped-19th-century-america-keep-cool/",
+   "pinpoint": "The Favorite and first Havana icehouse paragraphs",
+   "support": "Brig purchase, arrival, no storage, losses and later imprisonment for debt"
+  },
+  {
+   "id": "SHA",
+   "title": "A Contingent Commodity",
+   "url": "https://doi.org/10.1017/S0165115326100886",
+   "pinpoint": "A Slippery Speculation; the Tuscany paragraph",
+   "support": "Martinique losses and weak early uptake, four-month 1833 voyage, ~100 tons and use of sawdust"
+  },
+  {
+   "id": "LIT",
+   "title": "Cold Mine: Littlefield’s voyage record",
+   "url": "https://4score.org/node/5402",
+   "pinpoint": "Passage quoting captain Clement Littlefield",
+   "support": "1833 arrival with 100 tons"
+  },
+  {
+   "id": "KIR",
+   "title": "Ice King Frederic Tudor was one cool character",
+   "url": "https://www.bostonglobe.com/business/2018/08/17/ice-king-frederic-tudor-was-one-cool-character/kIVcwIQQP2IFOfykqpFx1O/story.html",
+   "pinpoint": "The later years; burial",
+   "support": "Tudor became wealthy and died a millionaire"
+  }
+ ],
+ "beats": [
+  {
+   "en": "This little guy’s|about to sail|to the Caribbean.|There’s just|one problem.|He melts.",
+   "zh": "这小家伙|要坐船去加勒比海了|可它有个毛病|怕热|它会化呀！",
+   "refs": [
+    "KER"
+   ],
+   "sound": "drop",
+   "scenes": [
+    {
+     "id": "S01",
+     "cue": [
+      0,
+      0
+     ],
+     "picture": "A slippery passenger. Waist-up, the deckhand hugs one big block of ice with a worried face and looks down at it. Snowy Boston harbour, tall ships, hot orange dusk.",
+     "camera": "push",
+     "air": "snow",
+     "focus": [
+      0.54,
+      0.36
+     ],
+     "layers": [
+      {
+       "name": "sailor",
+       "what": "the man",
+       "act": "alive",
+       "blink": true,
+       "finish": "Take the ice block out of his hands and draw the striped sweater that was behind it. Keep both mittens.",
+       "poses": [
+        {
+         "cue": [
+          4,
+          3
+         ],
+         "change": "eyebrows shot up high, both eyes wide open with tiny pupils, mouth wide open in a horrified gasp under the moustache"
+        }
+       ]
+      },
+      {
+       "name": "ice",
+       "what": "the ice block with its worried face",
+       "act": "tilt",
+       "with": "sailor",
+       "finish": "No hands or mittens: draw the bottom corners of the block they were covering.",
+       "poses": [
+        {
+         "cue": [
+          4,
+          3
+         ],
+         "change": "eyes wide and round with fear, mouth open in a small scared oval, two extra sweat drops"
+        }
+       ]
+      },
+      {
+       "name": "mitts",
+       "what": "the two dark navy mittens, without the man or his sleeves",
+       "act": "tilt",
+       "with": "sailor"
+      }
+     ],
+     "hold": true
+    },
+    {
+     "id": "S02",
+     "cue": [
+      1,
+      1
+     ],
+     "picture": "Boston buys a boat. Low angle from the snowy dock: a huge rope net full of ice hangs from a ship’s crane, the little worried block on top. The deckhand, seen from behind, waves it down.",
+     "camera": "pan-right",
+     "air": "snow",
+     "plate": "Also remove the flag. No flags anywhere.",
+     "layers": [
+      {
+       "name": "net",
+       "what": "the hanging net full of ice blocks with the small worried face, plus its hook and the rope above it up to the top edge",
+       "act": "swing",
+       "enter": "lower",
+       "enter_cue": [
+        1,
+        1
+       ]
+      },
+      {
+       "name": "sailor",
+       "what": "the man in the red wool cap and striped sweater seen from behind, with his raised arm, boots and full legs",
+       "act": "tilt"
+      }
+     ],
+     "hold": true
+    },
+    {
+     "id": "S03",
+     "cue": [
+      3,
+      2
+     ],
+     "reuse": "S01",
+     "camera": "push",
+     "view": "mid",
+     "hold": true,
+     "show": [
+      {
+       "name": "sailor",
+       "pose": 1,
+       "cue": [
+        4,
+        3
+       ]
+      },
+      {
+       "name": "ice",
+       "pose": 1,
+       "cue": [
+        4,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "id": "S04",
+     "cue": [
+      5,
+      4
+     ],
+     "picture": "Liquid assets. The worried block stands in a puddle of its own water on hot cracked ground, coins lying around it, a cart and a low sun behind.",
+     "camera": "push",
+     "hold": true,
+     "water": [
+      0.5,
+      0.96
+     ],
+     "light": [
+      0.235,
+      0.21
+     ],
+     "focus": [
+      0.5,
+      0.46
+     ],
+     "layers": [
+      {
+       "name": "ice",
+       "what": "the ice block with its worried face, down to its bottom edge, without water or reflection",
+       "act": "melt",
+       "poses": [
+        {
+         "cue": [
+          5,
+          4
+         ],
+         "change": "it is half melted: same width, about half as tall, its top slumped into soft rounded drips running down the front, face drooping and miserable; its bottom edge stays at the same place in the frame"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "en": "It’s 1806.|Frederic Tudor|wants to sell ice|from a frozen pond|near Boston.|Nobody wants|to ship it,|so he buys|his own boat.",
+   "zh": "1806年|弗雷德里克·都铎|想把波士顿附近|池塘里的冰|运到热带去卖|船主们都不肯接这单|他索性自己买了条船",
+   "refs": [
+    "KER"
+   ],
+   "sound": "crack",
+   "scenes": [
+    {
+     "id": "S05",
+     "cue": [
+      0,
+      0
+     ],
+     "picture": "Boston in 1806. Wide winter view over snowy rooftops and a white church steeple to the harbour full of tall ships, orange dusk, gulls. No people.",
+     "camera": "push",
+     "air": "snow",
+     "slate": {
+      "en": [
+       "1806",
+       "Boston"
+      ],
+      "zh": [
+       "1806",
+       "波士顿"
+      ]
+     },
+     "focus": [
+      0.36,
+      0.42
+     ],
+     "layers": []
+    },
+    {
+     "id": "S06",
+     "cue": [
+      2,
+      2
+     ],
+     "picture": "The winter harvest. High view over a frozen pond cut into blocks. The deckhand leans back hard on a rope and drags a big worried block out of the dark water.",
+     "camera": "pan-right",
+     "focus": [
+      0.62,
+      0.58
+     ],
+     "layers": [
+      {
+       "name": "haul",
+       "what": "the man in the red wool cap and striped sweater, the rope he is pulling and the big ice block with the worried face tied to it",
+       "act": "pull"
+      }
+     ]
+    },
+    {
+     "id": "S07",
+     "cue": [
+      5,
+      5
+     ],
+     "picture": "No takers. Three sour ship owners in tricorn hats fill the frame; the one in front holds up a flat palm: no.",
+     "camera": "push",
+     "air": "snow",
+     "focus": [
+      0.52,
+      0.45
+     ],
+     "layers": [
+      {
+       "name": "back",
+       "what": "the two men standing at the back",
+       "act": "alive"
+      },
+      {
+       "name": "owner",
+       "what": "the big man in front with his raised palm, and the ice blocks at the bottom",
+       "act": "alive"
+      }
+     ]
+    },
+    {
+     "id": "S08",
+     "cue": [
+      7,
+      6
+     ],
+     "picture": "The purchase. A model ship on a desk by a harbour window, an open red bag spilling gold coins in front.",
+     "camera": "pan-right",
+     "focus": [
+      0.42,
+      0.34
+     ],
+     "hold": true,
+     "layers": [
+      {
+       "name": "ship",
+       "what": "the model sailing ship with its wooden stand",
+       "act": "tilt",
+       "enter": "drop",
+       "enter_cue": [
+        7,
+        6
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Even the|Boston Gazette|gets a joke in.|They hope|it won’t be a|“slippery speculation.”",
+   "zh": "连当地报纸都打趣|说这买卖|可得当心脚底打滑",
+   "refs": [
+    "BOS"
+   ],
+   "sound": "paper",
+   "scenes": [
+    {
+     "id": "S09",
+     "cue": [
+      0,
+      0
+     ],
+     "picture": "The joke. Three townspeople roar with laughter over a newspaper in a snowy coffee house; one spills his coffee.",
+     "camera": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "layers": [
+      {
+       "name": "men",
+       "what": "the two laughing men at the back, with the coffee cup",
+       "act": "laugh"
+      },
+      {
+       "name": "lady",
+       "what": "the laughing woman in the pink bonnet, the newspaper and the gloved hands holding it",
+       "act": "laugh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "en": "So, the ice|melts on the way,|right?",
+   "zh": "你猜|这一船冰|是不是半路就化光了？",
+   "refs": [
+    "KER"
+   ],
+   "sound": "swoosh",
+   "scenes": [
+    {
+     "id": "S10",
+     "cue": [
+      0,
+      0
+     ],
+     "picture": "Under a broiling sun. Looking up from a dark ship’s hold full of ice: the hatch is open, a huge sun blazes in, the deckhand peeks over the edge, the worried block sweats in the straw.",
+     "camera": "push",
+     "air": "dust",
+     "light": [
+      0.6,
+      0.1
+     ],
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "layers": [
+      {
+       "name": "ice",
+       "what": "the big ice block in front with its worried face",
+       "act": "tilt"
+      }
+     ],
+     "transition": "wipe"
+    }
+   ]
+  },
+  {
+   "en": "Nope.|It makes it|to Martinique.|It’s what|happens next|that ruins the deal.",
+   "zh": "猜错了！|冰真就运到了|马提尼克岛|麻烦出在靠岸以后",
+   "refs": [
+    "SHA"
+   ],
+   "sound": "pop",
+   "scenes": [
+    {
+     "id": "S11",
+     "cue": [
+      0,
+      0
+     ],
+     "picture": "Landfall in Martinique. Low angle: the grinning deckhand lifts a laughing block of ice over his head against a blue tropical sky.",
+     "camera": "rise",
+     "focus": [
+      0.52,
+      0.24
+     ],
+     "layers": [
+      {
+       "name": "sailor",
+       "what": "the man in the red wool cap and striped sweater together with the laughing ice block he holds up",
+       "act": "laugh",
+       "enter": "rise",
+       "enter_cue": [
+        0,
+        0
+       ]
+      }
+     ],
+     "transition": "iris"
+    }
+   ]
+  },
+  {
+   "en": "No icehouse.|Hardly any buyers.|Now it’s melting.|Tudor loses|thousands of dollars.",
+   "zh": "没冰窖|也没几个人肯买|这下|冰可真化了|都铎赔了几千美元",
+   "refs": [
+    "SHA"
+   ],
+   "sound": "slosh",
+   "scenes": [
+    {
+     "id": "S12",
+     "cue": [
+      0,
+      0
+     ],
+     "picture": "Where are the buyers. High view of a hot empty plaza: the deckhand spreads his arms beside a cart piled with ice, the last two passers-by walk away.",
+     "camera": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "layers": [
+      {
+       "name": "couple",
+       "what": "the two people walking away in the distance",
+       "act": "tilt",
+       "small": true,
+       "drift": [
+        0.015,
+        -0.035,
+        0.8
+       ]
+      },
+      {
+       "name": "sailor",
+       "what": "the man in the red wool cap and striped sweater with his arms spread",
+       "act": "laugh",
+       "small": true
+      },
+      {
+       "name": "cart",
+       "what": "the cart piled with ice blocks",
+       "act": "still"
+      }
+     ]
+    },
+    {
+     "id": "S13",
+     "cue": [
+      2,
+      2
+     ],
+     "reuse": "S04",
+     "camera": "pull",
+     "view": "close",
+     "show": [
+      {
+       "name": "ice",
+       "pose": 1,
+       "cue": [
+        -1,
+        -1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Years later,|he winds up|in jail for debt.|So, how do you|get people|to pay for ice?",
+   "zh": "几年后|他还因为欠债|进了监狱|那怎么才能让人",
+   "refs": [
+    "KER"
+   ],
+   "sound": "lock",
+   "scenes": [
+    {
+     "id": "S14",
+     "cue": [
+      0,
+      0
+     ],
+     "picture": "The price of debt. An empty cell at dusk: one beam of light, an open purse with a single coin on the floor. Heavy iron bars and a big lock in front.",
+     "camera": "push",
+     "air": "dust",
+     "focus": [
+      0.56,
+      0.62
+     ],
+     "hold": true,
+     "layers": [
+      {
+       "name": "gate",
+       "what": "the iron bars, the gate frame and the big lock",
+       "act": "still",
+       "near": "front",
+       "enter": "slam",
+       "enter_cue": [
+        2,
+        2
+       ],
+       "finish": "Draw the bars complete from the top edge to the bottom edge. Between the bars there is only the flat colour."
+      }
+     ]
+    },
+    {
+     "id": "S15",
+     "cue": [
+      3,
+      3
+     ],
+     "reuse": "S01",
+     "camera": "pull",
+     "view": "mid",
+     "hold": true,
+     "show": []
+    }
+   ]
+  },
+  {
+   "en": "You give it away.|Tudor offers|bartenders|ice for free.",
+   "zh": "掏钱买冰呢？|白送！|都铎先让酒馆老板|免费试用",
+   "refs": [
+    "BOS"
+   ],
+   "sound": "bell",
+   "scenes": [
+    {
+     "id": "S16",
+     "cue": [
+      0,
+      1
+     ],
+     "picture": "On the house. In a tropical bar the deckhand slides a winking block of ice across the counter to a suspicious old barkeeper holding out a coin.",
+     "camera": "pan-left",
+     "focus": [
+      0.52,
+      0.6
+     ],
+     "layers": [
+      {
+       "name": "barman",
+       "what": "the old bald bartender with the white moustache and apron",
+       "act": "alive"
+      },
+      {
+       "name": "sailor",
+       "what": "the man in the red wool cap and striped sweater, with both hands and the winking ice block in front of him",
+       "act": "alive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Picture your first|ice-cold drink|on a blazing|hot day.|Now, would you|go back to warm?",
+   "zh": "想想看|大热天|头一回喝到|加了冰的饮料|再给你换杯温的|你还乐意吗？",
+   "refs": [
+    "BOS"
+   ],
+   "sound": "clink",
+   "scenes": [
+    {
+     "id": "S17",
+     "cue": [
+      0,
+      0
+     ],
+     "picture": "Clink. Extreme close view of a tall glass of lemonade on a bar; a grumpy little block of ice drops in from above and the drink splashes.",
+     "camera": "push",
+     "focus": [
+      0.5,
+      0.48
+     ],
+     "hold": true,
+     "layers": [
+      {
+       "name": "ice",
+       "what": "the small ice block with the grumpy face",
+       "act": "float",
+       "small": true,
+       "enter": "drop",
+       "enter_cue": [
+        1,
+        1
+       ]
+      },
+      {
+       "name": "splash",
+       "what": "the splash of lemonade jumping out of the glass, only the liquid above the rim",
+       "act": "burst",
+       "enter": "splash",
+       "enter_cue": [
+        1,
+        1
+       ]
+      }
+     ],
+     "plate": "Also remove the splash: the lemonade in the glass is calm and level."
+    },
+    {
+     "id": "S18",
+     "cue": [
+      2,
+      2
+     ],
+     "picture": "First sip. Close portrait of a young woman in a red spotted headscarf drinking iced lemonade, eyes wide with delight, hot sun through shutters.",
+     "camera": "push",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "layers": [
+      {
+       "name": "woman",
+       "what": "the woman with her glass and her hand",
+       "act": "alive",
+       "poses": [
+        {
+         "cue": [
+          4,
+          4
+         ],
+         "change": "she has lowered her eyebrows and gives the viewer a flat, unimpressed look, eyelids half down"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "en": "He works on|better icehouses.|His crews|pack the ice|in sawdust|to slow the melt.",
+   "zh": "他琢磨着|怎么把冰窖修得更好|工人们用锯末|裹住冰块|让冰化得慢一点",
+   "refs": [
+    "SHA"
+   ],
+   "sound": "dust",
+   "scenes": [
+    {
+     "id": "S19",
+     "cue": [
+      0,
+      0
+     ],
+     "picture": "A house for winter. A tall blue icehouse by a snowy pond, workers sliding blocks up a ramp; in front the deckhand leads two big horses pulling a load of ice.",
+     "camera": "pan-right",
+     "air": "snow",
+     "focus": [
+      0.55,
+      0.7
+     ],
+     "hold": true,
+     "layers": [
+      {
+       "name": "team",
+       "what": "the man in the red wool cap and striped sweater, the two horses and the loaded sled behind them",
+       "act": "alive"
+      }
+     ]
+    },
+    {
+     "id": "S20",
+     "cue": [
+      2,
+      2
+     ],
+     "picture": "A sawdust blanket. A mittened hand tips a wooden scoop of sawdust over a block of ice lying in a crate; light beams in a dark blue store.",
+     "camera": "push",
+     "air": "dust",
+     "focus": [
+      0.5,
+      0.58
+     ],
+     "pour": [
+      0.57,
+      0.285
+     ],
+     "pour_from": "hand",
+     "layers": [
+      {
+       "name": "ice",
+       "what": "the ice block with its face, half buried in sawdust",
+       "act": "tilt",
+       "finish": "Draw its hidden lower part too.",
+       "poses": [
+        {
+         "cue": [
+          5,
+          4
+         ],
+         "change": "its face is now blissful: eyes closed in two happy curves, a wide cosy smile"
+        }
+       ]
+      },
+      {
+       "name": "heap",
+       "what": "the heap of loose sawdust that lies in front of the ice block, together with the wooden front edge of the crate",
+       "act": "still",
+       "near": "set",
+       "enter": "rise",
+       "enter_cue": [
+        3,
+        3
+       ],
+       "finish": "Without the ice block: draw the sawdust as one full soft mound across the whole width."
+      },
+      {
+       "name": "hand",
+       "what": "the hand in the mitten with the sleeve and the wooden scoop full of sawdust, without the falling sawdust",
+       "act": "tilt",
+       "near": "front"
+      }
+     ],
+     "plate": "Also remove the falling sawdust."
+    }
+   ]
+  },
+  {
+   "en": "In 1833,|a ship leaves Boston,|rounds the tip|of Africa|and reaches|Calcutta, India.|Four months|at sea.|And there’s still|a hundred tons|of ice on board.",
+   "zh": "1833年|一艘船从波士顿出发|绕过非洲南端|开到了印度的加尔各答|在海上漂了四个月|船上居然还剩",
+   "refs": [
+    "LIT"
+   ],
+   "sound": "wave",
+   "scenes": [
+    {
+     "id": "S21",
+     "cue": [
+      0,
+      0
+     ],
+     "picture": "Rounding the Cape. A three-masted ship climbs a steep blue wave, Table Mountain on the horizon, huge orange clouds.",
+     "camera": "push",
+     "slate": {
+      "en": [
+       "1833",
+       "Boston to India"
+      ],
+      "zh": [
+       "1833",
+       "波士顿到印度"
+      ]
+     },
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "layers": [
+      {
+       "name": "ship",
+       "what": "the three-masted sailing ship with its hull",
+       "act": "sail",
+       "finish": "Draw the whole hull down to the waterline."
+      },
+      {
+       "name": "waves",
+       "what": "the big dark blue waves with white foam in the foreground, across the full width",
+       "act": "swell",
+       "near": "front"
+      }
+     ]
+    },
+    {
+     "id": "S22",
+     "cue": [
+      4,
+      3
+     ],
+     "picture": "The Hooghly at dawn. Seen over the deckhand’s shoulder from the ship’s rail: he points at a busy river bank with white columned buildings, palms and small boats.",
+     "camera": "pan-left",
+     "focus": [
+      0.42,
+      0.6
+     ],
+     "hold": true,
+     "layers": [
+      {
+       "name": "sailor",
+       "what": "the man in the red wool cap and striped sweater seen from behind, with the ship’s rail and rigging in front",
+       "act": "alive"
+      }
+     ]
+    },
+    {
+     "id": "S23",
+     "cue": [
+      6,
+      4
+     ],
+     "reuse": "S21",
+     "camera": "pan-right",
+     "view": "mid",
+     "hold": true,
+     "tone": "days",
+     "show": []
+    },
+    {
+     "id": "S24",
+     "cue": [
+      8,
+      5
+     ],
+     "picture": "The hold is full. Two sailors peer down through a bright hatch at a hold packed with ice; in front one block beams with joy.",
+     "camera": "rise",
+     "air": "dust",
+     "focus": [
+      0.5,
+      0.62
+     ],
+     "layers": [
+      {
+       "name": "ice",
+       "what": "the big laughing ice block in front",
+       "act": "laugh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Tudor becomes|a millionaire.|The Ice King.|He sold winter|by the glass.",
+   "zh": "一百吨冰！|都铎成了百万富翁|人们管他叫冰王|他把冬天|一杯一杯地|卖了出去",
+   "refs": [
+    "KIR"
+   ],
+   "sound": "twinkle",
+   "scenes": [
+    {
+     "id": "S25",
+     "cue": [
+      0,
+      1
+     ],
+     "picture": "His frozen majesty. The laughing deckhand hugs a winking block of ice wearing a small gold crown, coins raining around them, harbour behind.",
+     "camera": "push",
+     "air": "coins",
+     "focus": [
+      0.52,
+      0.4
+     ],
+     "transition": "iris",
+     "layers": [
+      {
+       "name": "sailor",
+       "what": "the laughing man and the winking ice block he hugs, without the crown",
+       "act": "laugh",
+       "finish": "Draw the flat top of the ice block where the crown sat. No coins."
+      },
+      {
+       "name": "crown",
+       "what": "the small gold crown",
+       "act": "tilt",
+       "small": true,
+       "enter": "drop",
+       "enter_cue": [
+        2,
+        2
+       ],
+       "near": "front",
+       "with": "sailor"
+      }
+     ],
+     "plate": "Also remove all flying coins and sparkles."
+    },
+    {
+     "id": "S26",
+     "cue": [
+      3,
+      3
+     ],
+     "reuse": "S17",
+     "camera": "pull",
+     "view": "mid",
+     "show": [
+      {
+       "name": "ice",
+       "pose": 0,
+       "cue": [
+        3,
+        3
+       ],
+       "enter": true
+      },
+      {
+       "name": "splash",
+       "pose": 0,
+       "cue": [
+        3,
+        3
+       ],
+       "enter": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "matte": "green"
+}
