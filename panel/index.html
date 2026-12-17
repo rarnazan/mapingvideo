@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Harita videoları üretim paneli</title>
-<meta name="claude:search" content="Dikey Türkçe harita videolarının canlı üretim paneli. Her video için aşamaları, render ilerlemesini, sahneleri, anlatım metnini, kaynakları, hesapları ve kalite kontrolü gösterir. Videolar arasında sekmelerle geçilir. En üstte devam eden işin adımlarını, günlüğünü ve son örnek kareyi gösteren canlı çalışma bölümü vardır. Koyu okyanus mavisi zeminli, ölçekli çizimler içeren bir kontrol odası görünümündedir.">
+<meta name="claude:search" content="Dikey Türkçe harita videolarının canlı üretim paneli. Her video için aşamaları, render ilerlemesini, sahneleri, anlatım metnini, kaynakları, hesapları ve kalite kontrolü gösterir. Videolar arasında sekmelerle geçilir. Videoya eklenecek görsel öğelerin örnek kareleriyle işaretlenip not bırakıldığı bir seçim bölümü vardır. En üstte devam eden işin adımlarını, günlüğünü ve son örnek kareyi gösteren canlı çalışma bölümü vardır. Koyu okyanus mavisi zeminli, ölçekli çizimler içeren bir kontrol odası görünümündedir.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -67,6 +67,22 @@ dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
 .cover{display:flex;gap:16px;align-items:flex-start}
 .cover img{width:120px;border-radius:8px;flex:none}
 </style>
+<style>
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:8px}
+.opt{display:flex;flex-direction:column;background:var(--bg);border:3px solid var(--line);border-radius:14px;overflow:hidden}
+.opt:has(input:checked){border-color:var(--acc)}
+.opt:focus-within{outline:3px solid var(--sea);outline-offset:2px}
+.opt img,.opt .ph{width:100%;aspect-ratio:9/12;object-fit:cover;object-position:top;display:block;background:var(--deep)}
+.opt .ph{display:grid;place-items:center;color:var(--mute);font-size:14px;padding:16px;text-align:center}
+.opt div.b{padding:12px 14px;display:grid;gap:4px}
+.opt label{display:flex;gap:10px;align-items:center;font-family:Outfit,sans-serif;font-weight:700;font-size:18px;min-height:44px;cursor:pointer}
+.opt input{width:24px;height:24px;accent-color:var(--acc);flex:none}
+.opt small{color:var(--mute);font-size:14px}
+.tagd{display:inline-block;font-size:13px;padding:2px 8px;border-radius:10px;background:var(--line);width:max-content}
+.tagd.ok{background:var(--ok);color:#04213f}
+#cnote{width:100%;min-height:90px;font:16px Inter,sans-serif;padding:12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.save{margin-top:10px;color:var(--mute);font-size:14px}
+</style>
 </head>
 <body>
 <section class="band deep" id="work">
@@ -81,6 +97,16 @@ dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
    </div>
    <figure style="margin:0"><img id="wimg" alt="Son örnek kare" style="display:none;width:100%;max-width:360px;border-radius:10px"><figcaption class="mute" id="wcap" style="font-size:13px"></figcaption></figure>
   </div>
+ </div>
+</section>
+<section class="band" id="sec">
+ <div class="wrap">
+  <h2>Birlikte seçelim</h2>
+  <p class="mute">İşaretlediklerin anında kaydedilir; ben buradan okuyup videoya uygularım. Hazır olanlar sürüm 3 taslağında var; istemediğini kaldırabilirsin.</p>
+  <div class="opts"><div class="opt"><img src="sec-0.jpg" alt="Ülkeleri boyama örnek karesi" loading="lazy"><div class="b"><label for="o-fill"><input type="checkbox" id="o-fill" data-k="fill" checked>Ülkeleri boyama</label><small>Konu ülkeleri düz renkle boyanır: Türkiye kırmızı, Japonya kehribar.</small><span class="tagd ok">Hazır · sürüm 3 taslağında</span></div></div><div class="opt"><img src="sec-0.jpg" alt="Bayrak rozetleri örnek karesi" loading="lazy"><div class="b"><label for="o-flag"><input type="checkbox" id="o-flag" data-k="flag" checked>Bayrak rozetleri</label><small>Ülke adının üstünde yuvarlak bayrak.</small><span class="tagd ok">Hazır · sürüm 3 taslağında</span></div></div><div class="opt"><img src="sec-1.jpg" alt="Bilgi kartı örnek karesi" loading="lazy"><div class="b"><label for="o-card"><input type="checkbox" id="o-card" data-k="card" checked>Bilgi kartı</label><small>Ekrana gelen karşılaştırma tablosu.</small><span class="tagd ok">Hazır · sürüm 3 taslağında</span></div></div><div class="opt"><img src="sec-2.jpg" alt="Ertuğrul + Tahran hikâyesi örnek karesi" loading="lazy"><div class="b"><label for="o-story"><input type="checkbox" id="o-story" data-k="story" checked>Ertuğrul + Tahran hikâyesi</label><small>Türkiye bağlantısı: 1890 Ertuğrul ve 1985 Tahran tahliyesi.</small><span class="tagd ok">Hazır · sürüm 3 taslağında</span></div></div><div class="opt"><img src="sec-4.jpg" alt="EVET / HAYIR kapanışı örnek karesi" loading="lazy"><div class="b"><label for="o-buttons"><input type="checkbox" id="o-buttons" data-k="buttons" checked>EVET / HAYIR kapanışı</label><small>Sonda yorum çağıran soru ve iki buton.</small><span class="tagd ok">Hazır · sürüm 3 taslağında</span></div></div><div class="opt"><div class="ph">Henüz örnek yok · seçersen hazırlarım</div><div class="b"><label for="o-move"><input type="checkbox" id="o-move" data-k="move">Ülke taşıma animasyonu</label><small>Japonya'nın sınırı kalkıp gerçek ölçekte Türkiye'nin üstüne oturur.</small><span class="tagd">Yapılacak</span></div></div><div class="opt"><div class="ph">Henüz örnek yok · seçersen hazırlarım</div><div class="b"><label for="o-night"><input type="checkbox" id="o-night" data-k="night">Gece–gündüz çizgisi</label><small>Güneşin Tokyo'ya Ankara'dan 7 saat önce vurduğunu gösteren gölge sınırı.</small><span class="tagd">Yapılacak</span></div></div><div class="opt"><div class="ph">Henüz örnek yok · seçersen hazırlarım</div><div class="b"><label for="o-lat"><input type="checkbox" id="o-lat" data-k="lat">Enlem çizgisi</label><small>Tokyo'nun enleminden dünyayı dolanan parlak çizgi.</small><span class="tagd">Yapılacak</span></div></div><div class="opt"><div class="ph">Henüz örnek yok · seçersen hazırlarım</div><div class="b"><label for="o-brand"><input type="checkbox" id="o-brand" data-k="brand">Kanal kapanış kartı</label><small>Kanal adı ve 'takipte kal' kartı. Kanal adı sonra eklenir.</small><span class="tagd">Yapılacak</span></div></div><div class="opt"><div class="ph">Henüz örnek yok · seçersen hazırlarım</div><div class="b"><label for="o-flat"><input type="checkbox" id="o-flat" data-k="flat">Tepeden düz kamera</label><small>Referanstaki gibi daha az eğik, atlas görünümü.</small><span class="tagd">Yapılacak</span></div></div></div>
+  <h3 style="margin:24px 0 8px;font-size:20px">Notun</h3>
+  <textarea id="cnote" placeholder="Renk, sıra, eklemek istediğin başka bir şey"></textarea>
+  <div class="save" id="csave">Bağlanıyor…</div>
  </div>
 </section>
 <section class="band">
@@ -240,12 +266,20 @@ function wdraw(w){
  if(typeof w.img==='string'&&/^[a-z0-9-]+\.jpg$/.test(w.img)){if(im.getAttribute('src')!==w.img)im.src=w.img;im.style.display='block'}else im.style.display='none';
  $('wcap').textContent=w.imgcap||'';
 }
+
+let cdoc=null,ctimer=null;
+function cread(){const sel={};document.querySelectorAll('#sec input[data-k]').forEach(e=>sel[e.dataset.k]=e.checked);return {sel,note:$('cnote').value.slice(0,2000)}}
+function capply(d){if(!d)return;const sel=d.sel||{};document.querySelectorAll('#sec input[data-k]').forEach(e=>{if(e.dataset.k in sel&&document.activeElement!==e)e.checked=!!sel[e.dataset.k]});if(typeof d.note==='string'&&document.activeElement!==$('cnote'))$('cnote').value=d.note}
+function csave(){if(!cdoc){$('csave').textContent='Kaydedilemedi: canlı bağlantı yok';return}clearTimeout(ctimer);$('csave').textContent='Kaydediliyor…';ctimer=setTimeout(async()=>{try{await cdoc.set({...cread(),at:new Date().toISOString()});$('csave').textContent='Kaydedildi · '+tm(new Date().toISOString())}catch(e){$('csave').textContent='Kaydedilemedi: '+(e&&e.message||'hata')}},500)}
+document.querySelectorAll('#sec input[data-k]').forEach(e=>e.addEventListener('change',csave));
+$('cnote').addEventListener('input',csave);
 addEventListener('hashchange',show);
 show();setInterval(draw,1000);
 (async()=>{
  db=await window.claude?.use?.('db');
- if(!db){$('conn').textContent='Çevrimdışı görünüm · son yayınlanan durum';$('wconn').textContent='Canlı çalışma · çevrimdışı';return}
+ if(!db){$('conn').textContent='Çevrimdışı görünüm · son yayınlanan durum';$('wconn').textContent='Canlı çalışma · çevrimdışı';$('csave').textContent='Çevrimdışı: seçimler kaydedilemez';return}
  listen();
+ cdoc=db.doc('panel/choices');let cfirst=1;cdoc.onSnapshot(s=>{if(s.exists){capply(s.data());$('csave').textContent='Son kayıt · '+tm(s.data().at)}else if(cfirst){$('csave').textContent='Henüz seçim kaydedilmedi'}cfirst=0},()=>{$('csave').textContent='Seçimler okunamadı'});
  db.doc('panel/work').onSnapshot(s=>{$('wdot').classList.add('on');const w=s.exists?s.data():{};$('wconn').textContent='Canlı çalışma · son güncelleme '+(w.at?tm(w.at):'—');wdraw(w)},()=>{$('wconn').textContent='Canlı çalışma · bağlantı kurulamadı'});
 })();
 }

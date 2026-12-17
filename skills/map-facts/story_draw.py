@@ -71,9 +71,90 @@ class Story(Paint):
             self.hull = p[:: max(1, len(p) // 160)]
         else:
             self.hull = np.array([pt for s in j["scenes"] for pt in s.get("points", [])] or [self.center], "f8")
+        self.fill = {k: int(str(v).lstrip("#"), 16) for k, v in j.get("fills", {}).items()}
+        self.flags = j.get("flags", {})
+        self.flat = {k: land(k)[:12] for k in self.fill if k != j["country"] and k in DB}
         self.labels = country_labels(j.get("names") or ("tr" if j.get("lang") == "tr" else None), j["country"])
         self.pool, self.jobs = ThreadPoolExecutor(min(6, os.cpu_count() or 2)), {}
         self.shots = [self.plan(i, s) for i, s in enumerate(j["scenes"])]
+
+    def paint(self, a=1.0):
+        """Other countries of the story get a flat colour and a bright edge, like a school atlas."""
+        for k, parts in self.flat.items():
+            col = self.fill[k]
+            for i, p in enumerate(parts):
+                q = p[:: max(1, len(p) // (500 if i == 0 else 120))]
+                xy, ok = self.poly(q[:, 0], q[:, 1], 2 / self.r)
+                if ok.mean() < 0.3 or np.ptp(xy[ok], axis=0).max() < 4:
+                    continue
+                xy = xy[ok]
+                path = sk.Path()
+                path.addPoly(list(map(tuple, xy.tolist())), True)
+                self.c.drawPath(path, pen(col, 0.5 * a))
+                self.c.drawPath(path, pen(col, 0.8 * a, 7, 5))
+                self.c.drawPath(path, pen(W, 0.9 * a, 2.2))
+
+    def badge(self, code, x, y, r, a=1.0):
+        """A round flag on a white rim, drawn from geometry (tr, jp)."""
+        if a <= 0:
+            return
+        self.layer(x, y, r / 60)
+        self.dot(0, 7, 62, K, 0.55 * a, 0, 8)
+        self.dot(0, 0, 63, W, a)
+        self.c.save()
+        self.c.clipRRect(sk.RRect.MakeRectXY(sk.Rect.MakeXYWH(-56, -56, 112, 112), 56, 56), True)
+        if code == "tr":
+            self.rect(-57, -57, 114, 114, 0xE30A17, a)
+            self.dot(-12, 0, 29, W, a)
+            self.dot(-4, 0, 23.5, 0xE30A17, a)
+            star = sk.Path()
+            star.addPoly([(px, py) for px, py in [(17 + (11 if k % 2 == 0 else 4.4) * cos(pi + k * pi / 5), (11 if k % 2 == 0 else 4.4) * sin(pi + k * pi / 5)) for k in range(10)]], True)
+            self.c.drawPath(star, pen(W, a))
+        elif code == "jp":
+            self.rect(-57, -57, 114, 114, W, a)
+            self.dot(0, 0, 34, 0xBC002D, a)
+        self.c.restore()
+        self.end()
+
+    def card(self, c, d):
+        """A white card with a small table, popped in over the map."""
+        if d <= 0:
+            return
+        rows = c.get("rows", [])
+        h = 150 + 92 * len(rows)
+        self.pop(d, 540, 760)
+        self.rect(-430, -h / 2 + 12, 860, h, K, 0.45, 26, 0, 18)
+        self.rect(-430, -h / 2, 860, h, W, 0.97, 26)
+        self.text(c.get("title", ""), 0, -h / 2 + 62, 54, K, 2, 1, 780, False)
+        self.line(-120, -h / 2 + 104, 120, -h / 2 + 104, 0xE30A17, 6)
+        hd = c.get("head")
+        y0 = -h / 2 + 150
+        if hd:
+            hc = [*self.fill.values(), 0xE30A17, 0x2F7BE0]
+            self.text(hd[0], 75, y0 - 12, 32, hc[0], 2, 1, 200, False)
+            self.text(hd[1], 305, y0 - 12, 32, hc[1], 2, 1, 200, False)
+        for n, row in enumerate(rows):
+            y = y0 + 46 + n * 92
+            show = cl((d - 0.35 - n * 0.35) * 4)
+            self.line(-390, y - 40, 390, y - 40, 0xD7DEE6, 2, show)
+            self.text(row[0], -245, y, 34, 0x3A4A5C, 1, show, 280, False)
+            self.text(row[1], 75, y, 38, K, 2, show, 205, False)
+            self.text(row[2], 305, y, 38, K, 2, show, 205, False)
+        self.end()
+
+    def buttons(self, labels, d):
+        """Yes / no pills that invite a comment."""
+        cols = [0x1FA34A, 0xE5262E]
+        for n, (lab, col) in enumerate(zip(labels, cols)):
+            k = d - 0.4 - n * 0.25
+            if k <= 0:
+                continue
+            x = 540 + (n - (len(labels) - 1) / 2) * 330
+            self.pop(k, x, 600)
+            self.rect(-140, -46 + 8, 280, 92, K, 0.45, 46, 0, 10)
+            self.rect(-140, -46, 280, 92, col, 1, 46)
+            self.text(lab, 0, 0, 50, W, 2, 1, 250)
+            self.end()
 
     def names(self, a=1.0):
         """Every country on screen gets its name at its own label point, sized by how big it looks."""
@@ -102,6 +183,13 @@ class Story(Paint):
                 continue
             if any(box[0] < q[2] and q[0] < box[2] and box[1] < q[3] and q[1] < box[3] for q in taken):
                 continue
+            code = self.flags.get(L["key"][i])
+            if code:
+                r = max(34, min(54, sz * 1.0))
+                fb = (x - r, y - h - 2 * r - 8, x + r, y - h)
+                if not any(fb[0] < q[2] and q[0] < fb[2] and fb[1] < q[3] and q[1] < fb[3] for q in taken):
+                    taken.append(fb)
+                    self.badge(code, x, y - h - r - 4, r, a)
             taken.append(box)
             fade = a * cl((raw - 7) / 4 + (1 if focus else 0))
             self.text(name, x, y, sz, W if focus else 0xE8EEF5, 2 if focus else 1, fade * (1 if focus else 0.88), 2000)
@@ -286,7 +374,8 @@ class Story(Paint):
             self.c.concat(sk.Matrix.MakeAll(*M[0], *M[1], 0, 0, 1))
             self.pic(self.earth, 0, 0, 1080 / self.width)
             self.c.restore()
-            self.c.drawPath(path, pen(0x6FE3FF, 0.2 * glow))
+            tint = self.fill.get(self.j["country"])
+            self.c.drawPath(path, pen(tint, 0.42) if tint is not None else pen(0x6FE3FF, 0.2 * glow))
             if i < 6:
                 self.c.drawPath(path, pen(0x49DDFF, 0.75 * glow, 11, 7))
             self.c.drawPath(path, pen(0xD8F7FF, 0.98, 3.6 if size > 0.6 else 1.8))
@@ -368,6 +457,7 @@ class Story(Paint):
             self.text(self.j["title"], 540, 300, 132, W, 2, mx=930)
             self.text(self.j["hook"], 540, 1490, 108, Y, 2, mx=930)
             return self.finish()
+        self.paint(1 if cover else cl(t * 2))
         self.names(1 if cover else cl(t * 2))
         if self.parts and mode in ("outline", "height", "width"):
             self.box(1 if mode != "outline" else S(d, 0.3, 1.3), 0.75 if mode == "outline" else 0.4)
@@ -391,7 +481,11 @@ class Story(Paint):
             self.arc(s["points"], u)
             self.pin(*b, d - 0.25 - max(1.0, dur * 0.55) * 0.92)
         self.shade()
-        self.tag(d + 0.02 if idx else d - 0.25, self.count(s["label"], u if mode in ("height", "width", "route") else 1), 540, 318, 104, Y if idx % 2 else W, 900)
+        self.tag(d + 0.02 if idx else d - 0.25, self.count(s["label"], u if mode in ("height", "width", "route") and s.get("count", True) else 1), 540, 318, 104, Y if idx % 2 else W, 900)
+        if not cover and s.get("card"):
+            self.card(s["card"], d - 0.3)
+        if not cover and s.get("buttons"):
+            self.buttons(s["buttons"], d)
         self.cap(self.caps)
         return self.finish()
 

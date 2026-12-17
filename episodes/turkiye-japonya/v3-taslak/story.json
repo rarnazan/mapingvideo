@@ -1,0 +1,208 @@
+{
+ "country": "Turkey",
+ "title": "Türkiye ↔ Japonya",
+ "hook": "YER DEĞİŞTİRSE?",
+ "center": [
+  35.3,
+  39.0
+ ],
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/50m_cultural/ne_50m_admin_0_countries.zip",
+  "https://www.iana.org/time-zones",
+  "https://www.cia.gov/the-world-factbook/countries/turkey-turkiye/",
+  "https://www.cia.gov/the-world-factbook/countries/japan/",
+  "https://www.kushimoto.jp/",
+  "https://www.mofa.go.jp/region/europe/turkey/"
+ ],
+ "calculation": {
+  "latitudes": "Natural Earth: Turkey 35.83N-42.09N; Japan 24.27N-45.51N (four main islands about 31.0N-45.5N). Tokyo 35.69N, Sapporo 43.06N, Sinop cape 42.1N",
+  "ankara_tokyo_km": "great circle (32.85,39.93)-(139.69,35.69) = 8,763 km, R = 6371 km",
+  "solar_time": "(139.69 - 32.85) / 15 = 7.12 h; clocks today differ 6 h (Europe/Istanbul UTC+3, Asia/Tokyo UTC+9, tzdata, 2026-12-17)",
+  "area": "Natural Earth 1:50m: Turkey 779,812 km2, Japan 370,117 km2, ratio 2.11; Factbook totals 783,562 and 377,915 km2, ratio 2.07",
+  "japan_length": "Cape Sata (130.66,30.99) to Cape Soya (141.94,45.52) great circle 1,888 km; Turkey east-west about 1,650 km at 39N",
+  "neighbors": "Factbook land boundaries: Turkey 8 (Armenia, Azerbaijan, Bulgaria, Georgia, Greece, Iran, Iraq, Syria); Japan 0",
+  "reference_date": "2026-12-17",
+  "ertugrul": "Ottoman frigate Ertuğrul sank off Kashinozaki, Kushimoto (135.78E, 33.47N) on 16 Sep 1890; 69 sailors survived, rescued by local villagers; more than 500 died",
+  "tehran_1985": "19 Mar 1985: Turkish Airlines flew more than 200 (215) Japanese nationals out of Tehran during the Iran-Iraq war"
+ },
+ "scenes": [
+  {
+   "mode": "target",
+   "label": "Türkiye ↔ Japonya",
+   "line": "Türkiye ile Japonya yer değiştirse ne değişirdi? Hava mı, saat mi, komşular mı?",
+   "source": [
+    0
+   ],
+   "camera": {
+    "move": "orbit",
+    "zoom": 1.5
+   }
+  },
+  {
+   "mode": "pin",
+   "label": "Tokyo 35,7° K",
+   "points": [
+    [
+     139.69,
+     35.69
+    ]
+   ],
+   "line": "İlk sürpriz: Tokyo, Türkiye'nin en güney ucundan bile güneyde.",
+   "source": [
+    0
+   ]
+  },
+  {
+   "mode": "pin",
+   "label": "Sapporo 43,1° K",
+   "points": [
+    [
+     141.35,
+     43.06
+    ]
+   ],
+   "line": "Sapporo ise Sinop'tan kuzeyde. Enlem neredeyse aynı kalırdı.",
+   "source": [
+    0
+   ]
+  },
+  {
+   "mode": "route",
+   "label": "≈ 8763 km",
+   "points": [
+    [
+     32.85,
+     39.93
+    ],
+    [
+     139.69,
+     35.69
+    ]
+   ],
+   "line": "Takas neredeyse tamamen doğuya: sekiz bin yedi yüz kilometre.",
+   "source": [
+    0
+   ]
+  },
+  {
+   "mode": "cross",
+   "label": "Güneş 7 saat önce",
+   "points": [
+    [
+     32.85,
+     39.93
+    ],
+    [
+     139.69,
+     35.69
+    ]
+   ],
+   "line": "İlk değişen saat olurdu: güneş yaklaşık yedi saat önce doğardı.",
+   "source": [
+    0,
+    1
+   ]
+  },
+  {
+   "mode": "target",
+   "label": "Yan yana",
+   "line": "Ama Türkiye oraya sığmazdı: iki kat büyük ve sekiz kara komşusu var. Japonya'nın hiç yok.",
+   "source": [
+    0,
+    2,
+    3
+   ],
+   "camera": {
+    "move": "top",
+    "zoom": 1.3
+   },
+   "card": {
+    "title": "Türkiye ve Japonya",
+    "head": [
+     "Türkiye",
+     "Japonya"
+    ],
+    "rows": [
+     [
+      "Yüz ölçümü",
+      "783 bin km²",
+      "378 bin km²"
+     ],
+     [
+      "Kara komşusu",
+      "8",
+      "0"
+     ],
+     [
+      "Saat dilimi",
+      "UTC+3",
+      "UTC+9"
+     ],
+     [
+      "Enlem",
+      "36–42° K",
+      "24–46° K"
+     ]
+    ]
+   }
+  },
+  {
+   "mode": "pin",
+   "label": "Ertuğrul · 1890",
+   "points": [
+    [
+     135.78,
+     33.47
+    ]
+   ],
+   "line": "Ama iki ülke zaten yakın. Bin sekiz yüz doksanda Ertuğrul Fırkateyni Japonya kıyısında battı; köylüler altmış dokuz denizciyi kurtardı.",
+   "source": [
+    4,
+    5
+   ]
+  },
+  {
+   "mode": "route",
+   "label": "Tahran · 1985",
+   "points": [
+    [
+     51.39,
+     35.69
+    ],
+    [
+     28.98,
+     41.01
+    ]
+   ],
+   "line": "Doksan beş yıl sonra Türk Hava Yolları, savaştaki Tahran'dan iki yüzü aşkın Japon'u kurtardı.",
+   "source": [
+    5
+   ],
+   "count": false
+  },
+  {
+   "mode": "target",
+   "label": "Sence takas iyi fikir mi?",
+   "line": "Peki sence bu takas iyi bir fikir mi? Yoruma yaz.",
+   "source": [
+    0
+   ],
+   "camera": {
+    "move": "pullback"
+   },
+   "buttons": [
+    "EVET",
+    "HAYIR"
+   ]
+  }
+ ],
+ "lang": "tr",
+ "fills": {
+  "Turkey": "#e30a17",
+  "Japan": "#e89a00"
+ },
+ "flags": {
+  "Turkey": "tr",
+  "Japan": "jp"
+ }
+}
