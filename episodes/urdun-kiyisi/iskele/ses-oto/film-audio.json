@@ -2,13 +2,25 @@
  "events": 48,
  "flagged": [
   {
+   "t": 2.26,
+   "do": "line",
+   "text": "",
+   "snr": -8.7,
+   "fx": -37.4,
+   "voice": -18.5,
+   "mask": -36.9,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
    "t": 3.98,
    "do": "year",
    "text": "1925",
-   "snr": -12.5,
-   "fx": -28.8,
+   "snr": -17.0,
+   "fx": -33.2,
    "voice": -17.9,
-   "mask": -28.6,
+   "mask": -33.0,
    "flags": [
     "zor duyulur"
    ]
@@ -17,10 +29,46 @@
    "t": 5.22,
    "do": "stamp",
    "text": "İNGİLİZ MANDASI",
-   "snr": -6.6,
-   "fx": -26.9,
+   "snr": -11.0,
+   "fx": -31.3,
    "voice": -17.7,
-   "mask": -21.8,
+   "mask": -26.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 8.51,
+   "do": "fill",
+   "text": "",
+   "snr": -9.8,
+   "fx": -36.6,
+   "voice": -20.0,
+   "mask": -24.3,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 14.44,
+   "do": "line",
+   "text": "",
+   "snr": -8.5,
+   "fx": -37.0,
+   "voice": -17.6,
+   "mask": -49.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 19.31,
+   "do": "stamp",
+   "text": "GEÇİCİ",
+   "snr": -8.7,
+   "fx": -31.4,
+   "voice": -19.6,
+   "mask": -32.1,
    "flags": [
     "zor duyulur"
    ]
@@ -29,10 +77,34 @@
    "t": 23.38,
    "do": "cross",
    "text": "",
-   "snr": -10.8,
-   "fx": -28.9,
+   "snr": -15.2,
+   "fx": -33.3,
    "voice": -19.5,
-   "mask": -19.7,
+   "mask": -24.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 30.26,
+   "do": "stamp",
+   "text": "BAĞIMSIZ",
+   "snr": -6.3,
+   "fx": -31.4,
+   "voice": -16.5,
+   "mask": -36.8,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 38.65,
+   "do": "fill",
+   "text": "",
+   "snr": -6.9,
+   "fx": -37.5,
+   "voice": -18.6,
+   "mask": -17.7,
    "flags": [
     "zor duyulur"
    ]
@@ -41,10 +113,22 @@
    "t": 39.69,
    "do": "arrow",
    "text": "",
-   "snr": -6.8,
-   "fx": -26.0,
+   "snr": -11.2,
+   "fx": -30.4,
    "voice": -17.0,
-   "mask": -58.8,
+   "mask": -63.2,
+   "flags": [
+    "zor duyulur"
+   ]
+  },
+  {
+   "t": 41.49,
+   "do": "cross",
+   "text": "",
+   "snr": -10.1,
+   "fx": -33.3,
+   "voice": -20.8,
+   "mask": -28.9,
    "flags": [
     "zor duyulur"
    ]
@@ -53,10 +137,10 @@
    "t": 48.64,
    "do": "stamp",
    "text": "1965 TAKASI",
-   "snr": -9.8,
-   "fx": -26.8,
+   "snr": -14.2,
+   "fx": -31.3,
    "voice": -16.8,
-   "mask": -42.2,
+   "mask": -46.6,
    "flags": [
     "zor duyulur"
    ]
@@ -65,10 +149,10 @@
    "t": 54.36,
    "do": "fill",
    "text": "",
-   "snr": -10.7,
-   "fx": -32.0,
+   "snr": -15.2,
+   "fx": -36.4,
    "voice": -15.5,
-   "mask": -13.2,
+   "mask": -17.7,
    "flags": [
     "zor duyulur"
    ]
@@ -77,10 +161,10 @@
    "t": 65.11,
    "do": "arrow",
    "text": "",
-   "snr": -9.3,
-   "fx": -25.8,
+   "snr": -13.8,
+   "fx": -30.3,
    "voice": -16.1,
-   "mask": -26.0,
+   "mask": -30.4,
    "flags": [
     "zor duyulur"
    ]
@@ -89,10 +173,10 @@
    "t": 78.33,
    "do": "stamp",
    "text": "≈ 26 km",
-   "snr": -8.9,
-   "fx": -26.9,
+   "snr": -13.4,
+   "fx": -31.4,
    "voice": -18.9,
-   "mask": -30.8,
+   "mask": -35.2,
    "flags": [
     "zor duyulur"
    ]
@@ -101,10 +185,10 @@
    "t": 83.47,
    "do": "ring",
    "text": "",
-   "snr": -6.8,
-   "fx": -40.5,
+   "snr": -11.2,
+   "fx": -44.9,
    "voice": -18.3,
-   "mask": -40.2,
+   "mask": -44.6,
    "flags": [
     "zor duyulur"
    ]
@@ -115,50 +199,52 @@
    "t": 0,
    "do": "fill",
    "text": "",
-   "snr": 10.5,
-   "fx": -28.3,
+   "snr": 6.1,
+   "fx": -32.7,
    "voice": -64.5,
-   "mask": 51.9,
+   "mask": 47.5,
    "flags": []
   },
   {
    "t": 1.45,
    "do": "ring",
    "text": "",
-   "snr": 3.0,
-   "fx": -38.0,
+   "snr": -1.4,
+   "fx": -42.4,
    "voice": -15.9,
-   "mask": -32.2,
+   "mask": -36.7,
    "flags": []
   },
   {
    "t": 2.26,
    "do": "line",
    "text": "",
-   "snr": -4.3,
-   "fx": -33.0,
+   "snr": -8.7,
+   "fx": -37.4,
    "voice": -18.5,
-   "mask": -32.5,
-   "flags": []
+   "mask": -36.9,
+   "flags": [
+    "zor duyulur"
+   ]
   },
   {
    "t": 3.98,
    "do": "remove",
    "text": "",
-   "snr": -12.5,
-   "fx": -28.8,
+   "snr": -17.0,
+   "fx": -33.2,
    "voice": -17.9,
-   "mask": -28.6,
+   "mask": -33.0,
    "flags": []
   },
   {
    "t": 3.98,
    "do": "year",
    "text": "1925",
-   "snr": -12.5,
-   "fx": -28.8,
+   "snr": -17.0,
+   "fx": -33.2,
    "voice": -17.9,
-   "mask": -28.6,
+   "mask": -33.0,
    "flags": [
     "zor duyulur"
    ]
@@ -167,10 +253,10 @@
    "t": 5.22,
    "do": "stamp",
    "text": "İNGİLİZ MANDASI",
-   "snr": -6.6,
-   "fx": -26.9,
+   "snr": -11.0,
+   "fx": -31.3,
    "voice": -17.7,
-   "mask": -21.8,
+   "mask": -26.2,
    "flags": [
     "zor duyulur"
    ]
@@ -179,90 +265,96 @@
    "t": 8.51,
    "do": "fill",
    "text": "",
-   "snr": -5.4,
-   "fx": -32.1,
+   "snr": -9.8,
+   "fx": -36.6,
    "voice": -20.0,
-   "mask": -19.9,
-   "flags": []
+   "mask": -24.3,
+   "flags": [
+    "zor duyulur"
+   ]
   },
   {
    "t": 9.16,
    "do": "ring",
    "text": "",
-   "snr": 14.4,
-   "fx": -39.6,
+   "snr": 10.0,
+   "fx": -44.0,
    "voice": -15.3,
-   "mask": -43.4,
+   "mask": -47.8,
    "flags": []
   },
   {
    "t": 11.68,
    "do": "remove",
    "text": "",
-   "snr": -16.1,
-   "fx": -39.4,
+   "snr": -20.5,
+   "fx": -43.8,
    "voice": -20.1,
-   "mask": -84.9,
+   "mask": -89.3,
    "flags": []
   },
   {
    "t": 14.44,
    "do": "line",
    "text": "",
-   "snr": -4.1,
-   "fx": -32.5,
+   "snr": -8.5,
+   "fx": -37.0,
    "voice": -17.6,
-   "mask": -44.7,
-   "flags": []
+   "mask": -49.2,
+   "flags": [
+    "zor duyulur"
+   ]
   },
   {
    "t": 16.39,
    "do": "ring",
    "text": "",
-   "snr": 11.3,
-   "fx": -40.1,
+   "snr": 6.9,
+   "fx": -44.6,
    "voice": -16.7,
-   "mask": -23.1,
+   "mask": -27.6,
    "flags": []
   },
   {
    "t": 17.18,
    "do": "remove",
    "text": "",
-   "snr": -17.5,
-   "fx": -44.3,
+   "snr": -21.9,
+   "fx": -48.7,
    "voice": -19.2,
-   "mask": -28.0,
+   "mask": -32.5,
    "flags": []
   },
   {
    "t": 19.31,
    "do": "stamp",
    "text": "GEÇİCİ",
-   "snr": -4.3,
-   "fx": -26.9,
+   "snr": -8.7,
+   "fx": -31.4,
    "voice": -19.6,
-   "mask": -27.6,
-   "flags": []
+   "mask": -32.1,
+   "flags": [
+    "zor duyulur"
+   ]
   },
   {
    "t": 21.16,
    "do": "fill",
    "text": "",
-   "snr": 4.3,
-   "fx": -30.5,
+   "snr": -0.1,
+   "fx": -35.0,
    "voice": -22.7,
-   "mask": 0.2,
+   "mask": -4.2,
    "flags": []
   },
   {
    "t": 23.38,
    "do": "cross",
    "text": "",
-   "snr": -10.8,
-   "fx": -28.9,
+   "snr": -15.2,
+   "fx": -33.3,
    "voice": -19.5,
-   "mask": -19.7,
+   "mask": -24.2,
    "flags": [
     "zor duyulur"
    ]
@@ -271,120 +363,124 @@
    "t": 24.35,
    "do": "remove",
    "text": "",
-   "snr": 22.0,
-   "fx": -29.9,
+   "snr": 17.6,
+   "fx": -34.3,
    "voice": -15.8,
-   "mask": -21.5,
+   "mask": -26.0,
    "flags": []
   },
   {
    "t": 24.35,
    "do": "year",
    "text": "1927",
-   "snr": 22.0,
-   "fx": -29.9,
+   "snr": 17.6,
+   "fx": -34.3,
    "voice": -15.8,
-   "mask": -21.5,
+   "mask": -26.0,
    "flags": []
   },
   {
    "t": 27.48,
    "do": "stamp",
    "text": "YERİNDE",
-   "snr": 0.8,
-   "fx": -26.9,
+   "snr": -3.6,
+   "fx": -31.3,
    "voice": -15.8,
-   "mask": -34.5,
+   "mask": -39.0,
    "flags": []
   },
   {
    "t": 29.05,
    "do": "remove",
    "text": "",
-   "snr": 21.5,
-   "fx": -29.9,
+   "snr": 17.1,
+   "fx": -34.3,
    "voice": -15.9,
-   "mask": -42.5,
+   "mask": -46.9,
    "flags": []
   },
   {
    "t": 29.05,
    "do": "year",
    "text": "1946",
-   "snr": 21.5,
-   "fx": -29.9,
+   "snr": 17.1,
+   "fx": -34.3,
    "voice": -15.9,
-   "mask": -42.5,
+   "mask": -46.9,
    "flags": []
   },
   {
    "t": 30.26,
    "do": "stamp",
    "text": "BAĞIMSIZ",
-   "snr": -1.8,
-   "fx": -26.9,
+   "snr": -6.3,
+   "fx": -31.4,
    "voice": -16.5,
-   "mask": -32.4,
-   "flags": []
+   "mask": -36.8,
+   "flags": [
+    "zor duyulur"
+   ]
   },
   {
    "t": 32.15,
    "do": "ring",
    "text": "",
-   "snr": 10.1,
-   "fx": -41.6,
+   "snr": 5.6,
+   "fx": -46.0,
    "voice": -19.9,
-   "mask": -41.1,
+   "mask": -45.5,
    "flags": []
   },
   {
    "t": 34.05,
    "do": "stamp",
    "text": "TEK LİMAN",
-   "snr": 7.9,
-   "fx": -26.8,
+   "snr": 3.4,
+   "fx": -31.3,
    "voice": -17.4,
-   "mask": -37.3,
+   "mask": -41.8,
    "flags": []
   },
   {
    "t": 37.1,
    "do": "remove",
    "text": "",
-   "snr": 7.5,
-   "fx": -29.1,
+   "snr": 3.1,
+   "fx": -33.5,
    "voice": -26.5,
-   "mask": 3.3,
+   "mask": -1.1,
    "flags": []
   },
   {
    "t": 37.1,
    "do": "year",
    "text": "1949",
-   "snr": 7.5,
-   "fx": -29.1,
+   "snr": 3.1,
+   "fx": -33.5,
    "voice": -26.5,
-   "mask": 3.3,
+   "mask": -1.1,
    "flags": []
   },
   {
    "t": 38.65,
    "do": "fill",
    "text": "",
-   "snr": -2.5,
-   "fx": -33.1,
+   "snr": -6.9,
+   "fx": -37.5,
    "voice": -18.6,
-   "mask": -13.2,
-   "flags": []
+   "mask": -17.7,
+   "flags": [
+    "zor duyulur"
+   ]
   },
   {
    "t": 39.69,
    "do": "arrow",
    "text": "",
-   "snr": -6.8,
-   "fx": -26.0,
+   "snr": -11.2,
+   "fx": -30.4,
    "voice": -17.0,
-   "mask": -58.8,
+   "mask": -63.2,
    "flags": [
     "zor duyulur"
    ]
@@ -393,40 +489,42 @@
    "t": 41.49,
    "do": "cross",
    "text": "",
-   "snr": -5.7,
-   "fx": -28.9,
+   "snr": -10.1,
+   "fx": -33.3,
    "voice": -20.8,
-   "mask": -24.4,
-   "flags": []
+   "mask": -28.9,
+   "flags": [
+    "zor duyulur"
+   ]
   },
   {
    "t": 44.08,
    "do": "remove",
    "text": "",
-   "snr": 21.3,
-   "fx": -29.9,
+   "snr": 16.8,
+   "fx": -34.4,
    "voice": -16.2,
-   "mask": -42.8,
+   "mask": -47.2,
    "flags": []
   },
   {
    "t": 44.08,
    "do": "year",
    "text": "1965",
-   "snr": 21.3,
-   "fx": -29.9,
+   "snr": 16.8,
+   "fx": -34.4,
    "voice": -16.2,
-   "mask": -42.8,
+   "mask": -47.2,
    "flags": []
   },
   {
    "t": 48.64,
    "do": "stamp",
    "text": "1965 TAKASI",
-   "snr": -9.8,
-   "fx": -26.8,
+   "snr": -14.2,
+   "fx": -31.3,
    "voice": -16.8,
-   "mask": -42.2,
+   "mask": -46.6,
    "flags": [
     "zor duyulur"
    ]
@@ -435,20 +533,20 @@
    "t": 51.77,
    "do": "stamp",
    "text": "VERİR",
-   "snr": -0.6,
-   "fx": -26.8,
+   "snr": -5.0,
+   "fx": -31.3,
    "voice": -18.8,
-   "mask": -35.2,
+   "mask": -39.6,
    "flags": []
   },
   {
    "t": 54.36,
    "do": "fill",
    "text": "",
-   "snr": -10.7,
-   "fx": -32.0,
+   "snr": -15.2,
+   "fx": -36.4,
    "voice": -15.5,
-   "mask": -13.2,
+   "mask": -17.7,
    "flags": [
     "zor duyulur"
    ]
@@ -457,50 +555,50 @@
    "t": 55.3,
    "do": "stamp",
    "text": "+ ≈18 km KIYI",
-   "snr": 7.7,
-   "fx": -26.9,
+   "snr": 3.3,
+   "fx": -31.3,
    "voice": -17.8,
-   "mask": -17.1,
+   "mask": -21.6,
    "flags": []
   },
   {
    "t": 58.6,
    "do": "ring",
    "text": "",
-   "snr": 19.8,
-   "fx": -37.9,
+   "snr": 15.4,
+   "fx": -42.3,
    "voice": -14.4,
-   "mask": -91.1,
+   "mask": -95.6,
    "flags": []
   },
   {
    "t": 61.27,
    "do": "remove",
    "text": "",
-   "snr": -20.3,
-   "fx": -43.1,
+   "snr": -24.8,
+   "fx": -47.6,
    "voice": -19.0,
-   "mask": -27.7,
+   "mask": -32.1,
    "flags": []
   },
   {
    "t": 63.08,
    "do": "remove",
    "text": "",
-   "snr": -3.6,
-   "fx": -36.6,
+   "snr": -8.0,
+   "fx": -41.0,
    "voice": -29.4,
-   "mask": 11.4,
+   "mask": 6.9,
    "flags": []
   },
   {
    "t": 65.11,
    "do": "arrow",
    "text": "",
-   "snr": -9.3,
-   "fx": -25.8,
+   "snr": -13.8,
+   "fx": -30.3,
    "voice": -16.1,
-   "mask": -26.0,
+   "mask": -30.4,
    "flags": [
     "zor duyulur"
    ]
@@ -509,70 +607,70 @@
    "t": 68.14,
    "do": "remove",
    "text": "",
-   "snr": -22.9,
-   "fx": -42.8,
+   "snr": -27.4,
+   "fx": -47.2,
    "voice": -18.3,
-   "mask": -43.5,
+   "mask": -47.9,
    "flags": []
   },
   {
    "t": 70.28,
    "do": "stamp",
    "text": "KESİN",
-   "snr": 2.6,
-   "fx": -26.9,
+   "snr": -1.9,
+   "fx": -31.3,
    "voice": -17.7,
-   "mask": -18.7,
+   "mask": -23.1,
    "flags": []
   },
   {
    "t": 72.0,
    "do": "stamp",
    "text": "YERİNDE",
-   "snr": 13.3,
-   "fx": -27.3,
+   "snr": 8.9,
+   "fx": -31.7,
    "voice": -16.1,
-   "mask": -39.9,
+   "mask": -44.3,
    "flags": []
   },
   {
    "t": 74.17,
    "do": "remove",
    "text": "",
-   "snr": 2.1,
-   "fx": -36.1,
+   "snr": -2.4,
+   "fx": -40.5,
    "voice": -30.5,
-   "mask": 29.7,
+   "mask": 25.3,
    "flags": []
   },
   {
    "t": 76.44,
    "do": "line",
    "text": "",
-   "snr": 11.0,
-   "fx": -33.0,
+   "snr": 6.6,
+   "fx": -37.5,
    "voice": -17.7,
-   "mask": -50.4,
+   "mask": -54.8,
    "flags": []
   },
   {
    "t": 76.44,
    "do": "ring",
    "text": "",
-   "snr": 16.1,
-   "fx": -33.6,
+   "snr": 11.7,
+   "fx": -38.0,
    "voice": -17.9,
-   "mask": -30.4,
+   "mask": -34.8,
    "flags": []
   },
   {
    "t": 78.33,
    "do": "stamp",
    "text": "≈ 26 km",
-   "snr": -8.9,
-   "fx": -26.9,
+   "snr": -13.4,
+   "fx": -31.4,
    "voice": -18.9,
-   "mask": -30.8,
+   "mask": -35.2,
    "flags": [
     "zor duyulur"
    ]
@@ -581,20 +679,20 @@
    "t": 81.62,
    "do": "remove",
    "text": "",
-   "snr": -25.5,
-   "fx": -40.3,
+   "snr": -30.0,
+   "fx": -44.8,
    "voice": -16.1,
-   "mask": -96.6,
+   "mask": -101.0,
    "flags": []
   },
   {
    "t": 83.47,
    "do": "ring",
    "text": "",
-   "snr": -6.8,
-   "fx": -40.5,
+   "snr": -11.2,
+   "fx": -44.9,
    "voice": -18.3,
-   "mask": -40.2,
+   "mask": -44.6,
    "flags": [
     "zor duyulur"
    ]
@@ -603,10 +701,10 @@
    "t": 85.54,
    "do": "remove",
    "text": "",
-   "snr": -12.3,
-   "fx": -40.8,
+   "snr": -16.8,
+   "fx": -45.3,
    "voice": -21.5,
-   "mask": -66.0,
+   "mask": -70.5,
    "flags": []
   }
  ],
@@ -637,13 +735,13 @@
    "oran": 81.9,
    "farklar": [
     "akabe → akb",
-    "maan bölgesini → mahmögyesini",
+    "maan → mağam",
     "mandası → manlası",
     "ürdün e katar → ürdüne kadar",
     "akabe → akb",
-    "o dar kıyıyı ürdün de → odarkıyı ürünle",
-    "suud → sûd",
-    "o dar kıyıyı → odarkıyı",
+    "kıyıyı ürdün de → kıyı ürünle",
+    "ibni suud → ibn i sûd",
+    "kıyıyı → kıyı",
     "akabe → akb",
     "eilat a → eylata",
     "suudi → sûd",
@@ -652,13 +750,15 @@
     "kıyıyı → kıyı",
     "liman da → limanda",
     "kırk → 40",
+    "ürdün ün → ürdünün",
     "akabe körfezi ndeki → akb körfezindeki",
+    "ürdün ündür → ürdünündür",
     "dek silinir → deksilinir"
    ]
   },
   "kayıp": -0.6
  },
  "warnings": [
-  "9 olay işaretli (ayrıntı: film-audio.json)"
+  "16 olay işaretli (ayrıntı: film-audio.json)"
  ]
 }

@@ -103,6 +103,7 @@ def mix(m, path, keep=None):
         np.arange(len(lev)) * 960,
         np.convolve(np.clip(lev * 12, 0, 1), np.ones(14) / 14, "same"),
     )
+    fx = fx * float(m.j.get("sfx_gain", 1.0)) if hasattr(m, "j") else fx   # story "sfx_gain": effects volume, 1 = default
     y = bed * (1.1 - 0.46 * duck[:, None]) + fx + v[:, None]
     if keep is not None:                         # stems for checking the mix without ears
         keep.update(voice=v, bed=(bed * (1.1 - 0.46 * duck[:, None])).mean(1), fx=fx.mean(1), sr=sr)

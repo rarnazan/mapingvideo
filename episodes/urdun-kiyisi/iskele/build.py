@@ -66,5 +66,6 @@ j["calculation"]=dict(old["calculation"],script="İskele destekli süreç şablo
  port="Aqaba port facilities extended southwards along the gained coast after 1965 (general knowledge, not verified here)")
 j["scenes"]=[dict(mode="target",label=l,line=line,source=src,camera=cam,labels=lab,beats=bt,count=False)
              for (l,cam,lab,src,bt),line in zip(scenes,lines)]
+j["sfx_gain"]=0.6
 json.dump(j,open('story.json','w'),ensure_ascii=False,indent=1)
 print(len(j["scenes"]),"sahne",sum(len(s["beats"]) for s in j["scenes"]),"vuruş")

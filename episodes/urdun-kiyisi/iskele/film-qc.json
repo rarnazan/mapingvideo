@@ -16,14 +16,14 @@
       "nb_frames": "4112"
     }
   ],
-  "render_and_check_seconds": 290.0,
+  "render_and_check_seconds": 274.37,
   "decoded": true,
   "pages": 63,
-  "bytes": 20906018,
+  "bytes": 20906365,
   "audio_events": 48,
-  "audio_flagged": 9,
+  "audio_flagged": 16,
   "audio_warnings": [
-    "9 olay işaretli (ayrıntı: film-audio.json)"
+    "16 olay işaretli (ayrıntı: film-audio.json)"
   ],
   "speech_voice": 81.3,
   "speech_mix": 81.9

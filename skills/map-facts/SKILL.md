@@ -66,6 +66,8 @@ Set `"flow": true` and the camera holds a top-down view; motion comes from the m
 
 `do` is one of `fill` (country, clipped country or `poly`), `line`, `arrow`, `stamp`, `ring`, `cross`, `year` (moves the bar from story-level `"timeline": {"years": [...]}`), `remove`. Elements stay until removed. `"base": false` leaves the focus country unpainted so beats can build it. A missing word stops the build; gaps over 5 s without a new event are reported (`Story.gaps()`). Every beat gets its own generated sound effect (`"sfx": false` turns them off). `"note"` prints a small caveat line, for example when borders are schematic.
 
+`"sfx_gain"` (story key, default 1.0) scales every sound effect; 0.6 is about 4 dB quieter.
+
 ## Audio check
 
 After encoding, `render` checks the mix without ears (`audio_check.py`) and writes `film-audio.json`, `film-spec-1..3.png` and `film-closeups.png`: spectrograms of voice, effects and mix with every event marked, per-event audibility in the effect's own bands, a warning when an effect covers the 1–4 kHz speech band under loud voice, and a speech test that transcribes the voice alone and the mix and compares both with the script. The summary lands in `film-qc.json`. It reports and never blocks. `--no-asr` skips the speech test (about a minute); `--no-audio-check` or `"audio_check": false` skips it all.
