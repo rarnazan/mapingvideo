@@ -1,0 +1,269 @@
+{
+  "sablon_meta": {
+    "ad": "İskele Destekli Süreç Anlatımı – YouTube Metin Motoru",
+    "kaynak_mekanizma": "Geçici bir araç konur → asıl işi sistemin iç süreçleri yapar → iş bitince araç kaldırılır",
+    "kullanim": "Herhangi bir KONU + SÜRE girilir; modüller doldurulur; seslendirme metni çıkar",
+    "dil": "Türkçe seslendirme metni",
+    "etiket_sistemi": {
+      "GOZLEM": "Kaynak metinde doğrudan görülen kural",
+      "CIKARIM": "Kaynak yapıdan türetilen uyarlama kuralı",
+      "DENEYSEL": "Sınanması gereken varsayım veya kaynakta olmayan ek"
+    }
+  },
+
+  "girdiler": {
+    "zorunlu": {
+      "KONU": "Anlatılacak süreç (örn. 'kırık kemiğin iyileşmesi', 'bir şirketin krizden çıkışı')",
+      "SURE_SN": "Hedef video süresi, saniye"
+    },
+    "opsiyonel": {
+      "HITAP": {"varsayilan": "sen", "secenekler": ["sen", "siz", "yok"]},
+      "IC_ASAMA_SAYISI_K": {"varsayilan": "otomatik (süreye göre)", "aralik": "1-7"},
+      "TON": {"varsayilan": "sade-anlatıcı", "secenekler": ["sade-anlatıcı", "belgesel", "merak odaklı"]}
+    }
+  },
+
+  "on_analiz_konu_esleme": {
+    "aciklama": "Konuyu mekanizmanın 7 rolüne eşle. Her rol doldurulmadan metin üretimine geçme.",
+    "roller": [
+      {"rol": "KOSUL", "soru": "Süreci hangi durum başlatıyor?", "zorunlu": true, "etiket": "GOZLEM"},
+      {"rol": "DIS_AJAN", "soru": "Dışarıdan müdahale eden kim/ne?", "zorunlu": true, "etiket": "GOZLEM"},
+      {"rol": "ARAC", "soru": "Geçici olarak konan ve sonunda kaldırılan şey ne?", "zorunlu": true, "etiket": "GOZLEM"},
+      {"rol": "HEDEF", "soru": "Dönüşen sistem ne?", "zorunlu": true, "etiket": "GOZLEM"},
+      {"rol": "HEDEF_YUZEYI", "soru": "Müdahalede kapatılan/korunan ve iç süreçte yeniden üretilen parça ne?", "zorunlu": true, "etiket": "GOZLEM"},
+      {"rol": "IC_AJANLAR[k]", "soru": "Asıl dönüşümü sırayla yapan iç güçler neler?", "zorunlu": true, "etiket": "GOZLEM"},
+      {"rol": "BIRLESTIRME_KELIMESI", "soru": "İskele aşamasında söylenip sonuçta tekrar edilecek tek kelime ne? (örn. 'bir arada', 'yerinde', 'dengede')", "zorunlu": true, "etiket": "GOZLEM"}
+    ],
+    "uyum_testi": {
+      "sorular": [
+        "Geçici bir destek/araç var mı?",
+        "Asıl iş sistemin kendi iç süreçleriyle mi yapılıyor?",
+        "İç süreçler sıralı ve birbirini besliyor mu?",
+        "Sonunda araç gereksizleşip kaldırılıyor mu?"
+      ],
+      "karar": {
+        "4_evet": "Şablonu doğrudan uygula",
+        "3_evet": "Eksik rolü 'uyarlama_varyantlari' ile doldur",
+        "2_veya_az": "Bu mekanizma konuya uygun değil; başka mekanizma seç"
+      },
+      "etiket": "CIKARIM"
+    },
+    "uyarlama_varyantlari": {
+      "etiket": "CIKARIM",
+      "fiziksel_arac_yoksa": "ARAC = kural, plan, kalıp, destekçi kişi, geçici kurum, ilaç, iskele, eğitim tekerleği gibi soyut veya kişisel bir destek",
+      "dis_ajan_yoksa": "DIS_AJAN = başlatıcı olay veya kararın kendisi (örn. 'bir karar alındığında')",
+      "arac_kaldirilmiyorsa": "MD6 = aracın etkisinin bitmesi/devrinin sona ermesi ('artık desteğe gerek kalmaz')"
+    }
+  },
+
+  "moduller": [
+    {
+      "id": "M1",
+      "ad": "Koşul Açılışı",
+      "pay_yuzde": 5.2,
+      "islev": "İzleyiciyi bir koşulun içine sokmak ve kapanışta geri dönecek aracı adlandırmak",
+      "atomik_adimlar": ["Koşul bağlacı", "İzleyiciyi özne yap (HITAP)", "ARAC'ı adlandır"],
+      "cumle_kalibi": "[HİTAP] [ARAÇ] [edindiğinde/aldığında/kullandığında]…",
+      "ornek_kalip_tr": "Sana [ARAÇ] yapıldığında…",
+      "gecis_cikisi": "Bağlaçsız, doğrudan dış ajan cümlesine geç",
+      "etiket": "GOZLEM"
+    },
+    {
+      "id": "M2",
+      "ad": "Dış Müdahale",
+      "pay_yuzde": 20.8,
+      "islev": "Dış ajanın araçla hedefe somut müdahalesi",
+      "atomik_adimlar": [
+        "DIS_AJAN'ı sahneye koy",
+        "Hazırlama eylemi (somut, görsel fiil)",
+        "Aracı hedefe uygulama",
+        "Sabitleme/kuvvet eylemi",
+        "Amaç bildirimi: '… için' + HEDEF_YUZEYI"
+      ],
+      "cumle_kalibi": "Bir [DIŞ_AJAN] [ARAÇ]ı [hazırlar], [HEDEF]e [uygular] ve [HEDEF_YÜZEYİ]ni [kapatmak/korumak] için [sabitler].",
+      "kurallar": [
+        "En az 2, en çok 4 somut eylem fiili",
+        "HİTAP iyeliği bir kez daha kullanılır ('senin [HEDEF]in')",
+        "Tek amaç cümlesiyle biter"
+      ],
+      "gecis_cikisi": "'… iken / … tutarken' eşzamanlılık bağlacı",
+      "etiket": "GOZLEM"
+    },
+    {
+      "id": "M3",
+      "ad": "İskele Köprüsü",
+      "pay_yuzde": 9.1,
+      "islev": "Aracı eylemin nesnesinden, süren bir destek durumuna (özneye) çevirmek; dıştan içe geçişi yumuşatmak",
+      "atomik_adimlar": ["Eşzamanlılık bağlacı", "ARAC'ı özne yap", "Destek fiili + BIRLESTIRME_KELIMESI"],
+      "cumle_kalibi": "[ARAÇ] parçaları [BİRLEŞTİRME_KELİMESİ] tutarken…",
+      "gecis_cikisi": "Bağlaçsız, hedefin kendi tepkisine geç",
+      "etiket": "GOZLEM"
+    },
+    {
+      "id": "M4",
+      "ad": "İç Dönüşüm Zinciri",
+      "pay_yuzde": 44.2,
+      "islev": "Asıl işi yapan iç ajanların sıralı aşamaları; metnin gövdesi",
+      "asama_dizilimi": [
+        {
+          "id": "M4.1",
+          "ad": "Tepki + Aktivasyon",
+          "pay_yuzde_toplamdan": 15.6,
+          "kalip": "[HEDEF] [İLK_TEPKİ_DURUMU]na geçer; bu sırada yeni [İÇ_AJAN_1] [ALT_HEDEF]i onarmaya başlar.",
+          "islev_turu": "onar / harekete geç"
+        },
+        {
+          "id": "M4.2",
+          "ad": "Yapı İnşası",
+          "pay_yuzde_toplamdan": 11.7,
+          "kalip": "Ardından [İÇ_AJAN_2] [HEDEF_YÜZEYİ]ni yeniden oluşturmaya başlar.",
+          "islev_turu": "inşa et",
+          "zorunlu_bag": "M2'de kapatılan HEDEF_YUZEYI burada yeniden üretilir"
+        },
+        {
+          "id": "M4.3",
+          "ad": "Besleme + Doldurma",
+          "pay_yuzde_toplamdan": 16.9,
+          "kalip": "Sonra [İÇ_AJAN_3], bu gelişmekte olan [M4.2_ÇIKTISI]nı beslemek için oluşur ve [ALAN]ı doldurur.",
+          "islev_turu": "besle / destekle / tamamla",
+          "zorunlu_bag": "'bu/bunlar' işaret zamiriyle bir önceki aşamanın çıktısına atıf"
+        }
+      ],
+      "asama_kalibi_genel": "[ARDIŞIKLIK_BAĞLACI] + [İÇ_AJAN_i] + [BAŞLANGIÇ_FİİLİ] + [AMAÇ_FİİLİ] için + [HEDEF_i]",
+      "baslangic_fiili_havuzu": ["başlar", "harekete geçer", "oluşur", "devreye girer", "belirir"],
+      "ardisiklik_bagaci_havuzu": ["ardından", "sonra", "bunun üzerine", "daha sonra", "bu sırada"],
+      "k_genisletme_kurali": {
+        "k=3": "Kaynak düzen: onar → inşa et → besle",
+        "k>3": "Ek aşamalar 'inşa et' ile 'besle' arasına veya 'besle'den sonra 'sağlamlaştır/olgunlaştır' olarak eklenir",
+        "k<3": "Önce 'besle' aşaması 'inşa et' içine birleştirilir",
+        "etiket": "DENEYSEL"
+      },
+      "gecis_cikisi": "'… boyunca / birkaç [ZAMAN_BİRİMİ] içinde' zaman atlaması",
+      "etiket": "GOZLEM (k=3 dizilimi), CIKARIM (genelleme)"
+    },
+    {
+      "id": "M5",
+      "ad": "Zaman Atlaması + Sonuç",
+      "pay_yuzde": 14.3,
+      "islev": "Süreyi sıkıştırıp nihai durumu ilan etmek",
+      "atomik_adimlar": [
+        "Belirsiz süre ifadesi",
+        "HEDEF'i yeniden özne yap",
+        "Tamamlanmışlık bildiren zaman",
+        "BIRLESTIRME_KELIMESI'ni tekrar et"
+      ],
+      "cumle_kalibi": "Ve birkaç [ZAMAN_BİRİMİ] içinde [HEDEF] tamamen [SONUÇ_FİİLİ]miş, [BİRLEŞTİRME_KELİMESİ] olacaktır.",
+      "etiket": "GOZLEM"
+    },
+    {
+      "id": "M6",
+      "ad": "İskele Kaldırma",
+      "pay_yuzde": 6.5,
+      "islev": "M1'de adlandırılan aracı edilgen yapıyla kaldırıp döngüyü kapatmak",
+      "atomik_adimlar": ["Ekleme bağlacı", "ARAC'ı aynı kelimeyle geri çağır", "Edilgen kaldırma fiili (ajan söylenmez)"],
+      "cumle_kalibi": "Ve [ARAÇ] çıkarılır.",
+      "etiket": "GOZLEM"
+    }
+  ],
+
+  "sure_olcekleme": {
+    "konusma_hizi": {"deger": "Türkçe ~130 kelime/dk (~2.2 kelime/sn)", "etiket": "DENEYSEL"},
+    "kaynak_referans": {"kelime": 77, "tahmini_sure_sn": 30},
+    "formul": "modul_sure_sn = SURE_SN × pay_yuzde / 100 ; modul_kelime = modul_sure_sn × 2.2",
+    "hazir_tablolar": {
+      "30_sn": {"M1": 1.6, "M2": 6.2, "M3": 2.7, "M4": 13.3, "M5": 4.3, "M6": 1.9, "k": 3},
+      "60_sn": {"M1": 3.1, "M2": 12.5, "M3": 5.5, "M4": 26.5, "M5": 8.6, "M6": 3.9, "k": 3},
+      "180_sn": {"M1": 9.4, "M2": 37.4, "M3": 16.4, "M4": 79.6, "M5": 25.7, "M6": 11.7, "k": "3-4"},
+      "480_sn": {"M1": 25, "M2": 100, "M3": 44, "M4": 212, "M5": 69, "M6": 31, "k": "4-5"},
+      "600_sn": {"M1": 31, "M2": 125, "M3": 55, "M4": 265, "M5": 86, "M6": 39, "k": "5-7"}
+    },
+    "birim": "saniye",
+    "sapma_toleransi": {"deger": "Her modülde ±%15", "etiket": "DENEYSEL"},
+    "uzun_video_kurali": {
+      "aciklama": "180 sn üstünde M2 ve M4 aşamaları kendi içinde aynı 6 modüllük mekanizmayla açılabilir (fraktal genişletme): her aşamaya mini koşul → eylem → sonuç",
+      "etiket": "DENEYSEL"
+    },
+    "k_hesabi": {"formul": "k = clamp(round(SURE_SN / 120) + 2, 1, 7)", "etiket": "DENEYSEL"}
+  },
+
+  "sabit_kurallar": [
+    {"id": "K1", "kural": "Kesin kronolojik akış; geri dönüş, ara bilgi, parantez yok", "etiket": "GOZLEM"},
+    {"id": "K2", "kural": "M1'de adlandırılan ARAC, M6'da aynı kelimeyle kaldırılır", "etiket": "GOZLEM"},
+    {"id": "K3", "kural": "BIRLESTIRME_KELIMESI M3 ve M5'te birebir tekrar edilir", "etiket": "GOZLEM"},
+    {"id": "K4", "kural": "HEDEF_YUZEYI M2'de kapatılır/korunur, M4.2'de yeniden üretilir", "etiket": "GOZLEM"},
+    {"id": "K5", "kural": "Ajan sırası: dış ajan → araç → hedef → iç ajanlar → edilgen kapanış", "etiket": "GOZLEM"},
+    {"id": "K6", "kural": "Her cümle tek ajan + tek ana eylem", "etiket": "GOZLEM"},
+    {"id": "K7", "kural": "İç aşamaların hepsi başlangıç fiili + amaç yapısıyla kurulur", "etiket": "GOZLEM"},
+    {"id": "K8", "kural": "En az bir aşama öncekinin çıktısına 'bu/bunlar' ile atıf yapar", "etiket": "GOZLEM"},
+    {"id": "K9", "kural": "Hitap yalnız M1-M2'de kullanılır, sonra bırakılır", "etiket": "GOZLEM"},
+    {"id": "K10", "kural": "M4 metnin en büyük modülüdür", "etiket": "GOZLEM"},
+    {"id": "K11", "kural": "Sonuçtan önce belirsiz süreli zaman atlaması yapılır", "etiket": "GOZLEM"},
+    {"id": "K12", "kural": "Cümleler geniş zaman; yalnız M5 tamamlanmışlık, M6 edilgen", "etiket": "GOZLEM"}
+  ],
+
+  "degisken_parametreler": [
+    {"parametre": "k (iç aşama sayısı)", "kaynak_degeri": 3},
+    {"parametre": "ZAMAN_BİRİMİ", "kaynak_degeri": "hafta", "ornek_degerler": ["saniye", "gün", "yıl", "yüzyıl"]},
+    {"parametre": "M2 eylem sayısı", "kaynak_degeri": 3, "aralik": "2-4"},
+    {"parametre": "HİTAP", "kaynak_degeri": "ikinci tekil şahıs"},
+    {"parametre": "Bağlaç seçimleri", "kaynak_degeri": "when/as/afterwards/then/and"},
+    {"parametre": "Ton", "kaynak_degeri": "sade, düz anlatım"}
+  ],
+
+  "gecis_haritasi": {
+    "M1→M2": {"tur": "bağlaçsız", "etiket": "GOZLEM"},
+    "M2→M3": {"tur": "eşzamanlılık", "havuz": ["… iken", "… tutarken", "bu sırada"], "etiket": "GOZLEM"},
+    "M3→M4.1": {"tur": "bağlaçsız", "etiket": "GOZLEM"},
+    "M4.1 içi": {"tur": "eşzamanlılık", "havuz": ["bu sırada", "aynı anda"], "etiket": "GOZLEM"},
+    "M4.i→M4.i+1": {"tur": "ardışıklık", "havuz": ["ardından", "sonra", "daha sonra"], "etiket": "GOZLEM"},
+    "M4→M5": {"tur": "zaman atlaması", "havuz": ["ve birkaç … içinde", "… boyunca"], "etiket": "GOZLEM"},
+    "M5→M6": {"tur": "ekleme", "havuz": ["ve"], "etiket": "GOZLEM"},
+    "yogunluk_hedefi": {"deger": "Geçiş kelimeleri toplam kelimenin ~%15'i", "etiket": "GOZLEM (kaynakta %15.6)"}
+  },
+
+  "opsiyonel_youtube_eklentileri": {
+    "uyari": "Kaynak metinde YOK. Varsayılan kapalı. Açılırsa çekirdek mekanizmanın dışına, başa/sona eklenir ve çekirdek payları korunur.",
+    "etiket": "DENEYSEL",
+    "varsayilan": false,
+    "eklentiler": [
+      {"ad": "Kanca", "konum": "M1 öncesi", "sure_sn": "2-5", "kalip": "[ARAÇ] sadece bir başlangıçtır; asıl işi [HEDEF]in kendisi yapar."},
+      {"ad": "Kapanış cümlesi", "konum": "M6 sonrası", "sure_sn": "2-5", "kalip": "Araç gider, [HEDEF] kendi işini bitirmiş olarak kalır."}
+    ]
+  },
+
+  "uretim_akisi": [
+    {"adim": 1, "is": "KONU için uyum_testi'ni uygula"},
+    {"adim": 2, "is": "7 rolü doldur (on_analiz_konu_esleme)"},
+    {"adim": 3, "is": "SURE_SN'den k ve modül sürelerini hesapla"},
+    {"adim": 4, "is": "İç aşamaları işlev sırasına diz: onar → inşa et → besle (→ olgunlaştır)"},
+    {"adim": 5, "is": "Her modülü kendi cümle kalıbıyla, kelime bütçesine göre yaz"},
+    {"adim": 6, "is": "Geçiş haritasındaki bağlaçları yerleştir"},
+    {"adim": 7, "is": "Kontrol listesini çalıştır; sapma varsa ilgili modülü yeniden yaz"}
+  ],
+
+  "kontrol_listesi": [
+    {"kontrol": "ARAC M1 ve M6'da aynı kelime mi?", "kural": "K2"},
+    {"kontrol": "BIRLESTIRME_KELIMESI M3 ve M5'te tekrar ediyor mu?", "kural": "K3"},
+    {"kontrol": "HEDEF_YUZEYI M2'de kapanıp M4.2'de yeniden üretiliyor mu?", "kural": "K4"},
+    {"kontrol": "M4 en uzun modül mü (~%44)?", "kural": "K10"},
+    {"kontrol": "Her iç aşamada başlangıç fiili + amaç var mı?", "kural": "K7"},
+    {"kontrol": "'bu/bunlar' atfı en az bir kez kullanıldı mı?", "kural": "K8"},
+    {"kontrol": "Hitap M3'ten sonra bırakıldı mı?", "kural": "K9"},
+    {"kontrol": "M6 edilgen ve ajansız mı?", "kural": "K12"},
+    {"kontrol": "Modül süreleri ±%15 içinde mi?", "kural": "sure_olcekleme"},
+    {"kontrol": "Konuya ait bilgiler olgusal olarak doğru mu?", "kural": "harici doğrulama"}
+  ],
+
+  "hazir_prompt": {
+    "aciklama": "Bu şablonu bir dil modeline verirken kullanılacak talimat",
+    "metin": "KONU: {KONU}\nSÜRE: {SURE_SN} saniye\nHİTAP: {HITAP}\n\n1) Konuyu şu rollere eşle: KOŞUL, DIŞ_AJAN, ARAÇ (geçici destek), HEDEF, HEDEF_YÜZEYİ, İÇ_AJANLAR[k], BİRLEŞTİRME_KELİMESİ.\n2) k = clamp(round(SÜRE/120)+2, 1, 7).\n3) Metni 6 modülle, şu sürelerle yaz: M1 Koşul %5, M2 Dış Müdahale %21, M3 İskele Köprüsü %9, M4 İç Zincir %44 (onar → inşa et → besle), M5 Zaman Atlaması+Sonuç %14, M6 İskele Kaldırma %7. Konuşma hızı ~130 kelime/dk.\n4) Kurallar: kesin kronolojik; her cümle tek ajan tek eylem; ARAÇ başta ve sonda aynı kelime; BİRLEŞTİRME_KELİMESİ M3 ve M5'te tekrar; M2'de kapatılan yüzey M4'te yeniden üretilir; iç aşamalar 'başlar/oluşur + … için' kalıbıyla; en az bir 'bu gelişmekte olan …' atfı; hitap sadece ilk iki modülde; M6 edilgen ('… çıkarılır').\n5) Çıktı: yalnızca akıcı seslendirme metni, modül başlıkları olmadan."
+  },
+
+  "uretim_ayarlari": {
+    "_not": "Bu blok şablona sonradan eklendi; şablonun kendisini değiştirmez.",
+    "tempo_kelime_dk": 113,
+    "tempo_kaynagi": "GOZLEM: tr-TR-AhmetNeural ile ölçüldü (Ürdün videosu, 171 kelime / 90,5 sn). Şablondaki ~130 kelime/dk (DENEYSEL) bu sesle metni ~%15 uzun çıkarır.",
+    "kelime_formulu": "modul_kelime = SURE_SN × pay_yuzde / 100 × 113 / 60",
+    "video_hatti": "Metin onaylanınca map-facts akış modu: her cümle bir sahne, vuruşlar ajan ve eylem kelimelerine bağlanır; render sonrası ses kontrolü otomatik çalışır."
+  }
+}
