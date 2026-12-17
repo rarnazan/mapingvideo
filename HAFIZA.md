@@ -46,6 +46,8 @@ Ayrıntılar: `skills/map-facts/SKILL.md` ("Flow mode" ve "Audio check" bölüml
 
 ## Metin mekanizmaları
 
+**Süre kararı:** kullanıcı süre vermezse konuya göre 40–90 sn seçilir (ayrıntı CLAUDE.md "Süre").
+
 - `mekanizmalar/iskele-destekli-surec.json`: "İskele Destekli Süreç Anlatımı" (geçici araç konur → asıl işi iç süreçler yapar → araç kaldırılır). 6 modül (M1 %5,2 · M2 %20,8 · M3 %9,1 · M4 %44,2 · M5 %14,3 · M6 %6,5), 12 sabit kural. `uretim_ayarlari` bloğu ölçülen tempoyu (113 kelime/dk) ekler.
 - **Kullanıcı kararı:** bu şablon, kullanıcı değiştirene kadar her metinde kullanılır.
 - Kullanım: kullanıcı "KONU + SÜRE" verir → uyum testi → 7 rol → modül başına kelime bütçesi → metin → kelime sayımı kodla → kalite kontrol → istenirse akış modlu video.

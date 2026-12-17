@@ -6,6 +6,13 @@
 - Türkçe seslendirme hızı ≈ 113 kelime/dk (tr-TR-AhmetNeural); metin bütçesini buna göre kur.
 - Doğrulanamayan bilgiyi doğrulanmış gibi sunma; yayından önce kontrol edilmesi gerekenleri ayrıca söyle.
 
+## Süre
+
+- Kullanıcı süre verirse o süre kullanılır.
+- Süre vermezse (video da istese, yalnız metin de istese) süreyi konuya göre **40–90 saniye** arasında seç: anlatılacak olay/aşama sayısı az ve tek bir fikir varsa 40–55 sn, 3–4 tarihli aşama varsa 55–75 sn, çok aşamalı veya karşılaştırmalı konularda 75–90 sn. Seçtiğin süreyi ve nedenini kısaca söyle.
+- Ölçülen seslendirme hedefin ±%5'inden saparsa önce metni modül paylarını bozmadan düzelt, sonra gerekirse hikâyedeki `"rate"` ile ince ayar yap.
+- Kullanıcı "önce metin" isterse yalnız metni (modül tablosu, kelime sayıları, kontrol listesi, doğrulanamayanlar) ver; video için onay bekle.
+
 ## Kullanıcı "konu + süre" verdiğinde varsayılan iş akışı
 
 Kullanıcı harita videosu istiyor ve metnin **her zaman** `mekanizmalar/iskele-destekli-surec.json` şablonuyla yazılmasını istiyor; kullanıcı değiştirene kadar bu geçerlidir.
