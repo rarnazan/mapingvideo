@@ -178,7 +178,7 @@ def validate(j):
         for x, y in s.get("points", []):
             assert -180 <= x <= 180 and -90 <= y <= 90
         c = s.get("camera", {})
-        assert set(c) <= {"move", "zoom", "pitch", "heading"} and c.get("move", "orbit") in ("orbit", "dive", "follow", "pullback", "top")
+        assert set(c) <= {"move", "zoom", "pitch", "heading", "center", "fit"} and c.get("move", "orbit") in ("orbit", "dive", "follow", "pullback", "top")
         assert 0.4 <= c.get("zoom", 1) <= 3 and 0 <= c.get("pitch", 30) <= 62
 
 

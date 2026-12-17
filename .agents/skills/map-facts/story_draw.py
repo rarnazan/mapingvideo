@@ -2,6 +2,7 @@
 
 from concurrent.futures import ThreadPoolExecutor
 from story import *
+from flow import Flow
 from camera import View, ground, smear, fit, mix as blend, ease as glide, texture, unit
 
 MOVES = ("orbit", "dive", "follow", "pullback", "top")
@@ -45,7 +46,7 @@ def country_labels(lang, focus):
                 deg=np.array([max(0.62, sqrt(r[0]) * 0.5) for r in rows]))
 
 
-class Story(Paint):
+class Story(Paint, Flow):
     def __init__(self, j, width=720, voice="en-US-AndrewNeural", take=None):
         super().__init__(width)
         self.j = j
@@ -73,10 +74,13 @@ class Story(Paint):
             self.hull = np.array([pt for s in j["scenes"] for pt in s.get("points", [])] or [self.center], "f8")
         self.fill = {k: int(str(v).lstrip("#"), 16) for k, v in j.get("fills", {}).items()}
         self.flags = j.get("flags", {})
-        self.flat = {k: land(k)[:12] for k in self.fill if k != j["country"] and k in DB}
+        self.flow = bool(j.get("flow"))
+        self.flat = {k: land(k)[:12] for k in self.fill if (k != j["country"] or (self.flow and j.get("base", True))) and k in DB}
         self.labels = country_labels(j.get("names") or ("tr" if j.get("lang") == "tr" else None), j["country"])
         self.pool, self.jobs = ThreadPoolExecutor(min(6, os.cpu_count() or 2)), {}
         self.shots = [self.plan(i, s) for i, s in enumerate(j["scenes"])]
+        if self.flow:
+            self.flow_setup(land)
 
     def paint(self, a=1.0):
         """Other countries of the story get a flat colour and a bright edge, like a school atlas."""
@@ -220,6 +224,12 @@ class Story(Paint):
         """One scene -> a function of its own progress q (0..1) that returns a camera state."""
         mode, side = s["mode"], 1 if i % 2 else -1
         c = s.get("camera", {})
+        if self.flow:                              # the camera holds; the map carries the motion
+            ce = c.get("center", self.center)
+            cam = dict(lon=ce[0], lat=ce[1], r=1, pitch=c.get("pitch", 0), heading=c.get("heading", 0))
+            pts = np.array(c.get("fit") or self.hull, "f8")
+            r = min(9000, max(430, fit(pts, cam) * float(c.get("zoom", 1))))
+            return lambda q: dict(cam, r=r * (1 + 0.035 * q))
         zoom = float(c.get("zoom", 1))
         pts = np.array(s.get("points") or self.hull, "f8")
         base = lambda lon, lat, r, p, h: dict(lon=lon, lat=lat, r=min(9000, max(430, r * zoom)), pitch=c.get("pitch", p), heading=c.get("heading", 0) + h)
@@ -291,6 +301,11 @@ class Story(Paint):
         local = lambda k, at: self.shots[k]((at - self.hits[k]) / max(0.4, ends[k] - self.hits[k]))
         now = local(i, t)
         d = t - self.hits[i]
+        if self.flow:
+            if i == 0:
+                return dict(now, r=now["r"] / (1 + 0.35 * (1 - glide(d / 1.3))))
+            old, u = local(i - 1, t), glide(d / 0.85)
+            return blend(old, now, u) if u < 1 else now
         if i == 0:
             u = glide(d / min(2.5, 0.62 * ends[0]))
             c = now
@@ -468,7 +483,7 @@ class Story(Paint):
         self.pic(self.earth, 0, 0, 1080 / self.width)
         dur = ([*self.hits[1:], self.duration][idx] - self.hits[idx]) if not cover else 4
         mode, u = s["mode"], S(d, 0.25, max(1.0, dur * 0.55))
-        if self.parts:
+        if self.parts and not self.flow:
             up = 1 if cover else S(t, min(1.7, 0.42 * self.hits[1]), 0.8) * (1 + 0.1 * sin(t * 1.6))
             self.slab(up, 0.85 + 0.15 * sin(t * 2.2))
         if cover:
@@ -481,7 +496,11 @@ class Story(Paint):
             self.text(self.j["hook"], 540, 1490, 108, Y, 2, mx=930)
             return self.finish()
         self.paint(1 if cover else cl(t * 2))
+        if self.flow:
+            self.flow_draw(t, "map")
         self.names(1 if cover else cl(t * 2))
+        if self.flow:
+            self.flow_draw(t, "top")
         if self.parts and mode in ("outline", "height", "width"):
             self.box(1 if mode != "outline" else S(d, 0.3, 1.3), 0.75 if mode == "outline" else 0.4)
         if mode in ("height", "width") and self.parts:
