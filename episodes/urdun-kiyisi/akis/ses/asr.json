@@ -1,0 +1,47 @@
+{
+ "anlatım": {
+  "dogru": 144,
+  "toplam": 171,
+  "oran": 84.2,
+  "farklar": [
+   "ürdün ün → ürdünün",
+   "te → de",
+   "mandası → manadası",
+   "ürdün e → ürdüne",
+   "maan → man",
+   "akabe deki → akabedeki",
+   "dar kıyıyı ürdün e → darkıyı ürdüne",
+   "ibni suud → ibn i suğut",
+   "kıyıyı ürdün ün → kıyı ürdünün",
+   "eilat → eylat",
+   "te → de",
+   "suudi → suğdu",
+   "kırk → 40",
+   "ürdün ün → ürdünün",
+   "ten → den",
+   "dek silinir → deksilinir"
+  ]
+ },
+ "karışım": {
+  "dogru": 146,
+  "toplam": 171,
+  "oran": 85.4,
+  "farklar": [
+   "ürdün ün → ürdünün",
+   "te → de",
+   "mandası → manadası",
+   "ürdün e → ürdüne",
+   "maan → man",
+   "akabe deki → akabedeki",
+   "kıyıyı ürdün e → kıyı ürdüne",
+   "ibni suud → ibn i suht",
+   "kıyıyı ürdün ün → kıyı ürdünün",
+   "eilat → eylat",
+   "te → de",
+   "kırk → 40",
+   "ürdün ün → ürdünün",
+   "ten → den",
+   "dek silinir → deksilinir"
+  ]
+ }
+}

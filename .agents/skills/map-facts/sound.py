@@ -3,7 +3,7 @@ import numpy as np, subprocess as sp, math
 sr = 48000
 
 
-def mix(m, path):
+def mix(m, path, keep=None):
     rng = np.random.default_rng(111)
     N = round(m.duration * sr)
     voice = np.frombuffer(
@@ -104,6 +104,8 @@ def mix(m, path):
         np.convolve(np.clip(lev * 12, 0, 1), np.ones(14) / 14, "same"),
     )
     y = bed * (1.1 - 0.46 * duck[:, None]) + fx + v[:, None]
+    if keep is not None:                         # stems for checking the mix without ears
+        keep.update(voice=v, bed=(bed * (1.1 - 0.46 * duck[:, None])).mean(1), fx=fx.mean(1), sr=sr)
     y[-19200:] *= np.linspace(1, 0, 19200)[:, None]
     sp.run(
         [
@@ -142,46 +144,57 @@ def flow_sfx(m, fx, N, rng):
         return np.arange(int(d * sr)) / sr
 
     def noise(d, lo=0, hi=0):
-        z = rng.normal(size=int(d * sr))
-        if hi:                                   # crude band: subtract a wide blur, keep a narrow one
-            z = np.convolve(z, np.ones(max(1, sr // hi)) / max(1, sr // hi), "same")
-        if lo:
-            z = z - np.convolve(z, np.ones(max(1, sr // lo)) / max(1, sr // lo), "same")
+        """White noise band-passed in the frequency domain (lo..hi Hz)."""
+        n = int(d * sr)
+        F = np.fft.rfft(rng.normal(size=n))
+        f = np.fft.rfftfreq(n, 1 / sr)
+        F[(f < lo) | ((f > hi) if hi else False)] = 0
+        z = np.fft.irfft(F, n)
         return z / (np.abs(z).max() + 1e-9)
 
     def stamp():
         t = t_(0.42)
         body = np.sin(math.tau * (62 * t + 70 * (1 - np.exp(-28 * t)) / 28)) * np.exp(-t * 11)
-        slap = noise(0.42, lo=900) * np.exp(-t * 55)
+        slap = noise(0.42, 900) * np.exp(-t * 55)
         return 1.0 * body + 0.55 * slap
 
     def bloom():
         t = t_(0.6)
-        sw = noise(0.6, hi=2500) * np.sin(np.pi * np.minimum(t / 0.6, 1)) ** 2
+        sw = noise(0.6, 200, 900) * np.sin(np.pi * np.minimum(t / 0.6, 1)) ** 2   # below the voice's presence band
         bell = (np.sin(math.tau * 523 * t) + 0.4 * np.sin(math.tau * 1046 * t)) * np.exp(-t * 7)
-        return 0.6 * sw + 0.35 * bell
+        return 0.7 * sw + 0.4 * bell
 
     def scratch(d):
+        """A pen on paper: short strokes of high, narrow noise, above most of the voice."""
         t = t_(d)
-        am = 0.6 + 0.4 * np.abs(np.sin(math.tau * 9 * t + 3 * np.sin(math.tau * 2.3 * t)))
-        env = np.minimum(t / 0.05, 1) * np.minimum((d - t) / 0.12, 1)
-        return noise(d, lo=2500, hi=9000) * am * env
+        z = noise(d, 4500, 11000)
+        gate = np.zeros_like(t)
+        k = 0.0
+        while k < d:
+            ln = rng.uniform(0.05, 0.11)
+            m_ = (t >= k) & (t < k + ln)
+            gate[m_] = np.sin(np.pi * (t[m_] - k) / ln) * rng.uniform(0.6, 1)
+            k += ln + rng.uniform(0.02, 0.05)
+        return z * gate * np.minimum((d - t) / 0.08, 1)
 
     def whoosh(d):
         t = t_(d)
-        return noise(d, hi=1500) * np.sin(np.pi * t / d) ** 3
+        return noise(d, 90, 700) * np.sin(np.pi * t / d) ** 3
 
     def tick(hz=1900, d=0.07):
         t = t_(d)
-        return np.sin(math.tau * hz * t) * np.exp(-t * 70) + 0.3 * noise(d, lo=3000) * np.exp(-t * 120)
+        return np.sin(math.tau * hz * t) * np.exp(-t * 70) + 0.3 * noise(d, 3000) * np.exp(-t * 120)
 
-    def buzz():
-        t = t_(0.24)
-        return np.sign(np.sin(math.tau * 150 * t)) * 0.5 * np.exp(-t * 9) * np.minimum(t / 0.01, 1)
+    def thump(hz=120, d=0.22):
+        t = t_(d)
+        return np.sin(math.tau * hz * t * (1 + 0.6 * np.exp(-t * 30))) * np.exp(-t * 16)
 
     def ding():
-        t = t_(1.1)
-        return (np.sin(math.tau * 1318 * t) + 0.5 * np.sin(math.tau * 1976 * t)) * np.exp(-t * 4.5)
+        """Year marker: a wood-block tock under the voice and a sparkle above it."""
+        t = t_(0.7)
+        tock = np.sin(math.tau * 720 * t) * np.exp(-t * 38)
+        spark = noise(0.7, 6000, 12000) * np.exp(-t * 9) * 0.5 + np.sin(math.tau * 5274 * t) * np.exp(-t * 8) * 0.35
+        return tock + spark
 
     k, last = 0, {}
     for e in sorted(m.items.values(), key=lambda e: e["t0"]):
@@ -193,23 +206,22 @@ def flow_sfx(m, fx, N, rng):
         if do == "stamp":
             put(p, stamp(), 0.20, pan)
         elif do == "fill":
-            put(p - 0.08, bloom(), 0.075, pan)
+            put(p - 0.08, bloom(), 0.16, pan)
         elif do == "line":
-            put(p, scratch(max(0.4, e.get("dur", 0.9))), 0.09, pan)
+            put(p, scratch(min(1.0, max(0.4, e.get("dur", 0.9)))), 0.19, pan)
         elif do == "arrow":
-            put(p - 0.1, whoosh(max(0.5, e.get("dur", 0.9)) + 0.2), 0.11, pan)
-            put(p + e.get("dur", 0.9), tick(1500, 0.09), 0.10, pan)
+            put(p - 0.1, whoosh(max(0.5, e.get("dur", 0.9)) + 0.2), 0.3, pan)
+            put(p + e.get("dur", 0.9), thump(180, 0.15), 0.16, pan)
         elif do == "ring":
-            put(p, scratch(0.7), 0.085, pan)
+            put(p + 0.2, scratch(0.55), 0.12, pan)      # just after the word it marks
         elif do == "cross":
-            put(p, tick(2100), 0.11, pan)
-            put(p + 0.13, tick(1700), 0.11, pan)
-            put(p + 0.05, buzz(), 0.05, pan)
+            put(p, tick(5200, 0.05), 0.16, pan)
+            put(p + 0.13, tick(4600, 0.05), 0.16, pan)
+            put(p + 0.02, thump(), 0.16, pan)
         if e["t1"] < m.duration:
             put(e["t1"] - 0.05, whoosh(0.35)[::-1], 0.035, -pan)
     for i, (p, _) in enumerate(m.yr):
-        put(p, tick(2400, 0.05), 0.10)
-        put(p + 0.06, ding(), 0.045 if i else 0.06)
+        put(p, ding(), 0.2)
 
 
 from math import sin
