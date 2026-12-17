@@ -110,6 +110,16 @@ class Story(Paint):
             star = sk.Path()
             star.addPoly([(px, py) for px, py in [(17 + (11 if k % 2 == 0 else 4.4) * cos(pi + k * pi / 5), (11 if k % 2 == 0 else 4.4) * sin(pi + k * pi / 5)) for k in range(10)]], True)
             self.c.drawPath(star, pen(W, a))
+        elif code == "jo":
+            self.rect(-57, -57, 114, 39, 0x000000, a)
+            self.rect(-57, -19, 114, 38, W, a)
+            self.rect(-57, 19, 114, 39, 0x007A3D, a)
+            tri = sk.Path()
+            tri.addPoly([(-57, -57), (8, 0), (-57, 57)], True)
+            self.c.drawPath(tri, pen(0xCE1126, a))
+            star = sk.Path()
+            star.addPoly([(-30 + (10 if k % 2 == 0 else 4.2) * cos(-pi / 2 + k * pi / 7), (10 if k % 2 == 0 else 4.2) * sin(-pi / 2 + k * pi / 7)) for k in range(14)], True)
+            self.c.drawPath(star, pen(W, a))
         elif code == "jp":
             self.rect(-57, -57, 114, 114, W, a)
             self.dot(0, 0, 34, 0xBC002D, a)

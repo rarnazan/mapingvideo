@@ -1,0 +1,247 @@
+{
+ "country": "Jordan",
+ "lang": "tr",
+ "title": "Ürdün'ün kıyısı",
+ "hook": "NEDEN BU KADAR KÜÇÜK?",
+ "center": [
+  36.4,
+  30.9
+ ],
+ "fills": {
+  "Jordan": "#ce1126"
+ },
+ "flags": {
+  "Jordan": "jo"
+ },
+ "sources": [
+  "https://www.cia.gov/the-world-factbook/countries/jordan/",
+  "https://en.wikipedia.org/wiki/Aqaba",
+  "https://en.wikipedia.org/wiki/Hadda_Agreement",
+  "https://en.wikipedia.org/wiki/Jordan%E2%80%93Saudi_Arabia_border",
+  "https://en.wikipedia.org/wiki/Eilat",
+  "https://naturalearth.s3.amazonaws.com/50m_cultural/ne_50m_admin_0_countries.zip"
+ ],
+ "calculation": {
+  "script": "Kullanıcının metni, değiştirilmeden",
+  "1925": "Aqaba and Ma'an attached to the Emirate of Transjordan under British mandate (June 1925)",
+  "1927": "Treaty of Jeddah: Ibn Saud accepts the status quo on Aqaba–Ma'an without recognising it",
+  "1946": "Transjordan independent, 25 May 1946",
+  "1949": "Israeli forces reach Umm Rashrash / Eilat, March 1949",
+  "1965": "Jordan–Saudi agreement: Jordan cedes interior desert, gains about 18 km of Red Sea coast south of Aqaba",
+  "coast_today": "CIA Factbook: Jordan coastline 26 km",
+  "map_coast": "Natural Earth 1:50m coast points (34.973,29.555) to (34.951,29.354); generalised, drawn line is schematic",
+  "reference_date": "2026-12-17"
+ },
+ "scenes": [
+  {
+   "mode": "target",
+   "label": "Ürdün'ün tek kapısı",
+   "line": "Ürdün'ün denize açılan kapısı neden bu kadar küçük?",
+   "source": [
+    0
+   ],
+   "labels": [
+    "Jordan"
+   ],
+   "camera": {
+    "move": "orbit",
+    "zoom": 0.9
+   }
+  },
+  {
+   "mode": "pin",
+   "label": "Akabe",
+   "points": [
+    [
+     35.0,
+     29.53
+    ]
+   ],
+   "line": "Ürdün haritasına baktığında, aslında geçici bir çizgiyle karşılaşırsın.",
+   "source": [
+    0
+   ],
+   "labels": [
+    "Jordan"
+   ]
+  },
+  {
+   "mode": "pin",
+   "label": "1925 · Akabe ve Maan",
+   "points": [
+    [
+     35.0,
+     29.53
+    ],
+    [
+     35.73,
+     30.2
+    ]
+   ],
+   "line": "1925'te İngiltere, kendi mandası altındaki Ürdün'e Akabe ve Maan bölgesini katar.",
+   "source": [
+    1,
+    2
+   ],
+   "labels": [
+    "Jordan"
+   ]
+  },
+  {
+   "mode": "route",
+   "label": "Geçici çizgi",
+   "points": [
+    [
+     34.973,
+     29.555
+    ],
+    [
+     34.951,
+     29.354
+    ]
+   ],
+   "count": false,
+   "line": "Haritaya yeni bir sınır çizgisi çeker ve Akabe'deki o dar kıyıyı Ürdün'e bağlamak için bu çizgiyi sıkıca sabitler.",
+   "source": [
+    1,
+    2
+   ],
+   "labels": [
+    "Jordan"
+   ],
+   "camera": {
+    "move": "follow",
+    "zoom": 1.4
+   }
+  },
+  {
+   "mode": "target",
+   "label": "1927 · İbni Suud",
+   "line": "İbni Suud çizgiyi tanımaz ama 1927'de mevcut duruma uyar; geçici çizgi kıyıyı Ürdün'ün elinde tutar.",
+   "source": [
+    2,
+    3
+   ],
+   "labels": [
+    "Jordan",
+    "Saudi Arabia"
+   ],
+   "camera": {
+    "move": "top",
+    "zoom": 0.7
+   }
+  },
+  {
+   "mode": "target",
+   "label": "1946 · Bağımsızlık",
+   "line": "Ürdün 1946'da bağımsızlığını kazanır. Bu sırada Akabe, ülkenin denize açılan tek limanı olarak önem kazanmaya başlar. Çünkü ülkenin başka hiçbir deniz kıyısı yoktur.",
+   "source": [
+    0,
+    1
+   ],
+   "labels": [
+    "Jordan"
+   ],
+   "camera": {
+    "move": "orbit",
+    "zoom": 1.1
+   }
+  },
+  {
+   "mode": "pin",
+   "label": "1949 · Eilat",
+   "points": [
+    [
+     34.95,
+     29.557
+    ]
+   ],
+   "line": "Ardından 1949'da İsrail, batıdaki Eilat kıyısına ulaşır. Böylece Ürdün kıyısının batı ucu kalıcı olarak kapanır ve sıkışmaya başlar.",
+   "source": [
+    4
+   ],
+   "labels": [
+    "Jordan",
+    "Israel"
+   ]
+  },
+  {
+   "mode": "target",
+   "label": "1965 · Sınır takası",
+   "line": "Sonra 1965'te Ürdün ve Suudi Arabistan masaya oturur. Ürdün iç çölden toprak verir; karşılığında bu sıkışan limanı rahatlatmak için güneyde yaklaşık 18 kilometrelik yeni bir kıyı alır.",
+   "source": [
+    3
+   ],
+   "labels": [
+    "Jordan",
+    "Saudi Arabia"
+   ],
+   "camera": {
+    "move": "top",
+    "zoom": 0.9
+   },
+   "card": {
+    "title": "1965 sınır takası",
+    "head": [
+     "Ürdün",
+     "S. Arabistan"
+    ],
+    "rows": [
+     [
+      "İç çöl",
+      "verir",
+      "alır"
+     ],
+     [
+      "Kıyı",
+      "≈ 18 km alır",
+      "verir"
+     ]
+    ]
+   }
+  },
+  {
+   "mode": "route",
+   "label": "≈ 26 km",
+   "points": [
+    [
+     34.973,
+     29.555
+    ],
+    [
+     34.951,
+     29.354
+    ]
+   ],
+   "line": "Ve kırk yıl süren bu sürecin sonunda sınır kesinleşmiş olacaktır. Bugün yaklaşık 26 kilometrelik o dar kıyı, tartışmasız biçimde Ürdün'ün elindedir.",
+   "source": [
+    0,
+    3
+   ],
+   "labels": [
+    "Jordan",
+    "Israel",
+    "Saudi Arabia"
+   ],
+   "camera": {
+    "move": "follow",
+    "zoom": 1.4
+   }
+  },
+  {
+   "mode": "target",
+   "label": "Geçici çizgi silindi",
+   "line": "Ve 1925'ten kalan o geçici çizgi, haritadan sonsuza dek silinir.",
+   "source": [
+    1,
+    3
+   ],
+   "labels": [
+    "Jordan"
+   ],
+   "camera": {
+    "move": "pullback"
+   }
+  }
+ ]
+}
