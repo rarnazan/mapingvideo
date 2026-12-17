@@ -1,0 +1,25 @@
+{
+  "_durum": "EKSIK: kullanıcının yapıştırdığı metin S5'te kesildi; S6–S10 bekleniyor",
+  "analiz_meta": {
+    "metin_turu_gozlemi": "Tek cümlelik, noktalamasız, kesintisiz süreç anlatımı",
+    "toplam_kelime": 77,
+    "segment_sayisi": 10,
+    "etiket_sistemi": {
+      "GOZLEM": "Metinde doğrudan görülen yapı",
+      "CIKARIM": "Metindeki yapıdan mantıksal olarak türetilen ama açıkça yazılmayan bağ",
+      "DENEYSEL": "Ölçülemeyen, sınanması gereken varsayım"
+    },
+    "segmentasyon": [
+      {"id": "S1", "kelime": 4, "islev": "koşul açılışı"},
+      {"id": "S2", "kelime": 16, "islev": "dış ajan müdahalesi + amaç"},
+      {"id": "S3", "kelime": 7, "islev": "eşzamanlı destek durumu"},
+      {"id": "S4", "kelime": 4, "islev": "hedefin ilk tepkisi"},
+      {"id": "S5", "kelime": 8, "islev": "iç ajan aktivasyonu + amaç"}
+    ]
+  },
+  "uretim_ayarlari": {
+    "tempo_kelime_dk": 113,
+    "tempo_kaynagi": "Ölçüm: tr-TR-AhmetNeural, Ürdün videosu 171 kelime / 90,5 sn",
+    "yuzde_hesabi": "segment kelimesi / toplam_kelime; hedef kelime = süre_dk × tempo × yüzde"
+  }
+}
