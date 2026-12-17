@@ -1,0 +1,23 @@
+{
+  "programs": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "30/1",
+      "duration": "57.166667",
+      "nb_frames": "1715"
+    },
+    {
+      "codec_name": "aac",
+      "r_frame_rate": "0/0",
+      "duration": "57.164000",
+      "nb_frames": "2681"
+    }
+  ],
+  "render_and_check_seconds": 325.98,
+  "decoded": true,
+  "pages": 35,
+  "bytes": 29085740
+}

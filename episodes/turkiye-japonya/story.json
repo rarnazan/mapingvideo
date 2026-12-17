@@ -1,0 +1,162 @@
+{
+ "country": "Turkey",
+ "title": "Türkiye ↔ Japonya",
+ "hook": "YER DEĞİŞTİRSE?",
+ "center": [
+  35.3,
+  39.0
+ ],
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/50m_cultural/ne_50m_admin_0_countries.zip",
+  "https://www.iana.org/time-zones",
+  "https://www.cia.gov/the-world-factbook/countries/turkey-turkiye/",
+  "https://www.cia.gov/the-world-factbook/countries/japan/"
+ ],
+ "calculation": {
+  "latitudes": "Natural Earth: Turkey 35.83N-42.09N; Japan 24.27N-45.51N (four main islands about 31.0N-45.5N). Tokyo 35.69N, Sapporo 43.06N, Sinop cape 42.1N",
+  "ankara_tokyo_km": "great circle (32.85,39.93)-(139.69,35.69) = 8,763 km, R = 6371 km",
+  "solar_time": "(139.69 - 32.85) / 15 = 7.12 h; clocks today differ 6 h (Europe/Istanbul UTC+3, Asia/Tokyo UTC+9, tzdata, 2026-12-17)",
+  "area": "Natural Earth 1:50m: Turkey 779,812 km2, Japan 370,117 km2, ratio 2.11; Factbook totals 783,562 and 377,915 km2, ratio 2.07",
+  "japan_length": "Cape Sata (130.66,30.99) to Cape Soya (141.94,45.52) great circle 1,888 km; Turkey east-west about 1,650 km at 39N",
+  "neighbors": "Factbook land boundaries: Turkey 8 (Armenia, Azerbaijan, Bulgaria, Georgia, Greece, Iran, Iraq, Syria); Japan 0",
+  "reference_date": "2026-12-17"
+ },
+ "scenes": [
+  {
+   "mode": "target",
+   "label": "Türkiye ↔ Japonya",
+   "line": "Türkiye ile Japonya yer değiştirse ne değişirdi? Hava mı, saat mi, komşular mı?",
+   "source": [
+    0
+   ],
+   "camera": {
+    "move": "orbit",
+    "zoom": 1.5
+   }
+  },
+  {
+   "mode": "pin",
+   "label": "Tokyo 35,7° K",
+   "points": [
+    [
+     139.69,
+     35.69
+    ]
+   ],
+   "line": "İlk sürpriz: Tokyo, Türkiye'nin en güney ucundan bile güneyde.",
+   "source": [
+    0
+   ]
+  },
+  {
+   "mode": "pin",
+   "label": "Sapporo 43,1° K",
+   "points": [
+    [
+     141.35,
+     43.06
+    ]
+   ],
+   "line": "Sapporo ise Sinop'tan kuzeyde. Türkiye, Japonya'nın enlem aralığına sığar.",
+   "source": [
+    0
+   ]
+  },
+  {
+   "mode": "route",
+   "label": "≈ 8763 km",
+   "points": [
+    [
+     32.85,
+     39.93
+    ],
+    [
+     139.69,
+     35.69
+    ]
+   ],
+   "line": "Yani takas neredeyse tamamen doğuya: Ankara'dan Tokyo'ya sekiz bin yedi yüz kilometre.",
+   "source": [
+    0
+   ]
+  },
+  {
+   "mode": "cross",
+   "label": "Güneş 7 saat önce",
+   "points": [
+    [
+     32.85,
+     39.93
+    ],
+    [
+     139.69,
+     35.69
+    ]
+   ],
+   "line": "İlk değişen saat olurdu. Güneş, bugünkünden yaklaşık yedi saat önce doğardı.",
+   "source": [
+    0,
+    1
+   ]
+  },
+  {
+   "mode": "target",
+   "label": "≈ 2 kat",
+   "line": "Ama Türkiye oraya sığmazdı. Yüz ölçümü Japonya'nın iki katı.",
+   "source": [
+    0,
+    2,
+    3
+   ],
+   "camera": {
+    "move": "top",
+    "zoom": 1.2
+   }
+  },
+  {
+   "mode": "route",
+   "label": "≈ 1888 km",
+   "points": [
+    [
+     130.66,
+     30.99
+    ],
+    [
+     141.94,
+     45.52
+    ]
+   ],
+   "line": "Japonya ince uzun: dört büyük adası bin sekiz yüz seksen sekiz kilometre uzanır.",
+   "source": [
+    0
+   ]
+  },
+  {
+   "mode": "target",
+   "label": "8 komşu, 0 komşu",
+   "line": "Asıl fark sınırlarda: Türkiye'nin sekiz kara komşusu var, Japonya'nın hiç yok.",
+   "source": [
+    2,
+    3
+   ],
+   "camera": {
+    "move": "orbit",
+    "zoom": 1.3
+   }
+  },
+  {
+   "mode": "target",
+   "label": "Benzer enlem, başka dünya",
+   "line": "Benzer enlem, bambaşka saat, bambaşka komşular.",
+   "source": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "camera": {
+    "move": "pullback"
+   }
+  }
+ ]
+}
