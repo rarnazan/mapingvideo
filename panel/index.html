@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Harita videoları üretim paneli</title>
-<meta name="claude:search" content="Dikey Türkçe harita videolarının canlı üretim paneli. Her video için aşamaları, render ilerlemesini, sahneleri, anlatım metnini, kaynakları, hesapları ve kalite kontrolü gösterir. Videolar arasında sekmelerle geçilir. Koyu okyanus mavisi zeminli, ölçekli çizimler içeren bir kontrol odası görünümündedir.">
+<meta name="claude:search" content="Dikey Türkçe harita videolarının canlı üretim paneli. Her video için aşamaları, render ilerlemesini, sahneleri, anlatım metnini, kaynakları, hesapları ve kalite kontrolü gösterir. Videolar arasında sekmelerle geçilir. En üstte devam eden işin adımlarını, günlüğünü ve son örnek kareyi gösteren canlı çalışma bölümü vardır. Koyu okyanus mavisi zeminli, ölçekli çizimler içeren bir kontrol odası görünümündedir.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -69,6 +69,20 @@ dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
+<section class="band deep" id="work">
+ <div class="wrap">
+  <div class="live"><span class="dot" id="wdot"></span><span id="wconn">Canlı çalışma · bağlanıyor…</span></div>
+  <h2 id="wtitle">Canlı çalışma</h2>
+  <div class="two">
+   <div>
+    <div class="steps" id="wsteps" style="margin-top:0"></div>
+    <p id="wnote" class="mute"></p>
+    <div class="log" id="wlog"></div>
+   </div>
+   <figure style="margin:0"><img id="wimg" alt="Son örnek kare" style="display:none;width:100%;max-width:360px;border-radius:10px"><figcaption class="mute" id="wcap" style="font-size:13px"></figcaption></figure>
+  </div>
+ </div>
+</section>
 <section class="band">
  <div class="wrap">
   <nav class="tabs" id="tabs" aria-label="Videolar"></nav>
@@ -216,12 +230,23 @@ function show(){
  $('cov').innerHTML=ep.cover?`<div class="cover"><img src="${ep.cover}" alt="Video kapağı"><p class="mute">Kapak görseli</p></div>`:'';
  draw();listen();
 }
+
+function wdraw(w){
+ $('wtitle').textContent=w.title||'Canlı çalışma';
+ $('wsteps').innerHTML=(w.steps||[]).map(x=>`<div class="step ${x.s==='done'?'done':x.s==='run'?'run':''}"><b>${esc(x.n)}</b><span>${x.s==='done'?'Tamam':x.s==='run'?'Çalışıyor':'Sırada'}${x.d?' · '+esc(x.d):''}</span></div>`).join('');
+ $('wnote').textContent=w.note||'';
+ $('wlog').innerHTML=(w.log||[]).slice().reverse().map(l=>`<div><time>${esc(tm(l.t))}</time>${esc(l.m)}</div>`).join('');
+ const im=$('wimg');
+ if(typeof w.img==='string'&&/^[a-z0-9-]+\.jpg$/.test(w.img)){if(im.getAttribute('src')!==w.img)im.src=w.img;im.style.display='block'}else im.style.display='none';
+ $('wcap').textContent=w.imgcap||'';
+}
 addEventListener('hashchange',show);
 show();setInterval(draw,1000);
 (async()=>{
  db=await window.claude?.use?.('db');
- if(!db){$('conn').textContent='Çevrimdışı görünüm · son yayınlanan durum';return}
+ if(!db){$('conn').textContent='Çevrimdışı görünüm · son yayınlanan durum';$('wconn').textContent='Canlı çalışma · çevrimdışı';return}
  listen();
+ db.doc('panel/work').onSnapshot(s=>{$('wdot').classList.add('on');const w=s.exists?s.data():{};$('wconn').textContent='Canlı çalışma · son güncelleme '+(w.at?tm(w.at):'—');wdraw(w)},()=>{$('wconn').textContent='Canlı çalışma · bağlantı kurulamadı'});
 })();
 }
 </script>

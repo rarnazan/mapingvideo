@@ -26,6 +26,25 @@ def bearing(a, b):
     return math.degrees(math.atan2(math.sin(X - x) * cos(Z), cos(y) * math.sin(Z) - math.sin(y) * cos(Z) * cos(X - x)))
 
 
+def country_labels(lang, focus):
+    """Label points, Turkish names and sizes for every country, largest first so big names win."""
+    if not lang:
+        return None
+    path = A / f"names_{lang}.json"
+    if not path.exists():
+        return None
+    tr = json.loads(path.read_text())
+    rows = []
+    for k, v in DB.items():
+        if k not in tr:
+            continue
+        area = sum(abs(cv.contourArea(np.asarray(p, "f4"))) * cos(np.mean(np.asarray(p)[:, 1]) * pi / 180) for p in v[-1])
+        rows.append((area, k, tr[k], v[1], v[2]))
+    rows.sort(key=lambda r: (r[1] != focus, -r[0]))
+    return dict(key=[r[1] for r in rows], name=[r[2] for r in rows], lon=np.array([r[3] for r in rows]), lat=np.array([r[4] for r in rows]),
+                deg=np.array([max(0.62, sqrt(r[0]) * 0.5) for r in rows]))
+
+
 class Story(Paint):
     def __init__(self, j, width=720, voice="en-US-AndrewNeural", take=None):
         super().__init__(width)
@@ -52,8 +71,40 @@ class Story(Paint):
             self.hull = p[:: max(1, len(p) // 160)]
         else:
             self.hull = np.array([pt for s in j["scenes"] for pt in s.get("points", [])] or [self.center], "f8")
+        self.labels = country_labels(j.get("names") or ("tr" if j.get("lang") == "tr" else None), j["country"])
         self.pool, self.jobs = ThreadPoolExecutor(min(6, os.cpu_count() or 2)), {}
         self.shots = [self.plan(i, s) for i, s in enumerate(j["scenes"])]
+
+    def names(self, a=1.0):
+        """Every country on screen gets its name at its own label point, sized by how big it looks."""
+        L = self.labels
+        if not L or a <= 0:
+            return
+        xy, ok = self.v.put(L["lon"], L["lat"], np.full(len(L["lon"]), 6 / self.r))
+        tip, ok2 = self.v.put(L["lon"], np.minimum(89.9, L["lat"] + L["deg"]), np.zeros(len(L["lon"])))
+        span = np.hypot(*(tip - xy).T)
+        taken = [(80, 250, 1000, 390), (60, 1310, 1020, 1430)]     # title tag and captions stay clear
+        for i in np.flatnonzero(ok & ok2):
+            focus = L["key"][i] == self.j["country"]
+            raw = span[i] * (0.40 if focus else 0.32)
+            if raw < (6 if focus else 7):
+                continue
+            sz = max(30, min(60, raw)) if focus else max(21, min(44, raw))
+            x, y = xy[i]
+            if not (-40 < x < 1120 and 120 < y < 1920):
+                continue
+            name = L["name"][i]
+            w = font(name, sz, 2 if focus else 1).measureText(name) / 2 + 8
+            h = sz * 0.62
+            x = min(max(x, 16 + w), 1064 - w)                       # a name at the edge slides inside the frame
+            box = (x - w, y - h, x + w, y + h)
+            if box[1] < 150 or box[3] > 1900:
+                continue
+            if any(box[0] < q[2] and q[0] < box[2] and box[1] < q[3] and q[1] < box[3] for q in taken):
+                continue
+            taken.append(box)
+            fade = a * cl((raw - 7) / 4 + (1 if focus else 0))
+            self.text(name, x, y, sz, W if focus else 0xE8EEF5, 2 if focus else 1, fade * (1 if focus else 0.88), 2000)
 
     # ---------- camera ----------
     def plan(self, i, s):
@@ -317,6 +368,7 @@ class Story(Paint):
             self.text(self.j["title"], 540, 300, 132, W, 2, mx=930)
             self.text(self.j["hook"], 540, 1490, 108, Y, 2, mx=930)
             return self.finish()
+        self.names(1 if cover else cl(t * 2))
         if self.parts and mode in ("outline", "height", "width"):
             self.box(1 if mode != "outline" else S(d, 0.3, 1.3), 0.75 if mode == "outline" else 0.4)
         if mode in ("height", "width") and self.parts:
